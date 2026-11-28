@@ -188,7 +188,7 @@ ol,ul{padding:0;list-style:none}
 .brand__txt{display:flex;flex-direction:column;line-height:1.1}
 .brand__name{font-family:var(--serif);font-weight:600;font-size:1.06rem;letter-spacing:-.03em}
 .brand__sub{font-size:.56rem;letter-spacing:.2em;text-transform:uppercase;color:var(--slate-2);margin-top:3px}
-.brand__logo{display:block;width:auto;height:clamp(23px,2.9vw,29px);flex:none}
+.brand__logo{display:block;width:auto;height:clamp(25px,3.1vw,32px);flex:none}
 .nav{display:none;align-items:center;gap:clamp(18px,2.4vw,34px)}
 .nav a{
   font-size:.9rem;font-weight:500;color:var(--ink-3);position:relative;padding-block:6px;
@@ -755,6 +755,7 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
 /* ---------------------------------------------------------------- print */
 @media print{
   .site-head,.hero-cta,.player__play,.form-card,.mobile-nav{display:none !important}
+  .foot-brand .brand__logo--foot{display:none !important}
   body{background:#fff;color:#000}
   .dark{background:#fff;color:#000}
   .sect{padding-block:24px}
