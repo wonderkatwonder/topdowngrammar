@@ -1,0 +1,1576 @@
+<!DOCTYPE html>
+<html lang="ko" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>원더영어더메타 · 탑다운그래머 영재영어연구소 | 광주 봉선동</title>
+<meta name="description" content="광주 봉선동 원더영어더메타 · 탑다운그래머 영재영어연구소. 8품사와 문장 구조에서 출발하는 탑다운 문법, 원장이 직접 설계·출제하는 변형 시험지, 서술형 정밀 첨삭. 초4부터 수능까지 역산해 설계합니다. 상담 062-456-0646.">
+<meta name="theme-color" content="#0F172A">
+<meta name="format-detection" content="telephone=no">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://topdowngrammar.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="탑다운그래머 영재영어연구소">
+<meta property="og:title" content="영어 때문에 다른 과목 시간을 빼앗기지 않게 — 원더영어더메타">
+<meta property="og:description" content="초4, 구조를 봅니다. 초5, 연결하고 적용합니다. 초6, 실제 시험에서 증명합니다. 초등부터 수능까지 역산하여 설계하는 탑다운 영어.">
+<meta property="og:url" content="https://topdowngrammar.com/">
+<meta property="og:image" content="https://i.ytimg.com/vi/YivwQE3PMgU/maxresdefault.jpg">
+<meta property="og:image:alt" content="탑다운그래머 수업 현장">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230F172A'/%3E%3Cg stroke='%23F6F4EE' stroke-width='2' stroke-linecap='round' fill='none'%3E%3Cpath d='M8 8h16'/%3E%3Cpath d='M16 8v16'/%3E%3Cpath d='M11.5 19.5 16 24l4.5-4.5'/%3E%3C/g%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&display=swap">
+
+<!--
+  ============================================================================
+  탑다운그래머 · 원더영어더메타  |  landing page draft (single file)
+  ----------------------------------------------------------------------------
+  · 모든 문구는 원장 공개 프로필(스레드 @topdowngrammar), 보도 인터뷰,
+    확인된 학원 정보(카카오맵 place 889233501)에 근거했습니다.
+    확인되지 않은 수치·후기·합격 실적은 넣지 않았습니다.
+  · 시강 영상: 아래 #video 섹션의 [data-video] 값이 재생할 유튜브 ID입니다.
+      - 메인: YivwQE3PMgU  (원더영어더메타여야 하는 이유, 9:58)
+      - 서브: 6IbUCRjfyD4  (대치동 현강 '영어의 품사?', 16:31)
+      - 채널의 다른 영상으로 바꾸려면 이 값만 교체하면 됩니다.
+  · 배포: GitHub Pages / Vercel / Netlify / Cafe24 어디든 index.html 한 파일만
+    올리면 됩니다. topdowngrammar.com 도메인은 현재 유튜브로 포워딩 중이라,
+    배포 후 포워딩 대상만 이 페이지로 바꾸면 됩니다.
+  ============================================================================
+-->
+
+<style>
+/* ---------------------------------------------------------------- tokens */
+:root{
+  --ink:#0F172A;
+  --ink-2:#182337;
+  --ink-3:#2B3A52;
+  --paper:#FFFFFF;
+  --ivory:#F6F4EE;
+  --ivory-2:#EFECE3;
+  --slate:#5B667A;
+  --slate-2:#7C8598;
+  --line:rgba(15,23,42,.13);
+  --line-soft:rgba(15,23,42,.075);
+  --emerald:#0E5C46;
+  --emerald-2:#0A4635;
+  --emerald-tint:#E7EFEA;
+  --gold:#8C6A33;
+  --gold-soft:#C6A877;
+  --cream-line:rgba(246,244,238,.16);
+  --cream-line-soft:rgba(246,244,238,.09);
+
+  --serif:"Noto Serif KR","Apple SD Gothic Neo","Malgun Gothic",serif;
+  --sans:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+
+  --gutter:clamp(20px,5vw,52px);
+  --maxw:1180px;
+  --sect:clamp(72px,9.5vw,132px);
+  --radius:2px;
+  --ease:cubic-bezier(.2,.65,.3,1);
+}
+
+/* ---------------------------------------------------------------- reset */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  background:var(--ivory);
+  color:var(--ink);
+  font-family:var(--sans);
+  font-size:16px;
+  line-height:1.75;
+  letter-spacing:-.01em;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+h1,h2,h3,h4,p,figure,blockquote,ol,ul{margin:0}
+ol,ul{padding:0;list-style:none}
+:focus-visible{outline:2px solid var(--emerald);outline-offset:3px;border-radius:1px}
+.dark :focus-visible{outline-color:var(--gold-soft)}
+::selection{background:rgba(14,92,70,.16)}
+
+/* ---------------------------------------------------------------- layout */
+.wrap{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:var(--gutter)}
+.sect{padding-block:var(--sect)}
+.sect--tight{padding-block:clamp(56px,7vw,92px)}
+.dark{background:var(--ink);color:var(--ivory)}
+.hair{height:1px;background:var(--line);border:0;margin:0}
+.skip{
+  position:absolute;left:50%;top:0;transform:translate(-50%,-120%);
+  z-index:200;background:var(--ink);color:var(--ivory);
+  padding:10px 18px;font-size:.9rem;border-radius:0 0 3px 3px;
+}
+.skip:focus{transform:translate(-50%,0)}
+
+/* ---------------------------------------------------------------- type */
+.eyebrow{
+  font-size:.72rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--slate);display:flex;align-items:center;gap:.7em;
+}
+.eyebrow::before{content:"";width:26px;height:1px;background:currentColor;opacity:.5}
+.dark .eyebrow{color:var(--gold-soft)}
+
+.sec-head{max-width:60ch}
+.sec-label{
+  display:flex;align-items:baseline;gap:.9em;
+  font-size:.72rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--slate-2);
+}
+.sec-label span{font-family:var(--serif);font-size:.95rem;letter-spacing:.05em;color:var(--gold)}
+.dark .sec-label{color:rgba(246,244,238,.5)}
+.dark .sec-label span{color:var(--gold-soft)}
+
+.sec-title{
+  font-family:var(--serif);
+  font-weight:600;
+  font-size:clamp(1.72rem,1.05rem + 2.6vw,2.9rem);
+  line-height:1.36;
+  letter-spacing:-.035em;
+  margin-top:clamp(18px,2.2vw,26px);
+  word-break:keep-all;
+}
+.sec-sub{
+  margin-top:clamp(16px,2vw,22px);
+  color:var(--slate);
+  font-size:clamp(.98rem,.94rem + .2vw,1.06rem);
+  line-height:1.8;
+  max-width:52ch;
+  word-break:keep-all;
+}
+.dark .sec-sub{color:rgba(246,244,238,.66)}
+
+/* ---------------------------------------------------------------- buttons */
+.btn{
+  --btn-bg:var(--ink);--btn-fg:var(--ivory);--btn-bd:var(--ink);
+  display:inline-flex;align-items:center;justify-content:center;gap:.62em;
+  min-height:52px;padding:0 1.5em;
+  background:var(--btn-bg);color:var(--btn-fg);
+  border:1px solid var(--btn-bd);border-radius:var(--radius);
+  font-size:.94rem;font-weight:600;letter-spacing:-.005em;
+  cursor:pointer;
+  transition:background .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease),transform .25s var(--ease);
+}
+.btn:hover{transform:translateY(-1px)}
+.btn svg{width:15px;height:15px;flex:none}
+.btn--primary{--btn-bg:var(--emerald);--btn-bd:var(--emerald);--btn-fg:#fff}
+.btn--primary:hover{--btn-bg:var(--emerald-2);--btn-bd:var(--emerald-2)}
+.btn--ghost{--btn-bg:transparent;--btn-fg:var(--ink);--btn-bd:rgba(15,23,42,.28)}
+.btn--ghost:hover{--btn-bg:var(--ink);--btn-fg:var(--ivory);--btn-bd:var(--ink)}
+.btn--light{--btn-bg:var(--ivory);--btn-fg:var(--ink);--btn-bd:var(--ivory)}
+.btn--light:hover{--btn-bg:transparent;--btn-fg:var(--ivory);--btn-bd:rgba(246,244,238,.45)}
+.btn--outline-light{--btn-bg:transparent;--btn-fg:var(--ivory);--btn-bd:rgba(246,244,238,.32)}
+.btn--outline-light:hover{--btn-bg:rgba(246,244,238,.1);--btn-bd:rgba(246,244,238,.6)}
+.btn--sm{min-height:44px;padding:0 1.15em;font-size:.86rem}
+
+/* ---------------------------------------------------------------- header */
+.site-head{
+  position:sticky;top:0;z-index:100;
+  background:rgba(246,244,238,.82);
+  -webkit-backdrop-filter:saturate(140%) blur(14px);
+  backdrop-filter:saturate(140%) blur(14px);
+  border-bottom:1px solid transparent;
+  transition:border-color .3s var(--ease),background .3s var(--ease);
+}
+.site-head.is-stuck{border-bottom-color:var(--line-soft);background:rgba(246,244,238,.94)}
+.head-in{display:flex;align-items:center;justify-content:space-between;gap:18px;height:68px}
+.brand{display:inline-flex;align-items:center;gap:11px;min-height:44px}
+.brand__mark{width:30px;height:30px;flex:none;color:var(--ink)}
+.brand__txt{display:flex;flex-direction:column;line-height:1.1}
+.brand__name{font-family:var(--serif);font-weight:600;font-size:1.06rem;letter-spacing:-.03em}
+.brand__sub{font-size:.56rem;letter-spacing:.2em;text-transform:uppercase;color:var(--slate-2);margin-top:3px}
+.nav{display:none;align-items:center;gap:clamp(18px,2.4vw,34px)}
+.nav a{
+  font-size:.9rem;font-weight:500;color:var(--ink-3);position:relative;padding-block:6px;
+  transition:color .2s var(--ease);
+}
+.nav a::after{
+  content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:var(--emerald);
+  transition:right .3s var(--ease);
+}
+.nav a:hover{color:var(--emerald)}
+.nav a:hover::after{right:0}
+.head-cta{display:none}
+.nav-toggle{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;background:transparent;border:1px solid var(--line);
+  border-radius:var(--radius);cursor:pointer;
+}
+.nav-toggle span{display:block;width:17px;height:1.5px;background:var(--ink);position:relative;transition:background .2s}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:17px;height:1.5px;background:var(--ink);
+  transition:transform .3s var(--ease),top .3s var(--ease);
+}
+.nav-toggle span::before{top:-5.5px}
+.nav-toggle span::after{top:5.5px}
+.nav-open .nav-toggle span{background:transparent}
+.nav-open .nav-toggle span::before{top:0;transform:rotate(45deg)}
+.nav-open .nav-toggle span::after{top:0;transform:rotate(-45deg)}
+
+.mobile-nav{
+  display:none;border-top:1px solid var(--line-soft);background:var(--ivory);
+}
+.nav-open .mobile-nav{display:block}
+.mobile-nav ul{padding:8px var(--gutter) 22px}
+.mobile-nav a{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:14px 2px;border-bottom:1px solid var(--line-soft);
+  font-size:1rem;font-weight:500;
+}
+.mobile-nav a span{font-family:var(--serif);font-size:.8rem;color:var(--gold)}
+.mobile-nav .btn{width:100%;margin-top:18px}
+
+@media (min-width:900px){
+  .nav,.head-cta{display:flex}
+  .nav-toggle,.mobile-nav,.nav-open .mobile-nav{display:none}
+  .head-in{height:76px}
+}
+
+/* ---------------------------------------------------------------- hero */
+.hero{position:relative;overflow:hidden;padding-top:clamp(38px,6vw,74px);padding-bottom:clamp(30px,4vw,46px)}
+.hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(120% 70% at 88% -10%,rgba(14,92,70,.075),transparent 62%),
+    radial-gradient(90% 60% at -10% 0%,rgba(169,133,75,.075),transparent 60%);
+}
+.hero-in{position:relative}
+.hero-grid{display:grid;gap:clamp(38px,5vw,64px)}
+.hero-title{
+  font-family:var(--serif);
+  font-weight:600;
+  font-size:clamp(2.18rem,1.2rem + 4.6vw,4.35rem);
+  line-height:1.22;
+  letter-spacing:-.045em;
+  margin-top:clamp(20px,2.6vw,30px);
+  word-break:keep-all;
+}
+.hero-title em{
+  font-style:normal;position:relative;white-space:nowrap;
+  color:var(--emerald);
+}
+.hero-title em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.06em;height:.42em;
+  background:linear-gradient(180deg,rgba(169,133,75,.26),rgba(169,133,75,.18));
+  z-index:-1;
+}
+.hero-lead{
+  margin-top:clamp(22px,2.8vw,30px);
+  max-width:46ch;
+  color:var(--ink-3);
+  font-size:clamp(1rem,.94rem + .35vw,1.13rem);
+  line-height:1.86;
+  word-break:keep-all;
+}
+.hero-lead strong{font-weight:600;color:var(--ink)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(28px,3.2vw,36px)}
+.hero-cta .btn{flex:1 1 auto;min-width:168px}
+@media (min-width:520px){.hero-cta .btn{flex:0 0 auto}}
+.hero-meta{
+  margin-top:22px;font-size:.84rem;color:var(--slate);
+  display:flex;flex-wrap:wrap;gap:.4em 1.2em;align-items:center;
+}
+.hero-meta a{text-decoration:underline;text-decoration-color:rgba(15,23,42,.25);text-underline-offset:3px}
+.hero-meta a:hover{text-decoration-color:var(--emerald);color:var(--emerald)}
+.hero-meta .dot{width:3px;height:3px;border-radius:50%;background:currentColor;opacity:.5}
+
+/* blueprint card */
+.blueprint{
+  position:relative;
+  background:var(--ink);
+  color:var(--ivory);
+  padding:clamp(24px,3.4vw,34px);
+  border-radius:var(--radius);
+  overflow:hidden;
+  box-shadow:0 30px 60px -42px rgba(15,23,42,.65);
+}
+.blueprint::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    linear-gradient(transparent 0 0) ,
+    repeating-linear-gradient(90deg,rgba(246,244,238,.05) 0 1px,transparent 1px 64px),
+    repeating-linear-gradient(0deg,rgba(246,244,238,.05) 0 1px,transparent 1px 64px);
+  mask-image:linear-gradient(180deg,transparent,rgba(0,0,0,.9) 35%,rgba(0,0,0,.35));
+  -webkit-mask-image:linear-gradient(180deg,transparent,rgba(0,0,0,.9) 35%,rgba(0,0,0,.35));
+  opacity:.7;
+}
+.blueprint > *{position:relative;z-index:1}
+.bp-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.bp-label{font-size:.64rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-soft)}
+.bp-tag{font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(246,244,238,.42)}
+.bp-list{position:relative;margin-top:clamp(20px,2.4vw,26px);padding-left:20px;display:grid;gap:14px}
+.bp-list::before{
+  content:"";position:absolute;left:4.5px;top:9px;bottom:9px;width:1px;
+  background:linear-gradient(180deg,rgba(246,244,238,.55),rgba(246,244,238,.08));
+}
+.bp-list li{position:relative;display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:baseline}
+.bp-list li::before{
+  content:"";position:absolute;left:-19px;top:.62em;width:7px;height:7px;border-radius:50%;
+  background:var(--ivory);box-shadow:0 0 0 4px rgba(15,23,42,.9);
+}
+.bp-list li:first-child::before{background:var(--gold-soft)}
+.bp-grade{
+  font-family:var(--serif);font-size:1.02rem;font-weight:600;letter-spacing:-.02em;
+  min-width:3.6em;color:var(--ivory);
+}
+.bp-desc{font-size:.855rem;line-height:1.6;color:rgba(246,244,238,.68);word-break:keep-all}
+.bp-foot{
+  margin-top:clamp(22px,2.6vw,28px);padding-top:16px;border-top:1px solid var(--cream-line-soft);
+  font-size:.8rem;line-height:1.65;color:rgba(246,244,238,.58);word-break:keep-all;
+}
+.bp-foot b{color:var(--gold-soft);font-weight:500}
+
+/* trust strip */
+.trust{
+  margin-top:clamp(40px,5vw,64px);
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+}
+.trust li{
+  padding:18px 4px;font-size:.8rem;line-height:1.5;color:var(--ink-3);
+  display:flex;flex-direction:column;gap:3px;
+}
+.trust b{font-weight:600;font-size:.86rem;letter-spacing:-.01em;color:var(--ink)}
+.trust span{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--slate-2)}
+.trust li:nth-child(odd){padding-right:16px}
+.trust li:nth-child(even){padding-left:16px;border-left:1px solid var(--line-soft)}
+.trust li:nth-child(n+3){border-top:1px solid var(--line-soft)}
+@media (max-width:759px){
+  .trust li:last-child{grid-column:1 / -1;border-top:1px solid var(--line-soft)}
+}
+@media (min-width:760px){
+  .trust{grid-template-columns:repeat(5,minmax(0,1fr))}
+  .trust li{padding:22px 20px;border-left:1px solid var(--line-soft)}
+  .trust li:first-child{padding-left:0;border-left:0}
+  .trust li:nth-child(n+3){border-top:0}
+  .trust li:nth-child(even){padding-left:20px}
+  .trust li:nth-child(odd){padding-right:20px}
+}
+@media (min-width:980px){
+  .hero-grid{grid-template-columns:minmax(0,1.16fr) minmax(0,.84fr);align-items:center}
+}
+
+/* ---------------------------------------------------------------- system */
+.system{background:var(--paper)}
+.compare{
+  display:grid;gap:16px;margin-top:clamp(34px,4vw,52px);
+}
+@media (min-width:820px){.compare{grid-template-columns:1fr 1fr;gap:0}}
+.compare-col{border:1px solid var(--line);padding:clamp(22px,2.8vw,32px);background:var(--paper)}
+.compare-col--muted{background:#FBFBF9;color:var(--slate)}
+.compare-col--ours{background:var(--ink);color:var(--ivory);border-color:var(--ink)}
+@media (min-width:820px){
+  .compare-col--muted{border-right:0}
+  .compare-col--ours{margin-top:-18px;margin-bottom:-18px;padding-block:calc(clamp(22px,2.8vw,32px) + 18px);border:1px solid var(--ink);box-shadow:0 26px 48px -36px rgba(15,23,42,.6)}
+}
+.compare h3{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;margin-bottom:6px}
+.compare-col--ours h3{color:var(--gold-soft)}
+.compare .compare-tit{font-family:var(--serif);font-size:clamp(1.16rem,1.04rem + .5vw,1.4rem);font-weight:600;letter-spacing:-.03em;margin-bottom:18px}
+.compare ul{display:grid;gap:11px}
+.compare li{position:relative;padding-left:20px;font-size:.92rem;line-height:1.62;word-break:keep-all}
+.compare li::before{content:"";position:absolute;left:0;top:.62em;width:9px;height:1px;background:currentColor;opacity:.45}
+.compare-col--ours li{color:rgba(246,244,238,.82)}
+.compare-col--ours li::before{background:var(--gold-soft);opacity:1;width:10px}
+
+.pillars{
+  margin-top:clamp(48px,6vw,84px);
+  display:grid;gap:1px;background:var(--line);border-block:1px solid var(--line);
+}
+@media (min-width:860px){.pillars{grid-template-columns:repeat(3,1fr)}}
+.pillar{background:var(--paper);padding:clamp(26px,3.2vw,38px) clamp(20px,2.6vw,30px)}
+.pillar__num{
+  font-family:var(--serif);font-size:1.6rem;font-weight:500;color:var(--gold);line-height:1;
+  letter-spacing:.02em;display:block;margin-bottom:clamp(18px,2.2vw,24px);
+}
+.pillar h3{
+  font-family:var(--serif);font-size:clamp(1.1rem,1.02rem + .35vw,1.26rem);font-weight:600;
+  line-height:1.5;letter-spacing:-.03em;word-break:keep-all;
+}
+.pillar p{margin-top:14px;font-size:.92rem;line-height:1.78;color:var(--slate);word-break:keep-all}
+.pillar p em{font-style:normal;color:var(--ink);font-weight:500;border-bottom:1px solid rgba(169,133,75,.5)}
+
+.callout{
+  margin-top:clamp(34px,4vw,48px);
+  display:flex;gap:18px;align-items:flex-start;
+  padding:clamp(22px,2.6vw,28px) clamp(22px,3vw,32px);
+  background:var(--emerald-tint);
+  border-left:2px solid var(--emerald);
+}
+.callout__ico{
+  flex:none;width:26px;height:26px;color:var(--emerald);margin-top:2px;
+}
+.callout p{font-size:.95rem;line-height:1.75;color:var(--ink-3);word-break:keep-all}
+.callout b{font-weight:600;color:var(--emerald-2)}
+
+.quote{
+  margin-top:clamp(48px,6vw,76px);
+  border-top:1px solid var(--line);
+  padding-top:clamp(28px,3.4vw,40px);
+  display:grid;gap:18px;
+}
+@media (min-width:820px){.quote{grid-template-columns:auto 1fr;gap:clamp(28px,4vw,56px);align-items:start}}
+.quote__mark{font-family:var(--serif);font-size:clamp(3rem,5vw,4.4rem);line-height:.7;color:var(--gold);opacity:.55}
+.quote blockquote{
+  font-family:var(--serif);font-size:clamp(1.18rem,1.02rem + .85vw,1.7rem);
+  font-weight:500;line-height:1.62;letter-spacing:-.035em;word-break:keep-all;
+}
+.quote figcaption{margin-top:16px;font-size:.82rem;color:var(--slate);letter-spacing:.01em}
+.quote figcaption b{color:var(--ink);font-weight:600}
+
+/* ---------------------------------------------------------------- roadmap */
+.roadmap{position:relative;overflow:hidden}
+.roadmap::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(80% 60% at 15% 0%,rgba(169,133,75,.13),transparent 65%);
+}
+.roadmap .wrap{position:relative}
+.stages{
+  margin-top:clamp(40px,5vw,64px);
+  display:grid;gap:0;
+  border-top:1px solid var(--cream-line-soft);
+}
+.stage{
+  position:relative;
+  display:grid;gap:16px;
+  padding:clamp(28px,3.6vw,40px) 0;
+  border-bottom:1px solid var(--cream-line-soft);
+}
+.stage__head{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.stage__idx{
+  font-family:var(--serif);font-size:.8rem;letter-spacing:.2em;color:var(--gold-soft);
+  border:1px solid rgba(198,168,119,.4);padding:4px 9px 3px;line-height:1;flex:none;
+}
+.stage__range{
+  font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(246,244,238,.5);
+}
+.stage__title{
+  font-family:var(--serif);font-weight:600;
+  font-size:clamp(1.28rem,1.08rem + 1vw,1.86rem);line-height:1.45;letter-spacing:-.035em;
+  word-break:keep-all;
+}
+.stage__body p{color:rgba(246,244,238,.66);font-size:.95rem;line-height:1.8;word-break:keep-all;max-width:50ch}
+.stage__steps{display:grid;gap:10px;margin-top:4px}
+.stage__steps li{
+  display:grid;grid-template-columns:4.6em 1fr;gap:12px;align-items:baseline;
+  padding-top:10px;border-top:1px solid var(--cream-line-soft);
+  font-size:.9rem;line-height:1.65;color:rgba(246,244,238,.78);
+  word-break:keep-all;
+}
+.stage__steps b{
+  font-family:var(--serif);font-weight:600;color:var(--ivory);font-size:.92rem;letter-spacing:-.01em;
+  white-space:nowrap;
+}
+.stage__note{
+  font-size:.8rem;color:var(--gold-soft);letter-spacing:.01em;line-height:1.6;
+}
+@media (min-width:900px){
+  .stage{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(30px,4vw,64px);align-items:start}
+  .stage__head{grid-column:1}
+  .stage__title{margin-top:14px}
+  .stage__left{grid-column:1}
+  .stage__body{grid-column:2;display:grid;gap:16px;padding-top:38px}
+}
+.roadmap-foot{
+  margin-top:clamp(30px,3.6vw,44px);
+  display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between;
+}
+.roadmap-foot p{font-size:.88rem;color:rgba(246,244,238,.6);max-width:46ch;word-break:keep-all}
+
+/* ---------------------------------------------------------------- video */
+.video{background:var(--ivory)}
+.video-grid{display:grid;gap:clamp(22px,3vw,30px);margin-top:clamp(34px,4vw,50px)}
+@media (min-width:900px){.video-grid{grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);align-items:start}}
+.player{
+  position:relative;aspect-ratio:16/9;background:var(--ink);
+  overflow:hidden;border-radius:var(--radius);
+  box-shadow:0 26px 50px -40px rgba(15,23,42,.6);
+}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.player__btn{
+  position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:none;
+  cursor:pointer;display:block;text-align:left;
+}
+.player__cover{
+  position:absolute;inset:0;
+  background:
+    radial-gradient(120% 95% at 84% 4%,rgba(14,92,70,.62),transparent 60%),
+    radial-gradient(90% 80% at 0% 104%,rgba(169,133,75,.2),transparent 62%),
+    linear-gradient(152deg,#101B2D 0%,#0C1524 58%,#0A1120 100%);
+  transition:filter .5s var(--ease);
+}
+.player__grid{
+  position:absolute;inset:0;opacity:.55;
+  background-image:
+    linear-gradient(rgba(246,244,238,.06) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(246,244,238,.06) 1px,transparent 1px);
+  background-size:58px 58px;
+  -webkit-mask-image:radial-gradient(120% 105% at 72% 0%,#000 0%,transparent 78%);
+  mask-image:radial-gradient(120% 105% at 72% 0%,#000 0%,transparent 78%);
+}
+
+.player__top{
+  position:absolute;top:0;left:0;right:0;
+  display:flex;align-items:center;justify-content:space-between;gap:14px;
+  padding:clamp(16px,2.4vw,26px) clamp(18px,2.6vw,30px);
+}
+.player__kicker{
+  font-size:.64rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-soft);
+}
+.player__len{font-size:.7rem;letter-spacing:.14em;color:rgba(246,244,238,.5)}
+.player__meta::before{content:"";display:block;width:34px;height:1px;background:rgba(199,168,119,.55);margin-bottom:6px}
+.player__meta{
+  position:absolute;left:0;right:0;bottom:0;
+  padding:clamp(20px,2.8vw,32px) clamp(18px,2.6vw,30px);
+  display:flex;flex-direction:column;gap:7px;color:var(--ivory);
+  max-width:76%;
+}
+.player__title{
+  font-family:var(--serif);font-weight:600;letter-spacing:-.035em;
+  font-size:clamp(1.12rem,1rem + .85vw,1.72rem);line-height:1.42;word-break:keep-all;
+}
+.player__desc{font-size:.78rem;line-height:1.6;color:rgba(246,244,238,.55);word-break:keep-all}
+.player__play{
+  position:absolute;right:clamp(18px,3.4vw,38px);top:50%;transform:translateY(-50%);
+  width:clamp(54px,5.6vw,70px);height:clamp(54px,5.6vw,70px);border-radius:50%;
+  display:grid;place-items:center;
+  border:1px solid rgba(246,244,238,.42);
+  background:rgba(15,23,42,.28);
+  -webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);
+  transition:background .3s var(--ease),border-color .3s var(--ease),transform .3s var(--ease);
+}
+.player__play svg{width:24%;height:24%;fill:var(--ivory);margin-left:7%}
+.player__btn:hover .player__play{background:var(--emerald);border-color:var(--emerald);transform:translateY(-50%) scale(1.05)}
+.player__btn:hover .player__cover{filter:brightness(1.08)}
+.player__btn:focus-visible{outline:2px solid var(--gold-soft);outline-offset:-4px}
+
+.player--sm .player__title{font-size:clamp(.98rem,.94rem + .35vw,1.12rem)}
+.player--sm .player__desc{font-size:.72rem}
+.player--sm .player__play{width:clamp(44px,4.6vw,52px);height:clamp(44px,4.6vw,52px)}
+.player--sm .player__meta{max-width:72%}
+
+.video-side{display:grid;gap:18px}
+.video-side p{font-size:.92rem;line-height:1.78;color:var(--slate);word-break:keep-all}
+.channel{
+  border:1px solid var(--line);background:var(--paper);
+  padding:clamp(18px,2.2vw,22px);
+  display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;
+}
+.channel__id{display:flex;flex-direction:column;gap:3px;min-width:0}
+.channel__id b{font-size:.9rem;font-weight:600}
+.channel__id span{font-size:.76rem;color:var(--slate-2);letter-spacing:.02em}
+.channel a{flex:none}
+@media (max-width:640px){
+  .player{aspect-ratio:16/10}
+  .player__desc{display:none}
+  .player__meta{max-width:70%}
+}
+
+/* ---------------------------------------------------------------- director */
+.director{background:var(--paper)}
+.dir-grid{display:grid;gap:clamp(32px,4vw,56px);margin-top:clamp(38px,4.6vw,56px)}
+@media (min-width:900px){.dir-grid{grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);align-items:start}}
+.plate{
+  position:relative;background:var(--ink);color:var(--ivory);
+  padding:clamp(28px,3.4vw,40px);
+  box-shadow:0 30px 60px -46px rgba(15,23,42,.7);
+  overflow:hidden;
+}
+.plate::before{
+  content:"";position:absolute;right:-40px;top:-40px;width:200px;height:200px;border-radius:50%;
+  background:radial-gradient(circle,rgba(169,133,75,.22),transparent 68%);
+}
+.plate > *{position:relative}
+.plate__mono{
+  font-family:var(--serif);font-size:2.4rem;line-height:1;font-weight:500;color:var(--gold-soft);
+  border:1px solid rgba(198,168,119,.35);width:64px;height:64px;display:grid;place-items:center;
+  margin-bottom:clamp(22px,2.6vw,30px);
+}
+.plate__role{font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;color:rgba(246,244,238,.5)}
+.plate__name{
+  font-family:var(--serif);font-size:clamp(1.7rem,1.3rem + 1.6vw,2.2rem);font-weight:600;
+  letter-spacing:-.04em;margin-top:8px;line-height:1.3;
+}
+.plate__line{margin-top:6px;font-size:.9rem;color:rgba(246,244,238,.62)}
+.plate__list{margin-top:clamp(24px,3vw,32px);padding-top:20px;border-top:1px solid var(--cream-line-soft);display:grid;gap:9px}
+.plate__list li{font-size:.86rem;color:rgba(246,244,238,.78);display:flex;gap:10px;align-items:baseline;line-height:1.6}
+.plate__list li::before{content:"";width:5px;height:5px;flex:none;transform:translateY(-2px) rotate(45deg);background:var(--gold-soft);opacity:.85}
+.plate__foot{margin-top:clamp(22px,2.6vw,28px);font-size:.74rem;color:rgba(246,244,238,.42);letter-spacing:.02em}
+
+.cred-grid{display:grid;gap:0;border-top:1px solid var(--line)}
+.cred{
+  display:grid;grid-template-columns:minmax(0,7.6em) minmax(0,1fr);gap:6px 18px;align-items:baseline;
+  padding:16px 0;border-bottom:1px solid var(--line-soft);
+}
+.cred dt{font-size:.76rem;letter-spacing:.08em;color:var(--slate-2);text-transform:uppercase}
+.cred dd{margin:0;font-size:.94rem;line-height:1.6;color:var(--ink-3);word-break:keep-all}
+.cred dd b{font-weight:600;color:var(--ink)}
+
+.fund{
+  margin-top:clamp(26px,3vw,34px);
+  border:1px solid rgba(169,133,75,.4);
+  background:linear-gradient(180deg,rgba(169,133,75,.07),rgba(169,133,75,.02));
+  padding:clamp(20px,2.4vw,26px);
+  display:grid;gap:8px;
+}
+.fund__label{font-size:.64rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.fund__title{font-family:var(--serif);font-size:1.02rem;font-weight:600;line-height:1.55;letter-spacing:-.02em;word-break:keep-all}
+.fund__meta{font-size:.82rem;color:var(--slate)}
+.fund__meta b{color:var(--emerald);font-weight:700}
+
+.dir-map{
+  margin-top:clamp(28px,3.4vw,38px);border:1px solid var(--line);background:var(--paper);
+  padding:clamp(20px,2.6vw,26px);
+  display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;
+}
+.dir-map__info{display:flex;flex-direction:column;gap:5px;min-width:0}
+.dir-map__info b{font-size:.94rem;font-weight:600}
+.dir-map__info span{font-size:.84rem;color:var(--slate);line-height:1.5}
+.dir-map .btn{flex:none}
+
+/* ---------------------------------------------------------------- contact */
+.contact{position:relative;overflow:hidden}
+.contact::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(90% 70% at 100% 0%,rgba(14,92,70,.28),transparent 60%);
+}
+.contact .wrap{position:relative}
+.contact-grid{display:grid;gap:clamp(34px,4.4vw,60px);margin-top:clamp(34px,4vw,50px)}
+@media (min-width:940px){.contact-grid{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);align-items:start}}
+.contact-lead{font-size:clamp(.98rem,.94rem + .3vw,1.08rem);line-height:1.85;color:rgba(246,244,238,.72);word-break:keep-all;max-width:44ch}
+.contact-list{margin-top:clamp(28px,3.4vw,38px);display:grid;gap:0;border-top:1px solid var(--cream-line-soft)}
+.contact-item{
+  display:flex;gap:16px;align-items:baseline;justify-content:space-between;
+  padding:16px 0;border-bottom:1px solid var(--cream-line-soft);
+}
+.contact-item dt{font-size:.72rem;letter-spacing:.08em;color:rgba(246,244,238,.44);flex:none}
+.contact-item dd{margin:0;font-size:.94rem;line-height:1.6;text-align:right;color:rgba(246,244,238,.86);word-break:keep-all}
+.contact-item dd a{border-bottom:1px solid rgba(246,244,238,.28);padding-bottom:1px;transition:border-color .2s,color .2s}
+.contact-item dd a:hover{color:var(--gold-soft);border-color:var(--gold-soft)}
+.contact-tel{
+  margin-top:clamp(28px,3.4vw,36px);
+  display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;
+}
+.contact-tel .num{font-family:var(--serif);font-size:clamp(1.5rem,1.2rem + 1.2vw,1.9rem);font-weight:600;letter-spacing:-.02em;color:var(--ivory)}
+.contact-tel .num span{display:block;font-family:var(--sans);font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(246,244,238,.42);font-weight:500;margin-bottom:4px}
+
+/* form */
+.form-card{
+  background:var(--ivory);color:var(--ink);
+  padding:clamp(24px,3.2vw,36px);
+  border-radius:var(--radius);
+  box-shadow:0 40px 80px -56px rgba(0,0,0,.6);
+}
+.form-card__head{margin-bottom:clamp(20px,2.4vw,26px)}
+.form-card__title{font-family:var(--serif);font-size:1.24rem;font-weight:600;letter-spacing:-.03em}
+.form-card__sub{font-size:.82rem;color:var(--slate);margin-top:6px;line-height:1.6}
+.field{display:grid;gap:7px;margin-bottom:16px}
+.field label{font-size:.78rem;font-weight:600;letter-spacing:.03em;color:var(--ink-3)}
+.field label .req{color:var(--emerald);margin-left:2px}
+.field .hint{font-weight:400;color:var(--slate-2);font-size:.72rem;letter-spacing:0}
+.field input,.field select,.field textarea{
+  width:100%;font:inherit;font-size:.94rem;color:var(--ink);
+  background:#fff;border:1px solid rgba(15,23,42,.18);border-radius:var(--radius);
+  padding:12px 13px;min-height:48px;
+  transition:border-color .2s var(--ease),box-shadow .2s var(--ease);
+  -webkit-appearance:none;appearance:none;
+}
+.field textarea{min-height:104px;resize:vertical;line-height:1.7}
+.field select{
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5l5-5' fill='none' stroke='%235B667A' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 14px center;background-size:11px;
+  padding-right:36px;
+}
+.field input:focus,.field select:focus,.field textarea:focus{
+  outline:none;border-color:var(--emerald);box-shadow:0 0 0 3px rgba(14,92,70,.12);
+}
+.field input::placeholder,.field textarea::placeholder{color:#9AA2B1}
+.field__foot{display:flex;justify-content:space-between;gap:10px;font-size:.72rem;color:var(--slate-2)}
+.form-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.form-actions .btn{flex:1 1 auto;min-width:150px}
+.form-note{font-size:.74rem;line-height:1.65;color:var(--slate);margin-top:14px;word-break:keep-all}
+.out{
+  margin-top:18px;border:1px solid rgba(14,92,70,.28);background:var(--emerald-tint);
+  padding:18px;
+}
+.out[hidden]{display:none}
+.out__label{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--emerald);font-weight:600}
+.out pre{
+  margin:10px 0 14px;font-family:var(--sans);font-size:.88rem;line-height:1.72;color:var(--ink-2);
+  white-space:pre-wrap;word-break:break-word;
+}
+.out__actions{display:flex;flex-wrap:wrap;gap:8px}
+.out__status{font-size:.76rem;color:var(--emerald-2);margin-top:10px;min-height:1.2em}
+
+.quote__mark{display:none}
+@media (min-width:820px){.quote__mark{display:block}}
+
+/* ---------------------------------------------------------------- footer */
+.site-foot{background:var(--ink);color:rgba(246,244,238,.6);padding-block:clamp(40px,5vw,56px);border-top:1px solid var(--cream-line-soft)}
+.foot-grid{display:grid;gap:26px}
+@media (min-width:760px){.foot-grid{grid-template-columns:1.4fr 1fr 1fr;gap:40px}}
+.foot-brand{display:flex;align-items:center;gap:11px;color:var(--ivory)}
+.foot-brand .brand__mark{color:var(--ivory)}
+.foot-brand .brand__name{font-family:var(--serif);font-size:1.06rem;font-weight:600;letter-spacing:-.03em}
+.foot-brand .brand__sub{font-size:.54rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(246,244,238,.4)}
+.foot-info{font-size:.82rem;line-height:1.85;margin-top:16px}
+.foot-info a{border-bottom:1px solid rgba(246,244,238,.2)}
+.foot-info a:hover{color:var(--ivory)}
+.foot-col h4{font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(246,244,238,.4);font-weight:600;margin-bottom:12px}
+.foot-col li{font-size:.84rem;line-height:2}
+.foot-col a:hover{color:var(--ivory);border-bottom:1px solid rgba(246,244,238,.3)}
+.foot-bottom{
+  margin-top:clamp(30px,3.6vw,44px);padding-top:20px;border-top:1px solid var(--cream-line-soft);
+  display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;align-items:center;
+  font-size:.74rem;color:rgba(246,244,238,.38);letter-spacing:.01em;
+}
+
+/* ---------------------------------------------------------------- motion */
+@media (max-width:380px){
+  .hero-title em{white-space:normal}
+}
+html.js .reveal{opacity:0;transform:translateY(16px)}
+html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease),transform .7s var(--ease)}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  html.js .reveal{opacity:1;transform:none}
+  *,*::before,*::after{animation-duration:.001ms !important;transition-duration:.001ms !important}
+}
+
+/* ---------------------------------------------------------------- print */
+@media print{
+  .site-head,.hero-cta,.player__play,.form-card,.mobile-nav{display:none !important}
+  body{background:#fff;color:#000}
+  .dark{background:#fff;color:#000}
+  .sect{padding-block:24px}
+}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">본문 바로가기</a>
+
+<!-- ============================================================ header -->
+<header class="site-head" id="siteHead">
+  <div class="wrap head-in">
+    <a class="brand" href="#top" aria-label="탑다운그래머 영재영어연구소, 맨 위로">
+      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <path d="M6 6.5h20M16 6.5V25M10.5 19.5 16 25l5.5-5.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="brand__txt">
+        <span class="brand__name">탑다운그래머</span>
+        <span class="brand__sub">Top-Down Grammar Institute</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#system">원더 시스템</a>
+      <a href="#roadmap">로드맵</a>
+      <a href="#video">시강 영상</a>
+      <a href="#director">원장</a>
+      <a href="#contact">상담 안내</a>
+    </nav>
+
+    <div class="head-cta">
+      <a class="btn btn--primary btn--sm" href="tel:0624560646">
+        <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3.2 1.8h2.2l1 2.6-1.4 1a7.6 7.6 0 0 0 3.6 3.6l1-1.4 2.6 1v2.2c0 .8-.7 1.4-1.5 1.3C6.2 11.6 2.4 7.8 1.9 3.3c-.1-.8.5-1.5 1.3-1.5Z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>
+        062-456-0646
+      </a>
+    </div>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobileNav" aria-label="메뉴 열기">
+      <span></span>
+    </button>
+  </div>
+
+  <div class="mobile-nav" id="mobileNav">
+    <ul>
+      <li><a href="#system">원더 시스템 <span>01</span></a></li>
+      <li><a href="#roadmap">초4 → 수능 로드맵 <span>02</span></a></li>
+      <li><a href="#video">시강 · 설명 영상 <span>03</span></a></li>
+      <li><a href="#director">원장 소개 <span>04</span></a></li>
+      <li><a href="#contact">상담 · 레벨테스트 <span>05</span></a></li>
+      <li><a class="btn btn--primary" href="tel:0624560646">전화 상담 062-456-0646</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ========================================================== hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-in">
+      <div class="hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">광주 봉선동 · 원더영어더메타</p>
+          <h1 class="hero-title" id="heroTitle">
+            영어 때문에<br>
+            <em>다른 과목 시간을</em><br>
+            빼앗기지 않게.
+          </h1>
+          <p class="hero-lead">
+            초4, 구조를 봅니다. 초5, 연결하고 적용합니다. 초6, 실제 시험에서 증명합니다.<br>
+            고3 영어는 고3에서 만들어지지 않습니다.<br>
+            초등부터 수능까지 역산하여 설계하는 <strong>탑다운 영어</strong>.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn--primary" href="#contact">
+              레벨테스트·상담 문의
+              <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h9M8.5 3.5 13 8l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="#video">
+              시강 영상 보기
+              <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M5.6 3.4 12 8l-6.4 4.6V3.4Z" fill="currentColor"/></svg>
+            </a>
+          </div>
+          <p class="hero-meta">
+            <span>영어교육학 학·석·박사</span>
+            <i class="dot" aria-hidden="true"></i>
+            <span>前 D외고 교사</span>
+            <i class="dot" aria-hidden="true"></i>
+            <a href="tel:0624560646">062-456-0646</a>
+          </p>
+        </div>
+
+        <aside class="blueprint reveal" aria-label="초등부터 수능까지 역산 설계 구조">
+          <div class="bp-head">
+            <p class="bp-label">역산 설계</p>
+            <p class="bp-tag">Backward Design</p>
+          </div>
+          <ol class="bp-list">
+            <li><span class="bp-grade">고3</span><span class="bp-desc">수능·내신. 영어에 쓰는 시간을 줄이고, 남는 시간을 수학·과학에</span></li>
+            <li><span class="bp-grade">고1</span><span class="bp-desc">내신과 모의고사에서 흔들리지 않는 어법·독해</span></li>
+            <li><span class="bp-grade">중3</span><span class="bp-desc">서술형과 어법을 같은 본문, 같은 구조로</span></li>
+            <li><span class="bp-grade">초6</span><span class="bp-desc">실제 시험 형식으로 증명합니다</span></li>
+            <li><span class="bp-grade">초5</span><span class="bp-desc">새 지문에 구조를 연결하고 적용합니다</span></li>
+            <li><span class="bp-grade">초4</span><span class="bp-desc">8품사와 문장의 뼈대를 먼저 봅니다</span></li>
+          </ol>
+          <p class="bp-foot">설계는 수능에서 초4로 내려오고, 학습은 초4에서 수능으로 올라갑니다. <b>그래서 고3 영어가 고3에서 만들어지지 않습니다.</b></p>
+        </aside>
+      </div>
+
+      <ul class="trust reveal" aria-label="원장 경력 요약">
+        <li><b>영어교육학</b><span>학 · 석 · 박사</span></li>
+        <li><b>前 D외고 교사</b><span>중등정교사</span></li>
+        <li><b>CELTA · TESOL</b><span>Cambridge · Cal State</span></li>
+        <li><b>와디즈 700%</b><span>펀딩 달성</span></li>
+        <li><b>대치동 · 영재고</b><span>연계 및 합격 사례</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ======================================================== system -->
+  <section class="sect system" id="system" aria-labelledby="systemTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="sec-label"><span>01</span> Why Top-Down</p>
+        <h2 class="sec-title" id="systemTitle">문법을 외우는 대신,<br>구조를 먼저 봅니다.</h2>
+        <p class="sec-sub">
+          바텀업은 낱개를 하나씩 쌓아 큰 그림을 나중에 그립니다. 탑다운은 큰 그림을 먼저 세우고 그 아래로 내려갑니다.
+          8품사를 바탕에 깔고, 새로 배우는 개념이 어느 품사의 어떤 기능인지로 연결합니다.
+          그래서 잊어도 다시 붙고, 처음 보는 변형 문제에도 흔들리지 않습니다.
+        </p>
+      </div>
+
+      <div class="compare reveal">
+        <div class="compare-col compare-col--muted">
+          <h3>Bottom-Up</h3>
+          <p class="compare-tit">흔한 수업</p>
+          <ul>
+            <li>개념과 단어를 하나씩 암기하고, 큰 그림은 나중에</li>
+            <li>독해·문법·내신을 서로 다른 과목처럼 따로</li>
+            <li>시험 범위가 조금만 변형돼도 무너짐</li>
+            <li>배운 것을 아이가 자기 말로 설명하지 못함</li>
+          </ul>
+        </div>
+        <div class="compare-col compare-col--ours">
+          <h3>Top-Down</h3>
+          <p class="compare-tit">원더 시스템</p>
+          <ul>
+            <li>8품사와 문장 구조를 먼저, 세부는 그 안에서</li>
+            <li>같은 지문을 독해로, 어법으로, 서술형으로</li>
+            <li>출제자의 의도로 문제를 읽는 훈련</li>
+            <li>이해 → 적용 → 표현까지 아이가 설명</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pillars reveal">
+        <article class="pillar">
+          <span class="pillar__num">01</span>
+          <h3>8품사에서 시작하는<br>탑다운 문법</h3>
+          <p>
+            동명사와 to부정사는 동사를 명사로, 분사는 동사를 형용사로 만든 것입니다.
+            이름이 달라도 뿌리가 같다는 걸 먼저 알면, <em>처음 보는 변형 문제</em>에서도 속지 않습니다.
+          </p>
+        </article>
+        <article class="pillar">
+          <span class="pillar__num">02</span>
+          <h3>원장이 직접 설계하고<br>출제하는 변형 시험지</h3>
+          <p>
+            수능형 지문 하나를 독해 위주로, 어법 위주로, 서술형으로 두세 차례 꼼꼼히 봅니다.
+            시중 문제집을 그대로 풀리는 수업이 아닙니다.
+          </p>
+        </article>
+        <article class="pillar">
+          <span class="pillar__num">03</span>
+          <h3>서술형 정밀 첨삭</h3>
+          <p>
+            이해만 했는지, 실제로 적용하는지를 영작까지 곁들여 확인합니다.
+            아이가 쓴 문장 하나하나에 <em>원장의 첨삭</em>이 붙습니다.
+          </p>
+        </article>
+      </div>
+
+      <div class="callout reveal">
+        <svg class="callout__ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M12 3.2 19 6v5.4c0 4-2.9 7.6-7 8.9-4.1-1.3-7-4.9-7-8.9V6l7-2.8Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+          <path d="m8.8 11.8 2.2 2.2 4.2-4.4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <p>
+          <b>모든 반은 같은 기준으로 운영됩니다.</b>
+          반마다 다른 교재, 다른 시험지로 흔들리지 않도록, 원장이 설계한 커리큘럼과 시험지, 첨삭 기준을 모든 반이 함께 씁니다.
+          담임이 바뀌어도 수업의 기준은 바뀌지 않습니다.
+        </p>
+      </div>
+
+      <figure class="quote reveal">
+        <div class="quote__mark" aria-hidden="true">“</div>
+        <div>
+          <blockquote>
+            암기식 학습보다 더디게 보여도,<br>
+            사실은 발견하고 이해하는 학습이 가장 빠른 길.
+          </blockquote>
+          <figcaption><b>원더 원장</b> · CEO저널 인터뷰에서</figcaption>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ======================================================= roadmap -->
+  <section class="sect dark roadmap" id="roadmap" aria-labelledby="roadmapTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="sec-label"><span>02</span> Roadmap</p>
+        <h2 class="sec-title" id="roadmapTitle">초등에서 시작해,<br>고등에서 시간을 벌어옵니다.</h2>
+        <p class="sec-sub">
+          고3 영어는 고3에서 만들어지지 않습니다. 초4부터 고3까지 되돌아 설계한 순서대로,
+          아이가 구조를 보고 → 연결하고 → 시험에서 증명하도록 쌓습니다.
+        </p>
+      </div>
+
+      <ol class="stages">
+        <li class="stage reveal">
+          <div class="stage__left">
+            <div class="stage__head">
+              <span class="stage__idx">01</span>
+              <span class="stage__range">초4 · 초5 · 초6</span>
+            </div>
+            <h3 class="stage__title">구조를 보고, 연결하고,<br>시험에서 증명합니다.</h3>
+          </div>
+          <div class="stage__body">
+            <p>
+              단어를 외우기 전에 문장이 어떻게 서는지를 봅니다. 배운 구조는 새 지문에 붙여 보고,
+              마지막에는 실제 시험 형식으로 확인합니다. 중등 내신의 형식을 초등에서 미리 겪는 셈입니다.
+            </p>
+            <ul class="stage__steps">
+              <li><b>초4</b><span>8품사와 문장의 뼈대. 구조를 봅니다.</span></li>
+              <li><b>초5</b><span>새 지문에 구조를 연결하고 적용합니다.</span></li>
+              <li><b>초6</b><span>서술형·어법·영작까지, 실제 시험에서 증명합니다.</span></li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="stage reveal">
+          <div class="stage__left">
+            <div class="stage__head">
+              <span class="stage__idx">02</span>
+              <span class="stage__range">중등</span>
+            </div>
+            <h3 class="stage__title">내신을 감이 아니라<br>구조로 풉니다.</h3>
+          </div>
+          <div class="stage__body">
+            <p>
+              학교 시험 범위가 바뀌어도 흔들리지 않도록, 본문을 출제자의 의도로 읽는 훈련을 이어갑니다.
+              어법 문제에는 영작을 곁들여, 서술형에서 점수를 잃지 않게 합니다.
+            </p>
+            <ul class="stage__steps">
+              <li><b>내신</b><span>본문 하나를 독해·어법·서술형으로 반복</span></li>
+              <li><b>모의고사</b><span>변형 문제로 다시 만나 고등 내신 형식에 미리 적응</span></li>
+              <li><b>서술형</b><span>이해 → 적용 → 표현을 문장으로 확인</span></li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="stage reveal">
+          <div class="stage__left">
+            <div class="stage__head">
+              <span class="stage__idx">03</span>
+              <span class="stage__range">고등 · 영재 · 특목</span>
+            </div>
+            <h3 class="stage__title">영어는 이미 자리 잡고,<br>시간은 수과학으로 갑니다.</h3>
+          </div>
+          <div class="stage__body">
+            <p>
+              영재고·과학고에 진학해도 영어는 끝까지 발목을 잡습니다. 원서 교재를 더 적은 시간에,
+              더 정확하게 이해하도록 훈련해 두면 고등학교에서 영어에 쓸 시간이 줄어듭니다.
+            </p>
+            <ul class="stage__steps">
+              <li><b>고등</b><span>내신과 수능을 같은 구조로, 영어에 쓰는 시간을 줄입니다</span></li>
+              <li><b>영재·특목</b><span>원서 교재를 적은 시간에 정확하게 이해하는 훈련</span></li>
+              <li><b>대치동</b><span>대치동 연계 및 영재고 합격 사례로 검증된 커리큘럼</span></li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+
+      <div class="roadmap-foot reveal">
+        <p>학년이 올라갈수록 늘어나는 과목, 줄어들지 않는 영어. 그 시간을 어디서 벌어올지가 초등 3년에서 갈립니다.</p>
+        <a class="btn btn--outline-light btn--sm" href="#contact">우리 아이 학년으로 상담하기</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= video -->
+  <!--
+    시강 영상 임베드 안내
+    · 각 .player 의 data-video 값이 재생할 YouTube 영상 ID 입니다.
+      (메인 YivwQE3PMgU / 서브 6IbUCRjfyD4 — 두 영상 모두 @topdowngrammar 채널 공개 영상)
+    · 다른 영상으로 바꾸려면 data-video 의 11자리 ID만 교체하면 됩니다.
+      예: https://www.youtube.com/watch?v=XXXXXXXXXXX  →  data-video="XXXXXXXXXXX"
+    · 클릭 전에는 표지가 보이고, 클릭하면 youtube-nocookie 임베드가 그 자리에 로드됩니다.
+  -->
+  <section class="sect video" id="video" aria-labelledby="videoTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="sec-label"><span>03</span> Class</p>
+        <h2 class="sec-title" id="videoTitle">설명보다 강의가<br>빠를 때가 있습니다.</h2>
+        <p class="sec-sub">
+          어떤 방식으로 가르치는지, 설명이 얼마나 촘촘한지는 영상에서 바로 보입니다.
+          상담 전에 한 편만 보고 오시면 상담이 훨씬 구체적으로 진행됩니다.
+        </p>
+      </div>
+
+      <div class="video-grid">
+        <div class="player reveal" data-video="YivwQE3PMgU" data-title="원더영어더메타여야 하는 이유">
+          <button class="player__btn" type="button" aria-label="영상 재생 — 원더영어더메타여야 하는 이유, 9분 58초">
+            <span class="player__cover" aria-hidden="true"></span>
+            <span class="player__grid" aria-hidden="true"></span>
+            <span class="player__top">
+              <span class="player__kicker">Class Film · 탑다운그래머</span>
+              <span class="player__len">9:58</span>
+            </span>
+            <span class="player__meta">
+              <span class="player__title">원더영어더메타여야<br>하는 이유</span>
+              <span class="player__desc">어떤 기준으로 가르치는지, 채널 대표 영상으로 먼저 확인하세요.</span>
+            </span>
+            <span class="player__play" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><path d="M8 4.5 19 12 8 19.5V4.5Z"/></svg>
+            </span>
+          </button>
+        </div>
+
+        <div class="video-side reveal">
+          <div class="player player--sm" data-video="6IbUCRjfyD4" data-title="대치동 원더영어더메타 현강, 영어의 품사? 몇 개인지 아니?">
+            <button class="player__btn" type="button" aria-label="영상 재생 — 대치동 원더영어더메타 현강, 영어의 품사? 몇 개인지 아니?, 16분 31초">
+              <span class="player__cover" aria-hidden="true"></span>
+              <span class="player__grid" aria-hidden="true"></span>
+              <span class="player__top">
+                <span class="player__kicker">현강 실황</span>
+                <span class="player__len">16:31</span>
+              </span>
+              <span class="player__meta">
+                <span class="player__title">영어의 품사,<br>몇 개인지 아니?</span>
+                <span class="player__desc">대치동 현강 수업 장면</span>
+              </span>
+              <span class="player__play" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><path d="M8 4.5 19 12 8 19.5V4.5Z"/></svg>
+              </span>
+            </button>
+          </div>
+
+          <p>채널에는 모의고사 문항별 해설과 실제 수업 장면이 함께 올라와 있습니다. 궁금한 문항부터 보셔도 좋습니다.</p>
+
+          <div class="channel">
+            <div class="channel__id">
+              <b>YouTube @topdowngrammar</b>
+              <span>탑다운그래머 · 강의와 해설 영상</span>
+            </div>
+            <a class="btn btn--ghost btn--sm" href="https://www.youtube.com/@topdowngrammar" target="_blank" rel="noopener">
+              채널 열기
+              <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M6 3h7v7M13 3 6.5 9.5M4 5.5v6.5h6.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================== director -->
+  <section class="sect director" id="director" aria-labelledby="directorTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="sec-label"><span>04</span> Director</p>
+        <h2 class="sec-title" id="directorTitle">가르치는 사람이<br>기준을 만듭니다.</h2>
+        <p class="sec-sub">
+          영어교육을 전공하고 외국어고등학교와 대학에서 가르친 경험, 그리고 그 위에 쌓은 자격이
+          이 커리큘럼의 근거입니다. 수업도, 시험지도, 첨삭도 원장의 손을 거칩니다.
+        </p>
+      </div>
+
+      <div class="dir-grid">
+        <div class="plate reveal">
+          <div class="plate__mono" aria-hidden="true">W</div>
+          <p class="plate__role">Director · 원장</p>
+          <p class="plate__name">Wonder</p>
+          <p class="plate__line" style="margin-top:2px;color:var(--gold-soft);font-size:.82rem;letter-spacing:.02em">원더 원장</p>
+          <p class="plate__line">원더영어더메타 · 탑다운그래머 영재영어연구소</p>
+          <ul class="plate__list">
+            <li>영어교육 학사 · 석사 · 박사</li>
+            <li>前 D외고 교사 (중등정교사)</li>
+            <li>前 대학 강사</li>
+            <li>CELTA · TESOL · 한국어강사 2·3급</li>
+          </ul>
+          <p class="plate__foot">광주 봉선동 · 서울 대치동</p>
+        </div>
+
+        <div class="dir-body">
+          <dl class="cred-grid reveal">
+            <div class="cred">
+              <dt>전공</dt>
+              <dd>영어교육학 <b>학사 · 석사 · 박사</b></dd>
+            </div>
+            <div class="cred">
+              <dt>학교</dt>
+              <dd><b>前 D외고 교사</b> · 중등정교사 자격</dd>
+            </div>
+            <div class="cred">
+              <dt>대학</dt>
+              <dd><b>前 대학 강사</b> · TOEFL · IELTS 전임 강의</dd>
+            </div>
+            <div class="cred">
+              <dt>국제 자격</dt>
+              <dd><b>CELTA</b> (Cambridge, 전 세계 영어교사 자격) · <b>TESOL</b> (Cal State U.)</dd>
+            </div>
+            <div class="cred">
+              <dt>한국어</dt>
+              <dd>한국어강사 <b>2급 · 3급</b></dd>
+            </div>
+            <div class="cred">
+              <dt>현장</dt>
+              <dd>대치동 연계 및 <b>영재고 합격 사례</b></dd>
+            </div>
+          </dl>
+
+          <div class="fund reveal">
+            <p class="fund__label">Publication</p>
+            <p class="fund__title">『15일 만에 끝내는 이해 중심 영문법, 탑다운 그래머』</p>
+            <p class="fund__meta">와디즈 펀딩 목표 금액 <b>700%</b> 달성</p>
+          </div>
+
+          <div class="dir-map reveal">
+            <div class="dir-map__info">
+              <b>원더영어더메타 · 봉선동</b>
+              <span>광주광역시 남구 제석로80번길 54 (봉선동)</span>
+            </div>
+            <a class="btn btn--ghost btn--sm" href="http://place.map.kakao.com/889233501" target="_blank" rel="noopener">
+              카카오맵에서 보기
+              <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M6 3h7v7M13 3 6.5 9.5M4 5.5v6.5h6.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================= contact -->
+  <section class="sect dark contact" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="sec-label"><span>05</span> Consultation</p>
+        <h2 class="sec-title" id="contactTitle">레벨테스트와 상담은<br>아이의 현재 위치에서 시작합니다.</h2>
+        <p class="sec-sub">
+          지금 학년과 영어 상태를 알려 주시면, 상담에서 확인할 부분을 먼저 정리해 두겠습니다.
+          전화가 가장 빠르고, 문자나 스레드 DM도 괜찮습니다.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="reveal">
+          <p class="contact-lead">
+            같은 학년이라도 아이마다 남은 구멍이 다릅니다. 어디까지 이해하고 있는지 확인한 다음에
+            반과 커리큘럼을 정합니다.
+          </p>
+
+          <div class="contact-tel">
+            <a class="num" href="tel:0624560646"><span>Tel</span>062-456-0646</a>
+            <a class="btn btn--light btn--sm" href="tel:0624560646">전화 걸기</a>
+          </div>
+
+          <dl class="contact-list">
+            <div class="contact-item">
+              <dt>주소</dt>
+              <dd>광주광역시 남구 제석로80번길 54 (봉선동)</dd>
+            </div>
+            <div class="contact-item">
+              <dt>지도</dt>
+              <dd><a href="http://place.map.kakao.com/889233501" target="_blank" rel="noopener">카카오맵에서 위치 보기</a></dd>
+            </div>
+            <div class="contact-item">
+              <dt>Threads</dt>
+              <dd><a href="https://www.threads.com/@topdowngrammar" target="_blank" rel="noopener">@topdowngrammar</a></dd>
+            </div>
+            <div class="contact-item">
+              <dt>YouTube</dt>
+              <dd><a href="https://www.youtube.com/@topdowngrammar" target="_blank" rel="noopener">@topdowngrammar</a></dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="form-card reveal">
+          <div class="form-card__head">
+            <p class="form-card__title">상담 문의 남기기</p>
+            <p class="form-card__sub">아래 내용으로 문의 문구를 만들어 드립니다. 복사해서 문자·DM으로 보내시면 됩니다.</p>
+            <noscript><p class="form-note" style="margin-top:10px">지금은 문의 문구 자동 생성이 꺼져 있습니다. <a href="tel:0624560646" style="text-decoration:underline">062-456-0646</a>으로 전화 주시면 바로 상담해 드립니다.</p></noscript>
+          </div>
+
+          <form id="inquiryForm" novalidate>
+            <div class="field">
+              <label for="grade">학생 학년 <span class="req" aria-hidden="true">*</span></label>
+              <select id="grade" name="grade" required>
+                <option value="" selected disabled>학년을 선택해 주세요</option>
+                <optgroup label="초등">
+                  <option>초1</option><option>초2</option><option>초3</option>
+                  <option>초4</option><option>초5</option><option>초6</option>
+                </optgroup>
+                <optgroup label="중등">
+                  <option>중1</option><option>중2</option><option>중3</option>
+                </optgroup>
+                <optgroup label="고등">
+                  <option>고1</option><option>고2</option><option>고3</option>
+                </optgroup>
+                <optgroup label="기타">
+                  <option>예비 초1</option><option>학부모 문의</option>
+                </optgroup>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="phone">학부모 연락처 <span class="req" aria-hidden="true">*</span></label>
+              <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel"
+                     placeholder="010-0000-0000" required
+                     pattern="[0-9+\-\s]{9,20}" title="숫자와 하이픈으로 연락처를 입력해 주세요">
+              <p class="hint">상담 연락을 드릴 번호입니다.</p>
+            </div>
+
+            <div class="field">
+              <label for="memo">문의 내용 <span class="hint">(선택)</span></label>
+              <textarea id="memo" name="memo" rows="4" maxlength="400"
+                        placeholder="예) 초5, 문법은 처음입니다. 학원 시간과 레벨테스트 가능한 요일이 궁금합니다."></textarea>
+              <div class="field__foot">
+                <span>상담 가능한 시간대를 적어 주시면 더 빠릅니다.</span>
+                <span id="memoCount">0 / 400</span>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn btn--primary" type="submit">상담 문의 문구 만들기</button>
+            </div>
+            <p class="form-note">
+              이 페이지는 입력한 내용을 서버로 보내지 않습니다. 만들어진 문구를 복사해 문자나 스레드 DM으로 보내시거나,
+              <a href="tel:0624560646" style="text-decoration:underline;text-underline-offset:2px">062-456-0646</a>으로 전화해 주세요.
+            </p>
+          </form>
+
+          <div class="out" id="inquiryOut" hidden>
+            <p class="out__label">보낼 문구</p>
+            <pre id="inquiryPreview"></pre>
+            <div class="out__actions">
+              <button class="btn btn--primary btn--sm" type="button" id="copyBtn">문구 복사</button>
+              <a class="btn btn--ghost btn--sm" href="https://www.threads.com/@topdowngrammar" target="_blank" rel="noopener">스레드로 보내기</a>
+              <button class="btn btn--ghost btn--sm" type="button" id="resetBtn">다시 작성</button>
+            </div>
+            <p class="out__status" id="copyStatus" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================================================ footer -->
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+            <path d="M6 6.5h20M16 6.5V25M10.5 19.5 16 25l5.5-5.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="brand__txt">
+            <span class="brand__name">탑다운그래머</span>
+            <span class="brand__sub">Top-Down Grammar Institute</span>
+          </span>
+        </div>
+        <p class="foot-info">
+          원더영어더메타 · 탑다운그래머 영재영어연구소<br>
+          광주광역시 남구 제석로80번길 54 (봉선동)<br>
+          <a href="tel:0624560646">062-456-0646</a>
+        </p>
+      </div>
+
+      <div class="foot-col">
+        <h4>바로가기</h4>
+        <ul>
+          <li><a href="#system">원더 시스템</a></li>
+          <li><a href="#roadmap">초4 → 수능 로드맵</a></li>
+          <li><a href="#video">시강 · 설명 영상</a></li>
+          <li><a href="#director">원장 소개</a></li>
+          <li><a href="#contact">상담 · 레벨테스트</a></li>
+        </ul>
+      </div>
+
+      <div class="foot-col">
+        <h4>채널</h4>
+        <ul>
+          <li><a href="https://www.threads.com/@topdowngrammar" target="_blank" rel="noopener">Threads @topdowngrammar</a></li>
+          <li><a href="https://www.youtube.com/@topdowngrammar" target="_blank" rel="noopener">YouTube @topdowngrammar</a></li>
+          <li><a href="http://place.map.kakao.com/889233501" target="_blank" rel="noopener">카카오맵 위치</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <p>© <span id="year">2026</span> 탑다운그래머 영재영어연구소 · 원더영어더메타</p>
+      <p>상담 062-456-0646</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  'use strict';
+  document.documentElement.classList.remove('no-js');
+  document.documentElement.classList.add('js');
+
+  /* ---------------------------------------------- sticky header state */
+  var head = document.getElementById('siteHead');
+  var onScroll = function(){
+    if (window.scrollY > 8) head.classList.add('is-stuck');
+    else head.classList.remove('is-stuck');
+  };
+  onScroll();
+  window.addEventListener('scroll', onScroll, {passive:true});
+
+  /* ------------------------------------------------------ mobile nav */
+  var toggle = document.querySelector('.nav-toggle');
+  var mobileNav = document.getElementById('mobileNav');
+
+  function closeNav(){
+    document.body.classList.remove('nav-open');
+    toggle.setAttribute('aria-expanded','false');
+    toggle.setAttribute('aria-label','메뉴 열기');
+  }
+  function openNav(){
+    document.body.classList.add('nav-open');
+    toggle.setAttribute('aria-expanded','true');
+    toggle.setAttribute('aria-label','메뉴 닫기');
+  }
+  toggle.addEventListener('click', function(){
+    if (document.body.classList.contains('nav-open')) closeNav(); else openNav();
+  });
+  mobileNav.addEventListener('click', function(e){
+    if (e.target.closest('a')) closeNav();
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && document.body.classList.contains('nav-open')) {
+      closeNav();
+      toggle.focus();
+    }
+  });
+  window.addEventListener('resize', function(){
+    if (window.innerWidth >= 900) closeNav();
+  });
+
+  /* ---------------------------------------------------- reveal on scroll */
+  var items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, {rootMargin:'0px 0px -8% 0px', threshold:0.08});
+    items.forEach(function(el){ io.observe(el); });
+  } else {
+    items.forEach(function(el){ el.classList.add('is-in'); });
+  }
+
+  /* -------------------------------------------------- video facades */
+  document.querySelectorAll('.player').forEach(function(player){
+    var btn = player.querySelector('.player__btn');
+    if (!btn) return;
+    btn.addEventListener('click', function(){
+      var id = player.getAttribute('data-video');
+      var title = player.getAttribute('data-title') || '탑다운그래머 영상';
+      if (!id) return;
+      var frame = document.createElement('iframe');
+      frame.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1&rel=0&modestbranding=1&playsinline=1';
+      frame.title = title;
+      frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      frame.allowFullscreen = true;
+      frame.setAttribute('referrerpolicy','strict-origin-when-cross-origin');
+      player.innerHTML = '';
+      player.appendChild(frame);
+      frame.focus();
+    });
+  });
+
+  /* ------------------------------------------------------- inquiry form */
+  var form = document.getElementById('inquiryForm');
+  var out = document.getElementById('inquiryOut');
+  var preview = document.getElementById('inquiryPreview');
+  var copyBtn = document.getElementById('copyBtn');
+  var resetBtn = document.getElementById('resetBtn');
+  var status = document.getElementById('copyStatus');
+  var memo = document.getElementById('memo');
+  var memoCount = document.getElementById('memoCount');
+  var phone = document.getElementById('phone');
+  var grade = document.getElementById('grade');
+
+  memo.addEventListener('input', function(){
+    memoCount.textContent = memo.value.length + ' / 400';
+  });
+
+  phone.addEventListener('input', function(){
+    phone.value = phone.value.replace(/[^\d\-+ ]/g, '').slice(0, 20);
+  });
+
+  function buildMessage(){
+    var lines = ['[원더영어더메타 상담 문의]'];
+    lines.push('· 학생 학년: ' + grade.value);
+    lines.push('· 학부모 연락처: ' + phone.value.trim());
+    var text = memo.value.trim();
+    if (text) {
+      lines.push('· 문의 내용: ' + text.replace(/\n{2,}/g, '\n').replace(/\n/g, '\n  '));
+    } else {
+      lines.push('· 문의 내용: (상담 가능한 시간대와 궁금한 점을 적어 주세요)');
+    }
+    lines.push('');
+    lines.push('· 홈페이지에서 작성: topdowngrammar.com');
+    return lines.join('\n');
+  }
+
+  function validate(){
+    var ok = true;
+    [grade, phone].forEach(function(el){
+      var field = el.closest('.field');
+      if (!el.checkValidity()) {
+        ok = false;
+        field.style.setProperty('--invalid','1');
+        el.style.borderColor = '#B4453A';
+        el.style.boxShadow = '0 0 0 3px rgba(180,69,58,.10)';
+      } else {
+        el.style.borderColor = '';
+        el.style.boxShadow = '';
+      }
+    });
+    var invalidField = form.querySelector('select:invalid, input:invalid');
+    if (invalidField) invalidField.focus();
+    return ok;
+  }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if (!validate()) {
+      status.textContent = '';
+      return;
+    }
+    preview.textContent = buildMessage();
+    out.hidden = false;
+    status.textContent = '';
+    out.scrollIntoView({block:'nearest'});
+    copyBtn.focus({preventScroll:true});
+  });
+
+  copyBtn.addEventListener('click', function(){
+    var text = preview.textContent;
+    function done(){ status.textContent = '복사했습니다. 문자나 스레드 DM에 붙여 넣어 보내 주세요.'; }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done).catch(function(){ fallback(); });
+    } else {
+      fallback();
+    }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly','');
+      ta.style.position = 'fixed';
+      ta.style.top = '-1000px';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); }
+      catch(err){ status.textContent = '자동 복사가 어렵습니다. 문구를 길게 눌러 직접 복사해 주세요.'; }
+      document.body.removeChild(ta);
+    }
+  });
+
+  resetBtn.addEventListener('click', function(){
+    form.reset();
+    memoCount.textContent = '0 / 400';
+    out.hidden = true;
+    status.textContent = '';
+    [grade, phone].forEach(function(el){
+      el.style.borderColor = '';
+      el.style.boxShadow = '';
+    });
+    grade.focus();
+  });
+
+  /* ------------------------------------------------------------- year */
+  var y = document.getElementById('year');
+  if (y) y.textContent = String(new Date().getFullYear());
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "name": "원더영어더메타 · 탑다운그래머 영재영어연구소",
+  "alternateName": "Wonder English The Meta",
+  "url": "https://topdowngrammar.com",
+  "telephone": "+82-62-456-0646",
+  "hasMap": "http://place.map.kakao.com/889233501",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "제석로80번길 54",
+    "addressLocality": "광주광역시 남구",
+    "addressRegion": "광주광역시",
+    "addressCountry": "KR"
+  },
+  "sameAs": [
+    "https://www.threads.com/@topdowngrammar",
+    "https://www.youtube.com/@topdowngrammar"
+  ],
+  "founder": {
+    "@type": "Person",
+    "name": "Wonder",
+    "jobTitle": "원장"
+  },
+  "areaServed": "광주광역시 남구 봉선동",
+  "knowsLanguage": ["ko", "en"]
+}
+</script>
+</body>
+</html>
