@@ -1489,6 +1489,17 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
     return lines.join('\n');
   }
 
+  function fitSmsBody(message){
+    /* iOS Safari 는 sms: 본문이 대략 1,900바이트를 넘으면 잘리는 사례가 있어 여유를 둡니다 */
+    var MAX = 1500;
+    var enc = window.TextEncoder ? new TextEncoder() : null;
+    function bytes(s){ return enc ? enc.encode(s).length : unescape(encodeURIComponent(s)).length; }
+    if (bytes(message) <= MAX) return message;
+    var cut = message;
+    while (cut.length && bytes(cut + '…') > MAX) cut = cut.slice(0, cut.length - 10);
+    return cut + '…';
+  }
+
   function validate(){
     var ok = true;
     [grade, phone].forEach(function(el){
@@ -1516,8 +1527,9 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
     }
     var message = buildMessage();
     preview.textContent = message;
-    /* 문자 앱을 열 때 문구가 본문에 미리 채워지도록 sms: URI 에 붙입니다 */
-    smsBtn.setAttribute('href', SMS_TO + '?body=' + encodeURIComponent(message));
+    /* 문자 앱을 열 때 문구가 본문에 미리 채워지도록 sms: URI 에 붙입니다
+       (?&body= 는 Android(?body=)와 iOS(&body=) 양쪽에서 본문이 채워지는 혼합형) */
+    smsBtn.setAttribute('href', SMS_TO + '?&body=' + encodeURIComponent(fitSmsBody(message)));
     out.hidden = false;
     status.textContent = '';
     out.scrollIntoView({block:'nearest'});
