@@ -654,73 +654,38 @@ br.br-m{display:none}
 
 /* ---------------------------------------------------------------- director */
 .director{background:var(--paper)}
-.dir-grid{display:grid;gap:clamp(32px,4vw,56px);margin-top:clamp(38px,4.6vw,56px)}
-@media (min-width:900px){.dir-grid{grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);align-items:start}}
-.plate{
-  position:relative;background:var(--ink);color:var(--ivory);
-  padding:clamp(28px,3.4vw,40px);
-  box-shadow:0 30px 60px -46px rgba(15,23,42,.7);
-  overflow:hidden;
-}
-.plate::before{
-  content:"";position:absolute;right:-40px;top:-40px;width:200px;height:200px;border-radius:50%;
-  background:radial-gradient(circle,rgba(169,133,75,.22),transparent 68%);
-}
-.plate > *{position:relative}
-.plate__mono{
-  font-family:var(--serif);font-size:2.4rem;line-height:1;font-weight:500;color:var(--gold-soft);
-  border:1px solid rgba(198,168,119,.35);width:64px;height:64px;display:grid;place-items:center;
-  margin-bottom:clamp(22px,2.6vw,30px);
-}
-.plate__role{font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;color:rgba(246,244,238,.5)}
-.plate__name{
-  font-family:var(--serif);font-size:clamp(1.7rem,1.3rem + 1.6vw,2.2rem);font-weight:600;
-  letter-spacing:-.04em;margin-top:8px;line-height:1.3;
-}
-.plate__line{margin-top:6px;font-size:.9rem;color:rgba(246,244,238,.62)}
-.plate__list{margin-top:clamp(24px,3vw,32px);padding-top:20px;border-top:1px solid var(--cream-line-soft);display:grid;gap:9px}
-.plate__list li{font-size:.86rem;color:rgba(246,244,238,.78);display:flex;gap:10px;align-items:baseline;line-height:1.6}
-.plate__list li::before{content:"";width:5px;height:5px;flex:none;transform:translateY(-2px) rotate(45deg);background:var(--gold-soft);opacity:.85}
-.plate__foot{margin-top:clamp(22px,2.6vw,28px);font-size:.74rem;color:rgba(246,244,238,.42);letter-spacing:.02em}
-.plate__top{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:clamp(22px,2.6vw,30px)}
-.plate__top .plate__mono{margin-bottom:0}
-.plate__owl{display:block;height:clamp(46px,6vw,60px);width:auto;flex:none}
-.plate__tagline{margin-top:10px;font-size:.62rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-soft)}
 
-.cred-grid{display:grid;gap:0;border-top:1px solid var(--line)}
-.cred{
-  display:grid;grid-template-columns:minmax(0,7.6em) minmax(0,1fr);gap:6px 18px;align-items:baseline;
-  padding:16px 0;border-bottom:1px solid var(--line-soft);
+/* 공통 기준 띠 — 세 역할이 서는 같은 진열대 */
+.shelf-bar{
+  margin-top:clamp(30px,3.6vw,44px);
+  background:var(--ink);color:var(--ivory);
+  padding:clamp(15px,1.8vw,18px) clamp(20px,2.6vw,28px);
+  display:flex;align-items:center;gap:10px 22px;flex-wrap:wrap;
 }
-.cred dt{font-size:.76rem;letter-spacing:.08em;color:var(--slate-2);text-transform:uppercase}
-.cred dd{margin:0;font-size:.94rem;line-height:1.6;color:var(--ink-3);word-break:keep-all}
-.cred dd b{font-weight:600;color:var(--ink)}
-
-.fund{
-  margin-top:clamp(26px,3vw,34px);
-  border:1px solid rgba(169,133,75,.4);
-  background:linear-gradient(180deg,rgba(169,133,75,.07),rgba(169,133,75,.02));
-  padding:clamp(20px,2.4vw,26px);
-  display:grid;gap:8px;
+.shelf-bar__label{
+  font-size:.62rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--gold-soft);flex:none;
 }
-.fund__label{font-size:.64rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
-.fund__title{font-family:var(--serif);font-size:1.02rem;font-weight:600;line-height:1.55;letter-spacing:-.02em;word-break:keep-all}
-.fund__meta{font-size:.82rem;color:var(--slate)}
-.fund__meta b{color:var(--emerald);font-weight:700}
-
-.dir-map{
-  margin-top:clamp(28px,3.4vw,38px);border:1px solid var(--line);background:var(--paper);
-  padding:clamp(20px,2.6vw,26px);
-  display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;
+.shelf-bar ul{display:flex;flex-wrap:wrap;align-items:center;gap:8px 0}
+.shelf-bar li{font-size:.84rem;line-height:1.5;color:rgba(246,244,238,.84);display:flex;align-items:center}
+.shelf-bar li+li::before{
+  content:"";width:4px;height:4px;flex:none;transform:rotate(45deg);
+  background:var(--gold-soft);opacity:.8;margin:0 14px;
 }
-.dir-map__info{display:flex;flex-direction:column;gap:5px;min-width:0}
-.dir-map__info b{font-size:.94rem;font-weight:600}
-.dir-map__info span{font-size:.84rem;color:var(--slate);line-height:1.5}
-.dir-map .btn{flex:none}
+@media (max-width:639px){
+  .shelf-bar{display:block}
+  .shelf-bar ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 16px;margin-top:10px}
+  .shelf-bar li{position:relative;padding-left:13px;font-size:.82rem}
+  .shelf-bar li::before,
+  .shelf-bar li+li::before{
+    content:"";position:absolute;left:0;top:.62em;width:4px;height:4px;margin:0;
+    transform:rotate(45deg);background:var(--gold-soft);opacity:.8;
+  }
+}
 
-/* teaching team */
-.team{margin-top:clamp(46px,5.4vw,68px);padding-top:clamp(34px,4vw,48px);border-top:1px solid var(--line)}
-.team__head{display:grid;gap:14px 36px;margin-bottom:clamp(24px,2.8vw,32px)}
+/* 세 역할 — 같은 크기·같은 구조의 카드 */
+.team{margin-top:clamp(38px,4.6vw,56px)}
+.team__head{display:grid;gap:14px 36px;margin-bottom:clamp(22px,2.6vw,30px)}
 @media (min-width:820px){.team__head{grid-template-columns:minmax(0,1fr) minmax(0,.92fr);align-items:end}}
 .team__label{font-size:.68rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
 .team__title{
@@ -730,8 +695,16 @@ br.br-m{display:none}
 .team__sub{font-size:.88rem;line-height:1.78;color:var(--slate);word-break:keep-all}
 .team__sub b{font-weight:600;color:var(--ink-3)}
 .team-grid{display:grid;gap:1px;background:var(--line);border-block:1px solid var(--line)}
-@media (min-width:820px){.team-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.mcard{background:var(--paper);display:flex;flex-direction:column;padding:clamp(24px,2.8vw,32px) clamp(20px,2.4vw,28px)}
+@media (min-width:900px){.team-grid--three{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.mcard{background:var(--paper);display:flex;flex-direction:column;padding:clamp(24px,2.8vw,30px) clamp(16px,2vw,26px)}
+.mcard__head{display:block}
+.mcard__body{display:flex;flex-direction:column;flex:1}
+/* 태블릿: 역할 옆에 설명을 나란히 두어 카드가 가로로 비지 않게 */
+@media (min-width:640px) and (max-width:899px){
+  .mcard{display:grid;grid-template-columns:minmax(0,196px) minmax(0,1fr);column-gap:clamp(24px,3.4vw,40px);align-items:start}
+  .mcard__desc{margin-top:0}
+  .mcard__note{margin-top:18px}
+}
 .mcard__role{font-size:.68rem;font-weight:600;letter-spacing:.1em;color:var(--gold);line-height:1.7}
 .mcard__name{
   margin-top:10px;font-family:var(--serif);font-weight:600;
@@ -750,6 +723,32 @@ br.br-m{display:none}
   line-height:1.72;letter-spacing:-.02em;color:var(--emerald);
 }
 .mcard__meta{display:block;margin-top:10px;font-family:var(--sans);font-size:.8rem;font-weight:400;line-height:1.7;letter-spacing:0;color:var(--slate)}
+.mcard__specs-label{font-size:.68rem;font-weight:600;letter-spacing:.1em;color:var(--gold);margin-bottom:10px}
+.mcard__specs{display:grid;gap:7px}
+.mcard__specs li{position:relative;padding-left:14px;font-size:.82rem;line-height:1.62;color:var(--slate);word-break:keep-all}
+.mcard__specs li::before{content:"";position:absolute;left:0;top:.62em;width:4px;height:4px;transform:rotate(45deg);background:var(--gold-soft)}
+
+.fund{
+  margin-top:clamp(30px,3.6vw,40px);
+  border:1px solid rgba(169,133,75,.4);
+  background:linear-gradient(180deg,rgba(169,133,75,.07),rgba(169,133,75,.02));
+  padding:clamp(20px,2.4vw,26px);
+  display:grid;gap:8px;
+}
+.fund__label{font-size:.64rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.fund__title{font-family:var(--serif);font-size:1.02rem;font-weight:600;line-height:1.55;letter-spacing:-.02em;word-break:keep-all}
+.fund__meta{font-size:.82rem;color:var(--slate)}
+.fund__meta b{color:var(--emerald);font-weight:700}
+
+.dir-map{
+  margin-top:clamp(18px,2.2vw,22px);border:1px solid var(--line);background:var(--paper);
+  padding:clamp(20px,2.6vw,26px);
+  display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;
+}
+.dir-map__info{display:flex;flex-direction:column;gap:5px;min-width:0}
+.dir-map__info b{font-size:.94rem;font-weight:600}
+.dir-map__info span{font-size:.84rem;color:var(--slate);line-height:1.5}
+.dir-map .btn{flex:none}
 
 /* ---------------------------------------------------------------- contact */
 .contact{position:relative;overflow:hidden}
@@ -891,7 +890,7 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
       <a href="#roadmap">로드맵</a>
       <a href="#track">레벨 트랙</a>
       <a href="#video">시강 영상</a>
-      <a href="#director">원장</a>
+      <a href="#director">강사진</a>
       <a href="#contact">상담 안내</a>
     </nav>
 
@@ -913,7 +912,7 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
       <li><a href="#roadmap">예비초4 → 수능 로드맵 <span>02</span></a></li>
       <li><a href="#track">레벨 트랙 · 네 개의 출발점 <span>03</span></a></li>
       <li><a href="#video">시강 · 설명 영상 <span>04</span></a></li>
-      <li><a href="#director">원장 소개 <span>05</span></a></li>
+      <li><a href="#director">시스템 · 강사진 <span>05</span></a></li>
       <li><a href="#contact">상담 · 레벨테스트 <span>06</span></a></li>
       <li><a class="btn btn--primary" href="tel:0624560646">전화 상담 062-456-0646</a></li>
     </ul>
@@ -1098,7 +1097,7 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
             사실은 발견하고 이해하는 학습이<br class="br-m">
             가장 빠른 길.
           </blockquote>
-          <figcaption><b>원더 원장</b> · CEO저널 인터뷰에서</figcaption>
+          <figcaption><b>대표 원장</b> · CEO저널 인터뷰에서</figcaption>
         </div>
       </figure>
     </div>
@@ -1338,137 +1337,135 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
   <section class="sect director" id="director" aria-labelledby="directorTitle">
     <div class="wrap">
       <div class="sec-head reveal">
-        <p class="sec-label"><span>05</span> Director</p>
-        <h2 class="sec-title" id="directorTitle">가르치는 사람이<br>기준을 만듭니다.</h2>
+        <p class="sec-label"><span>05</span> System &amp; Team</p>
+        <h2 class="sec-title" id="directorTitle">사람이 아니라<br>원더의 시스템이<br>가르칩니다.</h2>
         <p class="sec-sub">
-          영어교육을 전공하고<br>
-          외국어고등학교와 대학에서 가르친 경험,<br>
-          그리고 그 위에 쌓은 자격이<br class="br-m">
-          이 커리큘럼의 근거입니다.<br>
-          수업도, 시험지도, 첨삭도<br>
-          원장의 손을 거칩니다.
+          전 반이 같은 교재와 시험지,<br class="br-m">
+          같은 첨삭 기준으로 움직입니다.<br>
+          원장은 그 기준을 설계하고<br class="br-m">
+          전 반 학습 데이터를 총괄하며,<br>
+          단계별 전담 선생님이<br class="br-m">
+          같은 시스템 안에서 수업합니다.
         </p>
       </div>
 
-      <div class="dir-grid">
-        <div class="plate reveal">
-          <div class="plate__top">
-            <div class="plate__mono" aria-hidden="true">W</div>
-            <img class="plate__owl" src="./assets/logo-owl-head-on-dark.png" alt="원더영어더메타 부엉이 로고" width="420" height="348" decoding="async">
-          </div>
-          <p class="plate__role">Director · 원장</p>
-          <p class="plate__name">Wonder</p>
-          <p class="plate__line" style="margin-top:2px;color:var(--gold-soft);font-size:.82rem;letter-spacing:.02em">원더 원장</p>
-          <p class="plate__line">원더영어더메타 · 탑다운그래머 영재영어연구소</p>
-          <p class="plate__tagline">Think deeper. Fly higher.</p>
-          <ul class="plate__list">
-            <li>영어교육 학사 · 석사 · 박사</li>
-            <li>前 D외고 교사 (중등정교사)</li>
-            <li>前 대학 강사</li>
-            <li>CELTA · TESOL · 한국어강사 2·3급</li>
-          </ul>
-          <p class="plate__foot">광주 봉선동 · 서울 대치동</p>
-        </div>
-
-        <div class="dir-body">
-          <dl class="cred-grid reveal">
-            <div class="cred">
-              <dt>전공</dt>
-              <dd>영어교육학 <b>학사 · 석사 · 박사</b></dd>
-            </div>
-            <div class="cred">
-              <dt>학교</dt>
-              <dd><b>前 D외고 교사</b> ·<br class="br-m"> 중등정교사 자격</dd>
-            </div>
-            <div class="cred">
-              <dt>대학</dt>
-              <dd><b>前 대학 강사</b> · TOEFL · IELTS<br class="br-m"> 전임 강의</dd>
-            </div>
-            <div class="cred">
-              <dt>국제 자격</dt>
-              <dd><b>CELTA</b> (Cambridge, 전 세계 영어교사 자격) ·<br class="br-m"> <b>TESOL</b> (Cal State U.)</dd>
-            </div>
-            <div class="cred">
-              <dt>한국어</dt>
-              <dd>한국어강사 <b>2급 · 3급</b></dd>
-            </div>
-            <div class="cred">
-              <dt>현장</dt>
-              <dd>대치동 연계 및<br class="br-m"> <b>영재고 합격 사례</b></dd>
-            </div>
-          </dl>
-
-          <div class="fund reveal">
-            <p class="fund__label">Publication</p>
-            <p class="fund__title">『15일 만에 끝내는 이해 중심 영문법, 탑다운 그래머』</p>
-            <p class="fund__meta">와디즈 펀딩 목표 금액 <b>700%</b> 달성</p>
-          </div>
-
-          <div class="dir-map reveal">
-            <div class="dir-map__info">
-              <b>원더영어더메타 · 봉선동</b>
-              <span>광주광역시 남구 제석로80번길 54 (봉선동)</span>
-            </div>
-            <a class="btn btn--ghost btn--sm" href="http://place.map.kakao.com/889233501" target="_blank" rel="noopener">
-              카카오맵에서 보기
-              <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M6 3h7v7M13 3 6.5 9.5M4 5.5v6.5h6.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </a>
-          </div>
-        </div>
+      <div class="shelf-bar reveal">
+        <p class="shelf-bar__label">Common Standard</p>
+        <ul>
+          <li>자체 교재</li>
+          <li>변형 시험지</li>
+          <li>서술형 첨삭 기준</li>
+          <li>원장 총괄 피드백</li>
+        </ul>
       </div>
 
       <div class="team">
         <div class="team__head reveal">
           <div>
-            <p class="team__label">Teaching Team · 전담 강사진</p>
-            <h3 class="team__title">같은 구조 위에서,<br>반마다 다른 호흡.</h3>
+            <p class="team__label">Three Roles · 같은 진열대</p>
+            <h3 class="team__title">역할은 셋,<br>기준은 하나.</h3>
           </div>
           <p class="team__sub">
-            원장 직강 반도, 전담 강사 반도<br class="br-m">
-            같은 탑다운 구조 위에서 움직입니다.<br>
-            아이의 출발점과 성향에 따라<br class="br-m">
-            더 잘 맞는 반을 고르시면 됩니다.
+            원장도, 전담 선생님도<br>
+            같은 교재와 시험지,<br>
+            같은 첨삭 기준 위에서 가르칩니다.<br>
+            아이의 출발점에 맞는 단계를 고르시면,<br>
+            어느 반이든 같은 시스템이 이어집니다.
           </p>
         </div>
 
-        <div class="team-grid">
+        <div class="team-grid team-grid--three">
           <article class="mcard reveal">
-            <p class="mcard__role">BASIC · ADVANCED 전담</p>
-            <h4 class="mcard__name">지후샘</h4>
-            <p class="mcard__desc">
-              원장이 설계한 탑다운 교안과 변형 시험지를<br>
-              그대로 쓰는 반입니다.<br>
-              기준은 같고,<br class="br-m">
-              아이의 속도에 맞춘 창의적이고<br class="br-m">
-              따뜻한 호흡이 더해집니다.<br>
-              급하게 몰아붙이지 않아도<br class="br-m">
-              기초에서 심화까지 끝까지 이어집니다.
-            </p>
-            <p class="mcard__note">
-              원장 반으로 승격했다가<br>
-              “선생님 반에서 더 재밌고 편하게<br class="br-m">
-              다지고 싶다”며<br>
-              스스로 돌아온 학생이 있을 만큼,<br>
-              아이들의 신뢰가 두터운 반입니다.
-            </p>
+            <div class="mcard__head">
+              <p class="mcard__role">시스템 설계 · 커리큘럼 총괄</p>
+              <h4 class="mcard__name">대표 원장</h4>
+            </div>
+            <div class="mcard__body">
+              <p class="mcard__desc">
+                모든 반의 교재와 시험지,<br>
+                첨삭 기준을 직접 설계하고,<br>
+                전 반 학습 데이터를 총괄해<br>
+                다음 커리큘럼에 반영합니다.
+              </p>
+              <div class="mcard__note">
+                <p class="mcard__specs-label">경력 · 자격</p>
+                <ul class="mcard__specs">
+                  <li>영어교육학 학·석·박사 수료</li>
+                  <li>前 D외고 교사 (중등정교사)</li>
+                  <li>現 대학강사</li>
+                  <li>Cambridge CELTA</li>
+                  <li>Cal State U. TESOL</li>
+                  <li>한국어교사 2·3급</li>
+                </ul>
+              </div>
+            </div>
           </article>
 
           <article class="mcard reveal">
-            <p class="mcard__role">START 무선행 · 예비초4 ~ 중등 기초반</p>
-            <h4 class="mcard__name">우성샘</h4>
-            <p class="mcard__desc">
-              문법을 처음 시작하거나<br class="br-m">
-              기초가 비어 있는 아이를 위한 반입니다.<br>
-              8품사와 문장 구조를<br class="br-m">
-              아이 눈높이에서 가장 친절하고 정확하게,<br>
-              첫 단추부터 잡아 줍니다.
-            </p>
-            <div class="mcard__note">
-              <blockquote class="mcard__quote">아무것도 몰라도 돼요.<br>나갈 땐 달라져 있을 겁니다.</blockquote>
-              <span class="mcard__meta">본원 중등 1:1 내신 지도로<br class="br-m"> 꼼꼼함을 먼저 검증받았습니다.</span>
+            <div class="mcard__head">
+              <p class="mcard__role">중등 · 내신 전담</p>
+              <h4 class="mcard__name">지후샘</h4>
+            </div>
+            <div class="mcard__body">
+              <p class="mcard__desc">
+                원더의 탑다운 커리큘럼과<br>
+                훈련 기준을 가장 정확하게<br>
+                구현하는 전담 선생님입니다.<br>
+                중등 내신과 수행평가까지<br>
+                같은 기준으로 이어 갑니다.
+              </p>
+              <p class="mcard__note">
+                상위 반에 올라갔다가<br>
+                “선생님 반에서 더 편하게<br>
+                다지고 싶다”며 돌아온<br>
+                학생이 있을 만큼,<br>
+                아이들의 신뢰가 두터운 반입니다.
+              </p>
+            </div>
+          </article>
+
+          <article class="mcard reveal">
+            <div class="mcard__head">
+              <p class="mcard__role">예비초4 ~ 중등 기초 입문 전담</p>
+              <h4 class="mcard__name">우성샘</h4>
+            </div>
+            <div class="mcard__body">
+              <p class="mcard__desc">
+                문법을 처음 시작하거나<br>
+                기초가 비어 있는 아이를<br>
+                위한 반입니다.<br>
+                8품사와 문장 구조를<br>
+                아이 눈높이에서<br>
+                가장 친절하고 정확하게,<br>
+                첫 단추부터 잡아 줍니다.
+              </p>
+              <div class="mcard__note">
+                <blockquote class="mcard__quote">아무것도 몰라도 돼요.<br>나갈 땐 달라져 있을 겁니다.</blockquote>
+                <span class="mcard__meta">본원 중등 1:1 내신 지도로<br>꼼꼼함을 먼저 검증받았습니다.</span>
+              </div>
             </div>
           </article>
         </div>
+      </div>
+
+      <div class="fund reveal">
+        <p class="fund__label">System Textbook</p>
+        <p class="fund__title">『15일 만에 끝내는<br class="br-m">
+          이해 중심 영문법,<br class="br-m">
+          탑다운 그래머』</p>
+        <p class="fund__meta">전 반 수업의 기준이 되는 교재 ·<br class="br-m">
+          와디즈 펀딩 목표 금액 <b>700%</b> 달성</p>
+      </div>
+
+      <div class="dir-map reveal">
+        <div class="dir-map__info">
+          <b>원더영어더메타 · 봉선동</b>
+          <span>광주광역시 남구 제석로80번길 54 (봉선동)</span>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="http://place.map.kakao.com/889233501" target="_blank" rel="noopener">
+          카카오맵에서 보기
+          <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M6 3h7v7M13 3 6.5 9.5M4 5.5v6.5h6.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
       </div>
     </div>
   </section>
@@ -1626,7 +1623,7 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
           <li><a href="#roadmap">예비초4 → 수능 로드맵</a></li>
           <li><a href="#track">레벨 트랙</a></li>
           <li><a href="#video">시강 · 설명 영상</a></li>
-          <li><a href="#director">원장 소개</a></li>
+          <li><a href="#director">시스템 · 강사진</a></li>
           <li><a href="#contact">상담 · 레벨테스트</a></li>
         </ul>
       </div>
@@ -1889,7 +1886,7 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
   "founder": {
     "@type": "Person",
     "name": "Wonder",
-    "jobTitle": "원장"
+    "jobTitle": "대표 원장"
   },
   "areaServed": "광주광역시 남구 봉선동",
   "description": "예비초4부터 고3까지, 무선행·기초선행·심화선행·고도선행 네 개의 레벨 트랙과 영재고·과학고 특별반으로 운영하는 탑다운 영어. 겨울방학 1월 7일 개강.",
