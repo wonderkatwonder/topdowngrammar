@@ -19,7 +19,8 @@
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
 
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230F172A'/%3E%3Cg stroke='%23F6F4EE' stroke-width='2' stroke-linecap='round' fill='none'%3E%3Cpath d='M8 8h16'/%3E%3Cpath d='M16 8v16'/%3E%3Cpath d='M11.5 19.5 16 24l4.5-4.5'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="icon" type="image/png" sizes="64x64" href="./assets/favicon.png">
+<link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
 
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -187,6 +188,7 @@ ol,ul{padding:0;list-style:none}
 .brand__txt{display:flex;flex-direction:column;line-height:1.1}
 .brand__name{font-family:var(--serif);font-weight:600;font-size:1.06rem;letter-spacing:-.03em}
 .brand__sub{font-size:.56rem;letter-spacing:.2em;text-transform:uppercase;color:var(--slate-2);margin-top:3px}
+.brand__logo{display:block;width:auto;height:clamp(23px,2.9vw,29px);flex:none}
 .nav{display:none;align-items:center;gap:clamp(18px,2.4vw,34px)}
 .nav a{
   font-size:.9rem;font-weight:500;color:var(--ink-3);position:relative;padding-block:6px;
@@ -604,6 +606,10 @@ ol,ul{padding:0;list-style:none}
 .plate__list li{font-size:.86rem;color:rgba(246,244,238,.78);display:flex;gap:10px;align-items:baseline;line-height:1.6}
 .plate__list li::before{content:"";width:5px;height:5px;flex:none;transform:translateY(-2px) rotate(45deg);background:var(--gold-soft);opacity:.85}
 .plate__foot{margin-top:clamp(22px,2.6vw,28px);font-size:.74rem;color:rgba(246,244,238,.42);letter-spacing:.02em}
+.plate__top{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:clamp(22px,2.6vw,30px)}
+.plate__top .plate__mono{margin-bottom:0}
+.plate__owl{display:block;height:clamp(46px,6vw,60px);width:auto;flex:none}
+.plate__tagline{margin-top:10px;font-size:.62rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-soft)}
 
 .cred-grid{display:grid;gap:0;border-top:1px solid var(--line)}
 .cred{
@@ -719,6 +725,7 @@ ol,ul{padding:0;list-style:none}
 @media (min-width:760px){.foot-grid{grid-template-columns:1.4fr 1fr 1fr;gap:40px}}
 .foot-brand{display:flex;align-items:center;gap:11px;color:var(--ivory)}
 .foot-brand .brand__mark{color:var(--ivory)}
+.foot-brand .brand__logo--foot{height:25px}
 .foot-brand .brand__name{font-family:var(--serif);font-size:1.06rem;font-weight:600;letter-spacing:-.03em}
 .foot-brand .brand__sub{font-size:.54rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(246,244,238,.4)}
 .foot-info{font-size:.82rem;line-height:1.85;margin-top:16px}
@@ -761,12 +768,10 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
 <header class="site-head" id="siteHead">
   <div class="wrap head-in">
     <a class="brand" href="#top" aria-label="탑다운그래머 영재영어연구소, 맨 위로">
-      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
-        <path d="M6 6.5h20M16 6.5V25M10.5 19.5 16 25l5.5-5.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
+      <img class="brand__logo" src="./assets/logo-tdg-on-light.png" alt="" width="640" height="246" decoding="async">
       <span class="brand__txt">
         <span class="brand__name">탑다운그래머</span>
-        <span class="brand__sub">Top-Down Grammar Institute</span>
+        <span class="brand__sub">Wonder English The Meta</span>
       </span>
     </a>
 
@@ -1127,11 +1132,15 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
 
       <div class="dir-grid">
         <div class="plate reveal">
-          <div class="plate__mono" aria-hidden="true">W</div>
+          <div class="plate__top">
+            <div class="plate__mono" aria-hidden="true">W</div>
+            <img class="plate__owl" src="./assets/logo-owl-head-on-dark.png" alt="원더영어더메타 부엉이 로고" width="420" height="348" decoding="async">
+          </div>
           <p class="plate__role">Director · 원장</p>
           <p class="plate__name">Wonder</p>
           <p class="plate__line" style="margin-top:2px;color:var(--gold-soft);font-size:.82rem;letter-spacing:.02em">원더 원장</p>
           <p class="plate__line">원더영어더메타 · 탑다운그래머 영재영어연구소</p>
+          <p class="plate__tagline">Think deeper. Fly higher.</p>
           <ul class="plate__list">
             <li>영어교육 학사 · 석사 · 박사</li>
             <li>前 D외고 교사 (중등정교사)</li>
@@ -1312,12 +1321,10 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
     <div class="foot-grid">
       <div>
         <div class="foot-brand">
-          <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
-            <path d="M6 6.5h20M16 6.5V25M10.5 19.5 16 25l5.5-5.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
+          <img class="brand__logo brand__logo--foot" src="./assets/logo-tdg-on-dark.png" alt="" width="640" height="246" decoding="async">
           <span class="brand__txt">
             <span class="brand__name">탑다운그래머</span>
-            <span class="brand__sub">Top-Down Grammar Institute</span>
+            <span class="brand__sub">Wonder English The Meta</span>
           </span>
         </div>
         <p class="foot-info">
