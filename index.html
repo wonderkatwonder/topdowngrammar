@@ -31,7 +31,7 @@
   ============================================================================
   탑다운그래머 · 원더영어더메타  |  landing page draft (single file)
   ----------------------------------------------------------------------------
-  · 모든 문구는 원장 공개 프로필(스레드 @topdowngrammar), 보도 인터뷰,
+  · 모든 문구는 원장 공개 프로필, 보도 인터뷰,
     확인된 학원 정보(카카오맵 place 889233501)에 근거했습니다.
     확인되지 않은 수치·후기·합격 실적은 넣지 않았습니다.
   · 시강 영상: 아래 #video 섹션의 [data-video] 값이 재생할 유튜브 ID입니다.
@@ -1198,7 +1198,7 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
         <h2 class="sec-title" id="contactTitle">레벨테스트와 상담은<br>아이의 현재 위치에서 시작합니다.</h2>
         <p class="sec-sub">
           지금 학년과 영어 상태를 알려 주시면, 상담에서 확인할 부분을 먼저 정리해 두겠습니다.
-          전화가 가장 빠르고, 문자나 스레드 DM도 괜찮습니다.
+          전화가 가장 빠르고, 문자나 인스타그램 DM도 괜찮습니다.
         </p>
       </div>
 
@@ -1224,8 +1224,8 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
               <dd><a href="http://place.map.kakao.com/889233501" target="_blank" rel="noopener">카카오맵에서 위치 보기</a></dd>
             </div>
             <div class="contact-item">
-              <dt>Threads</dt>
-              <dd><a href="https://www.threads.com/@topdowngrammar" target="_blank" rel="noopener">@topdowngrammar</a></dd>
+              <dt>Instagram</dt>
+              <dd><a href="https://www.instagram.com/beyond_n_above_36/" target="_blank" rel="noopener">@beyond_n_above_36</a></dd>
             </div>
             <div class="contact-item">
               <dt>YouTube</dt>
@@ -1284,7 +1284,7 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
               <button class="btn btn--primary" type="submit">상담 문의 문구 만들기</button>
             </div>
             <p class="form-note">
-              이 페이지는 입력한 내용을 서버로 보내지 않습니다. 만들어진 문구를 복사해 문자나 스레드 DM으로 보내시거나,
+              이 페이지는 입력한 내용을 서버로 보내지 않습니다. 만들어진 문구를 복사해 문자나 인스타그램 DM으로 보내시거나,
               <a href="tel:0624560646" style="text-decoration:underline;text-underline-offset:2px">062-456-0646</a>으로 전화해 주세요.
             </p>
           </form>
@@ -1294,7 +1294,7 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
             <pre id="inquiryPreview"></pre>
             <div class="out__actions">
               <button class="btn btn--primary btn--sm" type="button" id="copyBtn">문구 복사</button>
-              <a class="btn btn--ghost btn--sm" href="https://www.threads.com/@topdowngrammar" target="_blank" rel="noopener">스레드로 보내기</a>
+              <a class="btn btn--ghost btn--sm" href="https://www.instagram.com/beyond_n_above_36/" target="_blank" rel="noopener">인스타그램 DM 보내기</a>
               <button class="btn btn--ghost btn--sm" type="button" id="resetBtn">다시 작성</button>
             </div>
             <p class="out__status" id="copyStatus" role="status" aria-live="polite"></p>
@@ -1341,7 +1341,7 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
       <div class="foot-col">
         <h4>채널</h4>
         <ul>
-          <li><a href="https://www.threads.com/@topdowngrammar" target="_blank" rel="noopener">Threads @topdowngrammar</a></li>
+          <li><a href="https://www.instagram.com/beyond_n_above_36/" target="_blank" rel="noopener">Instagram @beyond_n_above_36</a></li>
           <li><a href="https://www.youtube.com/@topdowngrammar" target="_blank" rel="noopener">YouTube @topdowngrammar</a></li>
           <li><a href="http://place.map.kakao.com/889233501" target="_blank" rel="noopener">카카오맵 위치</a></li>
         </ul>
@@ -1505,7 +1505,7 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
 
   copyBtn.addEventListener('click', function(){
     var text = preview.textContent;
-    function done(){ status.textContent = '복사했습니다. 문자나 스레드 DM에 붙여 넣어 보내 주세요.'; }
+    function done(){ status.textContent = '복사했습니다. 문자나 인스타그램 DM에 붙여 넣어 보내 주세요.'; }
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(done).catch(function(){ fallback(); });
     } else {
@@ -1560,7 +1560,7 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
     "addressCountry": "KR"
   },
   "sameAs": [
-    "https://www.threads.com/@topdowngrammar",
+    "https://www.instagram.com/beyond_n_above_36/",
     "https://www.youtube.com/@topdowngrammar"
   ],
   "founder": {
