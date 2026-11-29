@@ -852,6 +852,26 @@ br.br-m{display:none}
   font-size:.74rem;color:rgba(246,244,238,.38);letter-spacing:.01em;
 }
 
+/* ---------------------------------------------------------- visual strips */
+.vstrip{
+  margin-top:clamp(20px,2.4vw,28px);
+  display:grid;gap:1px;
+  background:var(--line);border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;
+}
+@media (min-width:760px){.vstrip{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.vstrip figure{margin:0;background:var(--paper);position:relative}
+.vstrip img,.brandrail img{display:block;width:100%;height:auto}
+.brandrail{
+  margin-top:clamp(30px,3.6vw,46px);
+  display:grid;gap:1px;
+  background:var(--line);border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;
+}
+@media (min-width:700px){.brandrail{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.brandrail figure{margin:0;background:var(--paper)}
+@media print{.vstrip,.brandrail{break-inside:avoid}}
+
 /* ---------------------------------------------------------------- motion */
 @media (max-width:380px){
   .hero-title em{white-space:normal}
@@ -1054,6 +1074,21 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
           먼저 이해하고 그 위에 암기를 더할 때,<br class="br-m">
           비로소 흔들리지 않는 실력이 됩니다.
         </p>
+      </div>
+
+      <div class="vstrip reveal" role="group" aria-label="과녁으로 보는 양치기와 탑다운의 차이">
+        <figure>
+          <img src="assets/target-scatter.jpg" width="1100" height="629" loading="lazy" decoding="async"
+               alt="과녁 주변에 흩어진 화살들 — 수백 발을 쏘고 그중 몇 발의 10점을 기대하는 모습">
+        </figure>
+        <figure>
+          <img src="assets/target-ten.jpg" width="1100" height="628" loading="lazy" decoding="async"
+               alt="과녁 한가운데 모인 화살들 — 10점 쏘는 법을 알고 쏜 결과">
+        </figure>
+        <figure>
+          <img src="assets/target-owl.jpg" width="1100" height="628" loading="lazy" decoding="async"
+               alt="원더영어더메타 브랜드 카드 — 운이 아닌, 실력의 10점. 사고하는 영어 원더영어더메타">
+        </figure>
       </div>
 
       <div class="pillars reveal">
@@ -1261,6 +1296,25 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
           <p class="tcard__desc">원서 교재와 고난도 구조 독해, 서술형까지.<br>영어에 쓰는 시간을 줄여 수과학 시간을 확보합니다.</p>
         </li>
       </ol>
+
+      <div class="brandrail reveal" role="group" aria-label="원더영어더메타 브랜드 캠페인 이미지">
+        <figure>
+          <img src="assets/brand-ai-era.jpg" width="1100" height="628" loading="lazy" decoding="async"
+               alt="AI가 정답을 알려주는 시대 — 스마트 안경 화면에 ‘What matters most in learning English?’ 퀴즈가 떠 있다">
+        </figure>
+        <figure>
+          <img src="assets/brand-structure.jpg" width="1100" height="628" loading="lazy" decoding="async"
+               alt="암기를 넘어 지식을 구성하는 힘 — 나무로 만든 기하 구조물과 설계 도면">
+        </figure>
+        <figure>
+          <img src="assets/brand-wonder.jpg" width="1100" height="629" loading="lazy" decoding="async"
+               alt="‘무엇’에서 ‘왜’와 ‘어떻게’로 — wonder 사전 표제어와 뜻풀이">
+        </figure>
+        <figure>
+          <img src="assets/brand-fly.jpg" width="1100" height="629" loading="lazy" decoding="async"
+               alt="더 깊게 사고하고 더 높이 나는 아이들 — 구름 위로 상승하는 독수리">
+        </figure>
+      </div>
 
       <div class="winter reveal">
         <div>
