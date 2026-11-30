@@ -296,8 +296,15 @@ ol,ul{padding:0;list-style:none}
   font-size:.86rem;font-weight:600;color:var(--ink-3);
 }
 .review > summary::-webkit-details-marker{display:none}
-.review > summary::after{content:"+";font-size:1.1rem;color:var(--slate-2);line-height:1}
-.review[open] > summary::after{content:"−"}
+.review > summary::after{
+  content:"";flex:none;width:11px;height:11px;opacity:.6;
+  background:
+    linear-gradient(currentColor,currentColor) center/11px 1px no-repeat,
+    linear-gradient(currentColor,currentColor) center/1px 11px no-repeat;
+}
+.review[open] > summary::after{
+  background:linear-gradient(currentColor,currentColor) center/11px 1px no-repeat;
+}
 .review > summary:hover{background:#FBFAF6}
 .review__list{padding:0 18px 8px;border-top:1px solid var(--line-soft)}
 .review__item{padding:16px 0;border-bottom:1px solid var(--line-soft)}
