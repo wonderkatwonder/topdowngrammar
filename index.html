@@ -177,6 +177,8 @@ br.br-m{display:none}
 .btn--outline-light{--btn-bg:transparent;--btn-fg:var(--ivory);--btn-bd:rgba(246,244,238,.32)}
 .btn--outline-light:hover{--btn-bg:rgba(246,244,238,.1);--btn-bd:rgba(246,244,238,.6)}
 .btn--sm{min-height:44px;padding:0 1.15em;font-size:.86rem}
+.btn--gold{--btn-bg:var(--gold);--btn-bd:var(--gold);--btn-fg:#fff}
+.btn--gold:hover{--btn-bg:#6F5124;--btn-bd:#6F5124}
 
 /* ---------------------------------------------------------------- header */
 .site-head{
@@ -289,6 +291,17 @@ br.br-m{display:none}
 @media (max-width:519px){.hero-meta .dot{display:none}}
 .hero-meta a{text-decoration:underline;text-decoration-color:rgba(15,23,42,.25);text-underline-offset:3px}
 .hero-meta a:hover{text-decoration-color:var(--emerald);color:var(--emerald)}
+.hero-diag{
+  display:flex;align-items:center;flex-wrap:wrap;gap:10px 16px;
+  margin-top:clamp(18px,2vw,24px);
+}
+.hero-diag .btn{flex:0 0 auto}
+.hero-diag__m{font-size:.82rem;line-height:1.6;color:var(--slate);word-break:keep-all}
+@media (max-width:459px){
+  .hero-diag{flex-direction:column;align-items:stretch;gap:9px}
+  .hero-diag .btn{width:100%}
+  .hero-diag__m{text-align:center}
+}
 .hero-meta .dot{width:3px;height:3px;border-radius:50%;background:currentColor;opacity:.5}
 
 /* blueprint card */
@@ -763,6 +776,17 @@ br.br-m{display:none}
 .contact-grid{display:grid;gap:clamp(34px,4.4vw,60px);margin-top:clamp(34px,4vw,50px)}
 @media (min-width:940px){.contact-grid{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);align-items:start}}
 .contact-lead{font-size:clamp(.98rem,.94rem + .3vw,1.08rem);line-height:1.85;color:rgba(246,244,238,.72);word-break:keep-all;max-width:44ch}
+.contact-diag{
+  display:flex;align-items:baseline;flex-wrap:wrap;gap:3px 12px;
+  margin-top:clamp(18px,2vw,24px);padding:14px 16px;
+  border:1px solid rgba(198,168,119,.4);border-radius:var(--radius);
+  background:rgba(198,168,119,.06);
+  transition:border-color .25s var(--ease),background .25s var(--ease);
+}
+.contact-diag:hover{border-color:var(--gold-soft);background:rgba(198,168,119,.13)}
+.contact-diag__t{font-size:.94rem;font-weight:600;color:var(--ivory);letter-spacing:-.005em}
+.contact-diag__m{font-size:.82rem;color:rgba(246,244,238,.6)}
+.contact-diag__go{margin-left:auto;font-size:.82rem;font-weight:600;color:var(--gold-soft);white-space:nowrap}
 .contact-list{margin-top:clamp(28px,3.4vw,38px);display:grid;gap:0;border-top:1px solid var(--cream-line-soft)}
 .contact-item{
   display:flex;gap:16px;align-items:baseline;justify-content:space-between;
@@ -937,6 +961,7 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
       <li><a href="#video">시강 · 설명 영상 <span>04</span></a></li>
       <li><a href="#director">시스템 · 강사진 <span>05</span></a></li>
       <li><a href="#contact">상담 · 레벨테스트 <span>06</span></a></li>
+      <li><a href="./test/">문법 구조 진단 <span>20문항</span></a></li>
       <li><a class="btn btn--primary" href="tel:0624560646">전화 상담 062-456-0646</a></li>
     </ul>
   </div>
@@ -981,6 +1006,13 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
               시강 영상 보기
               <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M5.6 3.4 12 8l-6.4 4.6V3.4Z" fill="currentColor"/></svg>
             </a>
+          </div>
+          <div class="hero-diag">
+            <a class="btn btn--gold" href="./test/">
+              문법 구조 진단
+              <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.6 4.2h3.1M2.6 8h3.1M2.6 11.8h3.1M8.4 4.2h5M8.4 8h5M8.4 11.8h5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+            </a>
+            <p class="hero-diag__m">유창한 내 아이, 문법은 어느 정도일까?<br>20문항 · 약 6분 · 문항별 진단과 레벨 추천</p>
           </div>
           <p class="hero-meta">
             <span>영어교육학 학·석·박사</span>
@@ -1569,6 +1601,12 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
             반과 커리큘럼을 정합니다.
           </p>
 
+          <a class="contact-diag" href="./test/">
+            <span class="contact-diag__t">먼저 문법 구조 진단 해보기</span>
+            <span class="contact-diag__m">20문항 · 약 6분 · 문항별 진단과 레벨 추천</span>
+            <span class="contact-diag__go">진단 시작 →</span>
+          </a>
+
           <div class="contact-tel">
             <div class="contact-tel__item">
               <a class="num" href="tel:0624560646"><span>Tel · 전화 상담</span>062-456-0646</a>
@@ -1701,6 +1739,7 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
           <li><a href="#video">시강 · 설명 영상</a></li>
           <li><a href="#director">시스템 · 강사진</a></li>
           <li><a href="#contact">상담 · 레벨테스트</a></li>
+          <li><a href="./test/">문법 구조 진단 (20문항)</a></li>
         </ul>
       </div>
 
