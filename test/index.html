@@ -570,10 +570,10 @@ ol,ul{padding:0;list-style:none}
     {
       cat:'main_verb_trap',
       prompt:'이 문장의 진짜 동사는 무엇일까요?',
-      sentence:'The dogs found in the small park near my house like children.',
-      choices:['found','near','like','children'],
-      answer:2,
-      why:'house 뒤의 like는 전치사(~처럼)가 아니라 이 문장의 진짜 동사입니다. found는 the dogs를 꾸미는 과거분사라서 서술어가 될 수 없습니다.'
+      sentence:'The dogs that were found in the small park near my house like children.',
+      choices:['were','found','near','like'],
+      answer:3,
+      why:'that were found는 the dogs를 꾸미는 수식절이고, were와 found는 모두 그 절 안에 들어 있습니다. house 뒤의 like는 전치사(~처럼)가 아니라 이 문장의 진짜 동사입니다.'
     },
     {
       cat:'agreement_grammar',
@@ -587,9 +587,9 @@ ol,ul{padding:0;list-style:none}
       cat:'agreement_grammar',
       prompt:'어법상 틀린 곳은 어디일까요?',
       sentence:'The song sang by the children at the school concert yesterday was really touching.',
-      choices:['sang','by the children','yesterday','was really touching'],
+      choices:['sang','by the children','at the school concert','was really touching'],
       answer:0,
-      why:'노래는 부르는 쪽이 아니라 불리는 대상이므로 과거분사 sung이 와야 합니다. sang은 과거형이라 수동의 분사 자리에 쓸 수 없습니다.'
+      why:'노래는 부르는 쪽이 아니라 불리는 대상이므로 과거분사 sung이 와야 합니다. sang은 과거형이라 수동의 분사 자리에 쓸 수 없습니다. at the school concert는 장소가 아니라 행사를 가리키므로 전치사 at이 맞아 틀린 곳이 아닙니다.'
     },
     {
       cat:'main_verb_trap',
