@@ -1,0 +1,1101 @@
+<!DOCTYPE html>
+<html lang="ko" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>유창한 내 아이, 문법은 어느 정도일까? · 20문항 구조 진단 | 탑다운그래머</title>
+<meta name="description" content="해리포터를 술술 읽는 아이도 문장 구조 앞에서는 흔들립니다. 20문항으로 '감으로 읽는 힘'과 '구조로 읽는 힘'의 차이를 확인하고, 원더영어더메타 문법 레벨을 진단합니다.">
+<meta name="theme-color" content="#0F172A">
+<meta name="format-detection" content="telephone=no">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://topdowngrammar.com/test/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="탑다운그래머 영재영어연구소">
+<meta property="og:title" content="유창한 내 아이, 문법은 어느 정도일까? · 20문항 구조 진단">
+<meta property="og:description" content="읽는 힘과 구조로 읽는 힘은 다릅니다. 20문항으로 아이의 문법 레벨을 진단합니다.">
+<meta property="og:url" content="https://topdowngrammar.com/test/">
+<meta property="og:image" content="https://topdowngrammar.com/assets/og-cover.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&display=swap">
+
+<style>
+/* ---------------------------------------------------------------- tokens */
+:root{
+  --ink:#0F172A;
+  --ink-2:#182337;
+  --ink-3:#2B3A52;
+  --paper:#FFFFFF;
+  --ivory:#F6F4EE;
+  --ivory-2:#EFECE3;
+  --slate:#5B667A;
+  --slate-2:#7C8598;
+  --line:rgba(15,23,42,.13);
+  --line-soft:rgba(15,23,42,.075);
+  --emerald:#0E5C46;
+  --emerald-2:#0A4635;
+  --emerald-tint:#E7EFEA;
+  --gold:#8C6A33;
+  --gold-soft:#C6A877;
+  --cream-line:rgba(246,244,238,.16);
+  --cream-line-soft:rgba(246,244,238,.09);
+
+  --serif:"Noto Serif KR","Apple SD Gothic Neo","Malgun Gothic",serif;
+  --sans:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  --en:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+
+  --gutter:clamp(20px,5vw,52px);
+  --maxw:1180px;
+  --radius:2px;
+  --ease:cubic-bezier(.2,.65,.3,1);
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  margin:0;background:var(--ivory);color:var(--ink);
+  font-family:var(--sans);font-size:16px;line-height:1.75;letter-spacing:-.01em;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+h1,h2,h3,p,ol,ul{margin:0}
+ol,ul{padding:0;list-style:none}
+:focus-visible{outline:2px solid var(--emerald);outline-offset:3px;border-radius:1px}
+::selection{background:rgba(14,92,70,.16)}
+[hidden]{display:none !important}
+
+.wrap{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:var(--gutter)}
+.wrap--narrow{max-width:760px}
+.hair{height:1px;background:var(--line);border:0;margin:0}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ---------------------------------------------------------------- header */
+.site-head{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,244,238,.94);
+  backdrop-filter:saturate(140%) blur(10px);
+  border-bottom:1px solid transparent;
+  transition:border-color .3s var(--ease);
+}
+.site-head.is-stuck{border-bottom-color:var(--line)}
+.head-in{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.brand{display:inline-flex;align-items:center;gap:10px;min-height:44px}
+.brand__logo{display:block;width:auto;height:clamp(24px,2.4vw,30px);flex:none}
+.brand__txt{display:flex;flex-direction:column;line-height:1.1}
+.brand__name{font-family:var(--serif);font-weight:600;font-size:.98rem;letter-spacing:-.03em;white-space:nowrap}
+.brand__sub{font-size:.5rem;letter-spacing:.2em;text-transform:uppercase;color:var(--slate-2);margin-top:3px}
+@media (max-width:520px){.brand__sub{display:none}}
+.head-btn{white-space:nowrap}
+.head-btn__narrow{display:none}
+.eb-more{white-space:nowrap}
+@media (max-width:430px){
+  .head-btn__wide{display:none}
+  .head-btn__narrow{display:inline}
+}
+@media (max-width:400px){.eb-more{display:none}}
+
+/* ---------------------------------------------------------------- buttons */
+.btn{
+  --btn-bg:var(--ink);--btn-fg:var(--ivory);--btn-bd:var(--ink);
+  display:inline-flex;align-items:center;justify-content:center;gap:.55em;
+  min-height:50px;padding:0 1.4em;
+  background:var(--btn-bg);color:var(--btn-fg);
+  border:1px solid var(--btn-bd);border-radius:var(--radius);
+  font-size:.94rem;font-weight:600;letter-spacing:-.005em;cursor:pointer;
+  transition:background .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease),transform .25s var(--ease),opacity .25s var(--ease);
+}
+.btn:hover{transform:translateY(-1px)}
+.btn[disabled]{opacity:.35;cursor:default;transform:none}
+.btn--primary{--btn-bg:var(--emerald);--btn-bd:var(--emerald);--btn-fg:#fff}
+.btn--primary:hover:not([disabled]){--btn-bg:var(--emerald-2);--btn-bd:var(--emerald-2)}
+.btn--ghost{--btn-bg:transparent;--btn-fg:var(--ink);--btn-bd:rgba(15,23,42,.28)}
+.btn--ghost:hover:not([disabled]){--btn-bg:var(--ink);--btn-fg:var(--ivory);--btn-bd:var(--ink)}
+.btn--light{--btn-bg:var(--ivory);--btn-fg:var(--ink);--btn-bd:var(--ivory)}
+.btn--light:hover{--btn-bg:transparent;--btn-fg:var(--ivory);--btn-bd:rgba(246,244,238,.45)}
+.btn--outline-light{--btn-bg:transparent;--btn-fg:var(--ivory);--btn-bd:rgba(246,244,238,.32)}
+.btn--outline-light:hover{--btn-bg:rgba(246,244,238,.1);--btn-bd:rgba(246,244,238,.6)}
+.btn--sm{min-height:42px;padding:0 1.05em;font-size:.84rem}
+.btn--lg{min-height:58px;padding:0 2.1em;font-size:1rem}
+
+/* ---------------------------------------------------------------- type */
+.eyebrow{
+  font-size:.68rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--slate);display:flex;align-items:center;gap:.7em;
+}
+.eyebrow::before{content:"";width:24px;height:1px;background:currentColor;opacity:.5}
+.eyebrow--gold{color:var(--gold)}
+
+/* ---------------------------------------------------------------- intro */
+.intro{padding-block:clamp(34px,6vw,72px) clamp(46px,7vw,84px)}
+.intro__title{
+  font-family:var(--serif);font-weight:600;
+  font-size:clamp(1.75rem,1.15rem + 3.4vw,3.15rem);
+  line-height:1.3;letter-spacing:-.04em;margin-top:clamp(18px,2.4vw,26px);
+  word-break:keep-all;
+}
+.intro__title em{font-style:normal;color:var(--emerald)}
+.intro__lead{
+  margin-top:clamp(18px,2.4vw,26px);max-width:46ch;
+  font-size:clamp(.98rem,.94rem + .3vw,1.08rem);line-height:1.85;color:var(--ink-3);
+  word-break:keep-all;
+}
+.intro__meta{margin-top:clamp(24px,3vw,34px);display:flex;flex-wrap:wrap;gap:10px 22px}
+.intro__meta li{position:relative;padding-left:15px;font-size:.82rem;color:var(--slate);letter-spacing:-.005em}
+.intro__meta li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;transform:rotate(45deg);background:var(--gold-soft)}
+.intro__cta{margin-top:clamp(26px,3.4vw,38px);display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px}
+.intro__note{margin-top:16px;font-size:.78rem;line-height:1.7;color:var(--slate-2);max-width:42ch;word-break:keep-all}
+
+.contrast{
+  margin-top:clamp(38px,5vw,60px);
+  display:grid;gap:1px;background:var(--line);
+  border:1px solid var(--line);
+}
+@media (min-width:700px){.contrast{grid-template-columns:1fr 1fr}}
+.contrast__cell{background:var(--paper);padding:clamp(20px,2.8vw,28px)}
+.contrast__label{font-size:.66rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--slate-2)}
+.contrast__cell--a .contrast__label{color:var(--slate-2)}
+.contrast__cell--b .contrast__label{color:var(--emerald)}
+.contrast__title{margin-top:10px;font-family:var(--serif);font-size:1.06rem;font-weight:600;letter-spacing:-.02em;line-height:1.5;word-break:keep-all}
+.contrast__body{margin-top:12px;font-size:.86rem;line-height:1.8;color:var(--slate);word-break:keep-all}
+.contrast__cell--b{background:#FBFAF6}
+
+/* ---------------------------------------------------------------- quiz */
+.quiz{padding-block:clamp(22px,3.4vw,40px) clamp(56px,8vw,90px)}
+.quiz__head{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:14px}
+.quiz__count{font-family:var(--serif);font-size:.95rem;font-weight:600;letter-spacing:.02em;color:var(--ink-3)}
+.quiz__count b{font-size:1.18rem;color:var(--emerald)}
+.quiz__count span{color:var(--slate-2);font-weight:400}
+.bar{height:3px;background:rgba(15,23,42,.1);overflow:hidden}
+.bar__fill{height:100%;width:0;background:var(--emerald);transition:width .45s var(--ease)}
+
+.q-card{
+  margin-top:clamp(20px,3vw,28px);
+  background:var(--paper);
+  border:1px solid var(--line);
+  box-shadow:0 30px 70px -60px rgba(15,23,42,.7);
+  padding:clamp(22px,4.4vw,42px);
+}
+.q-tag{display:flex;align-items:center;gap:10px;font-size:.66rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.q-tag span{color:var(--slate-2);letter-spacing:.12em}
+.q-prompt{
+  margin-top:16px;font-family:var(--serif);font-weight:600;
+  font-size:clamp(1.04rem,.98rem + .5vw,1.24rem);line-height:1.62;letter-spacing:-.025em;
+  word-break:keep-all;
+}
+.q-sentence{
+  margin-top:18px;padding:clamp(16px,2.4vw,22px) clamp(14px,2.2vw,20px);
+  background:var(--ivory);border-left:2px solid var(--gold-soft);
+  font-family:var(--en);font-size:clamp(1.02rem,.96rem + .45vw,1.16rem);
+  line-height:1.85;color:var(--ink-2);letter-spacing:.005em;
+  overflow-wrap:break-word;
+}
+.q-sentence--list{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 18px;text-align:center}
+.q-sentence--list span{white-space:nowrap}
+.q-hint{margin-top:14px;font-size:.76rem;color:var(--slate-2);line-height:1.6}
+
+.opts{margin-top:clamp(18px,2.6vw,24px);display:grid;gap:8px}
+.opt{
+  display:flex;align-items:flex-start;gap:12px;width:100%;text-align:left;
+  padding:14px 15px;background:#fff;border:1px solid rgba(15,23,42,.16);
+  border-radius:var(--radius);cursor:pointer;
+  font-size:.94rem;line-height:1.55;color:var(--ink-3);letter-spacing:-.005em;
+  transition:border-color .2s var(--ease),background .2s var(--ease),box-shadow .2s var(--ease);
+}
+.opt:hover{border-color:rgba(14,92,70,.42);background:#FCFDFB}
+.opt__key{
+  flex:none;width:22px;height:22px;margin-top:1px;display:grid;place-items:center;
+  border:1px solid rgba(15,23,42,.2);border-radius:50%;
+  font-size:.7rem;font-weight:600;color:var(--slate);line-height:1;
+  transition:all .2s var(--ease);
+}
+.opt__txt{flex:1 1 auto;min-width:0}
+.opt[aria-pressed="true"]{border-color:var(--emerald);background:var(--emerald-tint);box-shadow:inset 0 0 0 1px var(--emerald)}
+.opt[aria-pressed="true"] .opt__key{background:var(--emerald);border-color:var(--emerald);color:#fff}
+@media (min-width:560px){.opt{font-size:.97rem;padding:15px 17px}}
+
+.q-nav{
+  margin-top:clamp(22px,3vw,30px);display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding-top:clamp(18px,2.4vw,24px);border-top:1px solid var(--line-soft);
+}
+.q-nav .btn{min-width:112px}
+.q-nav__note{font-size:.74rem;color:var(--slate-2);text-align:center;flex:1 1 auto}
+
+/* ---------------------------------------------------------------- result */
+.result{padding-block:clamp(26px,4vw,52px) clamp(56px,8vw,96px)}
+.result__head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:14px}
+.score{display:flex;align-items:baseline;gap:8px;font-family:var(--serif);letter-spacing:-.04em}
+.score__num{font-size:clamp(3.2rem,2.2rem + 6vw,4.6rem);font-weight:600;line-height:.95;color:var(--ink)}
+.score__tot{font-size:clamp(1.3rem,1rem + 1.4vw,1.7rem);font-weight:500;color:var(--slate-2)}
+.score__label{font-size:.82rem;color:var(--slate);padding-bottom:8px}
+
+.ticks{margin-top:22px;display:grid;grid-template-columns:repeat(20,1fr);gap:3px}
+.ticks i{display:block;height:7px;background:var(--ivory-2);border-radius:1px}
+.ticks i.ok{background:var(--emerald)}
+.ticks i.ng{background:#D8B7B0}
+.ticks__legend{margin-top:9px;display:flex;gap:16px;font-size:.7rem;color:var(--slate-2)}
+.ticks__legend span{display:inline-flex;align-items:center;gap:6px}
+.ticks__legend b{display:inline-block;width:12px;height:5px;border-radius:1px;background:var(--emerald)}
+.ticks__legend b.ng{background:#D8B7B0}
+
+.level{
+  margin-top:clamp(26px,3.6vw,36px);background:var(--ink);color:var(--ivory);
+  padding:clamp(22px,3.4vw,32px);position:relative;overflow:hidden;
+}
+.level::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(80% 120% at 100% 0%,rgba(14,92,70,.42),transparent 62%);
+}
+.level > *{position:relative}
+.level__label{font-size:.64rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-soft);font-weight:600}
+.level__title{margin-top:10px;font-family:var(--serif);font-weight:600;font-size:clamp(1.2rem,1rem + .9vw,1.5rem);letter-spacing:-.03em;line-height:1.45}
+.level__sub{margin-top:8px;font-size:.84rem;line-height:1.75;color:rgba(246,244,238,.66);word-break:keep-all}
+
+.result__title{
+  margin-top:clamp(30px,4vw,44px);font-family:var(--serif);font-weight:600;
+  font-size:clamp(1.3rem,1.05rem + 1.4vw,1.78rem);line-height:1.5;letter-spacing:-.03em;
+  word-break:keep-all;
+}
+.result__lead{margin-top:14px;font-size:.94rem;line-height:1.85;color:var(--ink-3);max-width:50ch;word-break:keep-all}
+
+.diag{margin-top:clamp(22px,3vw,30px);display:grid;gap:0;border-top:1px solid var(--line)}
+.diag li{
+  position:relative;padding:16px 0 16px 22px;border-bottom:1px solid var(--line);
+  font-size:.92rem;line-height:1.8;color:var(--ink-3);word-break:keep-all;
+}
+.diag li::before{
+  content:"";position:absolute;left:2px;top:1.52em;width:6px;height:6px;
+  transform:rotate(45deg);background:var(--gold-soft);
+}
+.diag li b{font-weight:600;color:var(--ink)}
+
+.cats{margin-top:clamp(30px,4vw,42px)}
+.cats__title{font-size:.66rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--slate-2)}
+.cats__note{margin-top:6px;font-size:.74rem;color:var(--slate-2)}
+.cats__list{margin-top:14px;display:grid;gap:13px}
+.cat{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-items:center;font-size:.84rem}
+.cat__name{color:var(--ink-3)}
+.cat__val{font-family:var(--serif);font-size:.84rem;color:var(--slate);letter-spacing:.02em}
+.cat__bar{grid-column:1 / -1;height:2px;background:rgba(15,23,42,.08);position:relative;overflow:hidden}
+.cat__bar i{position:absolute;inset:0 auto 0 0;background:var(--emerald);opacity:.85}
+.cat.is-weak .cat__val{color:#9C4A3C}
+.cat.is-weak .cat__bar i{background:#C98D80}
+
+.review{margin-top:clamp(30px,4vw,42px);border:1px solid var(--line);background:var(--paper)}
+.review > summary{
+  cursor:pointer;list-style:none;padding:16px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px;
+  font-size:.86rem;font-weight:600;color:var(--ink-3);
+}
+.review > summary::-webkit-details-marker{display:none}
+.review > summary::after{content:"+";font-size:1.1rem;color:var(--slate-2);line-height:1}
+.review[open] > summary::after{content:"−"}
+.review > summary:hover{background:#FBFAF6}
+.review__list{padding:0 18px 8px;border-top:1px solid var(--line-soft)}
+.review__item{padding:16px 0;border-bottom:1px solid var(--line-soft)}
+.review__item:last-child{border-bottom:0}
+.review__q{display:flex;gap:8px;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.review__sent{margin-top:8px;font-family:var(--en);font-size:.94rem;line-height:1.75;color:var(--ink-2);word-break:break-word}
+.review__row{margin-top:8px;font-size:.8rem;line-height:1.7;color:var(--slate);word-break:keep-all}
+.review__row b{font-weight:600}
+.review__row .ok{color:var(--emerald)}
+.review__row .ng{color:#9C4A3C}
+
+.cta{
+  margin-top:clamp(34px,4.6vw,52px);background:var(--ink);color:var(--ivory);
+  padding:clamp(24px,3.6vw,36px);position:relative;overflow:hidden;
+}
+.cta::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(90% 80% at 0% 100%,rgba(14,92,70,.34),transparent 60%);
+}
+.cta > *{position:relative}
+.cta__title{font-family:var(--serif);font-weight:600;font-size:clamp(1.12rem,.98rem + .7vw,1.34rem);line-height:1.55;letter-spacing:-.03em;word-break:keep-all}
+.cta__body{margin-top:10px;font-size:.86rem;line-height:1.8;color:rgba(246,244,238,.66);word-break:keep-all}
+.cta__actions{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px}
+.cta__actions .btn{flex:1 1 auto;min-width:150px}
+.cta__note{margin-top:14px;font-size:.72rem;color:rgba(246,244,238,.42);letter-spacing:.02em}
+
+.result__tools{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.result__tools .btn{--btn-bg:transparent;--btn-fg:var(--ink);--btn-bd:rgba(15,23,42,.22)}
+.result__tools .btn:hover{--btn-bg:var(--ink);--btn-fg:var(--ivory);--btn-bd:var(--ink)}
+.copy-status{font-size:.76rem;color:var(--emerald-2);min-height:1.2em}
+
+.site-foot{padding-block:clamp(28px,4vw,40px);border-top:1px solid var(--line);color:var(--slate-2);font-size:.76rem;line-height:1.9}
+.site-foot a{border-bottom:1px solid rgba(15,23,42,.16)}
+.site-foot a:hover{color:var(--ink)}
+.site-foot .foot-in{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;align-items:center}
+
+@media (max-width:480px){
+  .intro__cta{flex-direction:column;align-items:stretch;gap:10px}
+  .intro__cta .btn{width:100%}
+  .cta__actions .btn{width:100%}
+}
+@media (max-width:420px){
+  .head-in{height:60px}
+  .head-cta .btn{padding:0 .85em;font-size:.8rem}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms !important;transition-duration:.001ms !important}
+}
+</style>
+</head>
+<body>
+
+<header class="site-head" id="siteHead">
+  <div class="wrap head-in">
+    <a class="brand" href="https://topdowngrammar.com/" aria-label="탑다운그래머 영재영어연구소 홈페이지">
+      <img class="brand__logo" src="../assets/logo-tdg-on-light.png" alt="" width="640" height="246" decoding="async">
+      <span class="brand__txt">
+        <span class="brand__name">탑다운그래머</span>
+        <span class="brand__sub">Wonder English The Meta</span>
+      </span>
+    </a>
+    <a class="btn btn--primary btn--sm head-btn" href="https://topdowngrammar.com/#contact">
+      <span class="head-btn__wide">상담 · 레벨테스트</span>
+      <span class="head-btn__narrow">상담</span>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============================================================ intro -->
+  <section class="intro screen" id="screen-intro" aria-labelledby="introTitle">
+    <div class="wrap wrap--narrow">
+      <p class="eyebrow eyebrow--gold">Structure Diagnostic<span class="eb-more"> · 20 Questions</span></p>
+      <h1 class="intro__title" id="introTitle">유창한 내 아이,<br>문법은 어느 정도일까?</h1>
+      <p class="intro__lead">
+        해리포터를 술술 읽는 아이도, 시험지에서는 무너집니다.
+        뜻으로 눈을 굴리는 힘과 문장의 뼈대를 세우는 힘은 다르기 때문입니다.
+        20문항으로 그 차이를 확인합니다.
+      </p>
+
+      <ul class="intro__meta">
+        <li>20문항 · 약 6분</li>
+        <li>정답은 마지막에 한 번에</li>
+        <li>문항별 진단 + 원더영어더메타 레벨</li>
+      </ul>
+
+      <div class="intro__cta">
+        <button class="btn btn--primary btn--lg" type="button" id="startBtn">진단 시작하기</button>
+        <a class="btn btn--ghost" href="https://topdowngrammar.com/">학원 소개 보기</a>
+      </div>
+      <p class="intro__note">
+        학생이 직접 풀어도 되고, 옆에서 지켜봐 주셔도 됩니다.
+        중간에 정답을 알려 주지 않으니 아이의 실제 판단이 그대로 드러납니다.
+      </p>
+
+      <div class="contrast" aria-label="감으로 읽기와 구조로 읽기의 차이">
+        <div class="contrast__cell contrast__cell--a">
+          <p class="contrast__label">Reading by feel</p>
+          <p class="contrast__title">감으로 읽는 아이</p>
+          <p class="contrast__body">
+            문장을 앞에서부터 뜻으로 이어 붙입니다.
+            수식어가 길어지면 시선을 빼앗기고, 주절의 핵심 사건을 놓칩니다.
+            원서는 읽지만 어법 문제에서 흔들립니다.
+          </p>
+        </div>
+        <div class="contrast__cell contrast__cell--b">
+          <p class="contrast__label">Reading by structure</p>
+          <p class="contrast__title">구조로 읽는 아이</p>
+          <p class="contrast__body">
+            주어와 진짜 동사를 먼저 세우고, 전치사구와 관계절은 거품으로 걷어냅니다.
+            단어를 몰라도 문장의 뼈대가 보이기 때문에, 긴 문장에서 시간을 벌어옵니다.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================= quiz -->
+  <section class="quiz screen" id="screen-quiz" aria-labelledby="qPrompt" hidden>
+    <div class="wrap wrap--narrow">
+      <div class="quiz__head">
+        <p class="quiz__count"><b id="qNow">1</b> <span>/ 20</span></p>
+        <p class="q-tag">Question <span id="qTag">01</span></p>
+      </div>
+      <div class="bar" role="progressbar" aria-labelledby="qNow" aria-valuemin="0" aria-valuemax="20" aria-valuenow="1" id="qBar">
+        <div class="bar__fill" id="qFill"></div>
+      </div>
+
+      <div class="q-card">
+        <p class="q-prompt" id="qPrompt">…</p>
+        <p class="q-sentence" id="qSentence">…</p>
+        <div class="opts" id="qOpts" role="group" aria-labelledby="qPrompt"></div>
+        <p class="q-hint" id="qHint">정답은 마지막에 한 번에 보여 드립니다.</p>
+
+        <div class="q-nav">
+          <button class="btn btn--ghost btn--sm" type="button" id="prevBtn">이전</button>
+          <button class="btn btn--primary" type="button" id="nextBtn" disabled>다음</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================== result -->
+  <section class="result screen" id="screen-result" aria-labelledby="resultTitle" hidden>
+    <div class="wrap wrap--narrow">
+      <p class="eyebrow eyebrow--gold">Diagnosis</p>
+
+      <div class="result__head">
+        <p class="score"><span class="score__num" id="scoreNum">0</span><span class="score__tot">/ 20</span></p>
+        <p class="score__label" id="scoreLabel">20문항 중 0개 정답</p>
+      </div>
+
+      <div class="ticks" id="ticks" aria-hidden="true"></div>
+      <div class="ticks__legend">
+        <span><b></b>맞힌 문항</span>
+        <span><b class="ng"></b>놓친 문항</span>
+      </div>
+
+      <div class="level">
+        <p class="level__label">Recommended Level · 원더영어더메타</p>
+        <p class="level__title" id="levelTitle">문법 레벨 2</p>
+        <p class="level__sub" id="levelSub">구조 정리 · 수식어 걷어내기</p>
+      </div>
+
+      <h2 class="result__title" id="resultTitle">이 아이는 원더영어더메타의 문법 레벨 2가 맞습니다.</h2>
+      <p class="result__lead" id="resultLead">…</p>
+
+      <ul class="diag" id="diag"></ul>
+
+      <div class="cats">
+        <p class="cats__title">문항 유형별 결과</p>
+        <p class="cats__note">맞힌 문항 수 / 전체 문항 수</p>
+        <div class="cats__list" id="catList"></div>
+      </div>
+
+      <details class="review" id="review">
+        <summary id="reviewSum">놓친 문항 다시 보기</summary>
+        <div class="review__list" id="reviewList"></div>
+      </details>
+
+      <div class="cta">
+        <p class="cta__title">점수는 진단이고, 다음은 아이의 문장입니다.</p>
+        <p class="cta__body">
+          같은 점수라도 어디서 틀렸는지에 따라 필요한 수업이 다릅니다.
+          레벨테스트에서 아이가 쓴 문장을 직접 보고, 시작 지점을 정합니다.
+        </p>
+        <div class="cta__actions">
+          <a class="btn btn--primary" href="https://topdowngrammar.com/#contact">상담 · 레벨테스트 신청</a>
+          <a class="btn btn--outline-light" href="tel:0624560646">062-456-0646 전화</a>
+        </div>
+        <p class="cta__note">광주 남구 봉선동 · 원더영어더메타 · 탑다운그래머 영재영어연구소</p>
+      </div>
+
+      <div class="result__tools">
+        <button class="btn btn--sm" type="button" id="copyBtn">결과 복사</button>
+        <button class="btn btn--sm" type="button" id="retryBtn">다시 진단하기</button>
+        <span class="copy-status" id="copyStatus" role="status" aria-live="polite"></span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <p>© <span id="year">2026</span> 탑다운그래머 영재영어연구소 · 원더영어더메타</p>
+    <p><a href="https://topdowngrammar.com/">topdowngrammar.com</a> · <a href="https://topdowngrammar.com/#contact">상담 안내</a></p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------------------------------------------------------- questions */
+  var QUESTIONS = [
+    {
+      cat:'verb_vs_verbal',
+      prompt:'다음 중 문장의 진짜 동사(서술어)가 될 수 있는 것은 몇 개일까요?',
+      list:true,
+      sentence:'eat · eats · ate · eating · eaten · to eat',
+      choices:['Only one of them','Two of them','Three of them','Four of them'],
+      answer:2,
+      why:'eat, eats, ate 세 개뿐입니다. eating·eaten·to eat은 동사가 아니라 준동사(분사·부정사)라서 문장의 서술어가 될 수 없습니다.'
+    },
+    {
+      cat:'verb_vs_verbal',
+      prompt:'빈칸에 들어갈 말로 알맞은 것은?',
+      sentence:'The star (        ) out in the evening shines brightly.',
+      choices:['comes','came','coming','to come'],
+      answer:2,
+      why:'이 문장의 동사는 shines입니다. 빈칸에는 the star를 꾸미는 현재분사 coming이 들어갑니다.'
+    },
+    {
+      cat:'main_verb_trap',
+      prompt:'이 문장의 진짜 동사는 무엇일까요?',
+      sentence:'The dog found in the small park near my house likes children.',
+      choices:['found','near','likes','children'],
+      answer:2,
+      why:'found는 "발견된"이라는 뜻의 과거분사로 the dog를 꾸밉니다. 진짜 동사는 likes입니다.'
+    },
+    {
+      cat:'agreement_grammar',
+      prompt:'빈칸에 들어갈 말로 알맞은 것은?',
+      sentence:'The apples in the basket on the wooden table (        ) very fresh.',
+      choices:['look','looks','is looking','has looked'],
+      answer:0,
+      why:'진짜 주어는 The apples(복수)입니다. in the basket on the wooden table은 주어를 꾸미는 수식어입니다.'
+    },
+    {
+      cat:'agreement_grammar',
+      prompt:'어법상 틀린 곳은 어디일까요?',
+      sentence:'The song singing by the children at the concert last night was beautiful.',
+      choices:['singing','by the children','last night','was beautiful'],
+      answer:0,
+      why:'노래는 "불리는" 대상이므로 과거분사 sung이 와야 합니다. singing은 노래가 직접 부르는 것처럼 읽힙니다.'
+    },
+    {
+      cat:'main_verb_trap',
+      prompt:'실제로 칭찬을 받은 사람은 누구일까요?',
+      sentence:'The teacher who every student in our school wanted to meet praised Mina.',
+      choices:['The teacher','Every student','Mina','The teacher and Mina'],
+      answer:2,
+      why:'who every student wanted to meet은 the teacher를 꾸미는 관계절입니다. 진짜 동사는 praised이고 목적어는 Mina입니다.'
+    },
+    {
+      cat:'agreement_grammar',
+      prompt:'어법상 틀린 곳은 어디일까요?',
+      sentence:'The number of students who want to join the science club are increasing every year.',
+      choices:['The number','who want','are increasing','every year'],
+      answer:2,
+      why:'주어는 The number(단수)입니다. of students에 끌려 are가 된 것이 오류이고, is increasing이 맞습니다.'
+    },
+    {
+      cat:'structure_5',
+      prompt:'이 문장에서 실제로 일어난 일은 무엇일까요?',
+      sentence:'The coach had the tired players run around the field three times before they went home.',
+      choices:[
+        'The coach ran around the field with the players.',
+        'The coach made the players run around the field.',
+        'The players chose to run around the field by themselves.',
+        'The coach went home before the players.'
+      ],
+      answer:1,
+      why:'had + 목적어 + 동사원형은 "~하게 시키다"입니다. 코치가 뛴 것이 아니라 선수들을 뛰게 한 것입니다.'
+    },
+    {
+      cat:'structure_5',
+      prompt:'결국 창문을 깬 것은 무엇일까요?',
+      sentence:'The boy holding a baseball that his dad bought him yesterday saw the ball break the window.',
+      choices:[
+        'The boy holding the baseball',
+        'The dad who bought the baseball',
+        'The baseball his dad bought',
+        'Someone standing outside the window'
+      ],
+      answer:2,
+      why:'see + 목적어 + 동사원형(지각동사 5형식)입니다. 본 것은 소년이고, 창문을 깬 것은 목적어인 the ball입니다.'
+    },
+    {
+      cat:'nuance_tense',
+      prompt:'지금 사실인 것은 무엇일까요?',
+      sentence:'Tom, who had worked at a famous bakery in Seoul for five years, has taught English at our school since 2022.',
+      choices:[
+        'Tom works at a famous bakery in Seoul.',
+        'Tom has baked bread in Seoul for five years.',
+        'Tom teaches English at our school.',
+        'Tom left our school in 2022.'
+      ],
+      answer:2,
+      why:'had worked는 이미 끝난 과거의 일, has taught ... since 2022는 지금까지 이어지는 일입니다. 지금 사실은 "우리 학교에서 영어를 가르친다"입니다.'
+    },
+    {
+      cat:'nuance_tense',
+      prompt:'이 문장이 말하는 사실은 무엇일까요?',
+      sentence:'By the time we arrived at the station, the train had already left.',
+      choices:[
+        'The train left after we arrived.',
+        'The train left before we arrived.',
+        'We arrived just as the train was leaving.',
+        'The train was still waiting when we arrived.'
+      ],
+      answer:1,
+      why:'had left는 arrived보다 먼저 일어난 일입니다. 기차가 먼저 떠나고, 우리가 나중에 도착했습니다.'
+    },
+    {
+      cat:'nuance_tense',
+      prompt:'문장의 내용과 일치하는 것은?',
+      sentence:'Even though the famous writer published ten books and gave dozens of speeches, few people actually understood his main idea.',
+      choices:[
+        'Many people understood his main idea from his speeches.',
+        'Almost nobody understood what he really meant.',
+        'His readers understood the idea after finishing all ten books.',
+        'His idea became clearer as he gave more speeches.'
+      ],
+      answer:1,
+      why:'few는 "거의 없는"입니다. 책 10권·강연 수십 번이라는 앞부분에 시선을 빼앗기면 뜻이 정반대로 읽힙니다.'
+    },
+    {
+      cat:'nuance_tense',
+      prompt:'Mia에 대한 사실로 맞는 것은?',
+      sentence:'Mia could hardly sleep at all during the three-day school trip that the other students called the best memory of their lives.',
+      choices:[
+        'Mia had the best memory of her life on the trip.',
+        'Mia got almost no sleep during the trip.',
+        'Mia was too excited to sleep on the first night.',
+        'The other students stayed awake with her for three days.'
+      ],
+      answer:1,
+      why:'hardly ... at all은 "거의 ~하지 않다"입니다. could hardly sleep at all = 거의 잠을 못 잤다.'
+    },
+    {
+      cat:'core_info',
+      prompt:'이 문장의 가장 중요한 핵심은 무엇일까요?',
+      sentence:'We finally chose the quiet student who had never raised his hand during any debate in class.',
+      choices:[
+        'The student never raised his hand in class.',
+        'The student was quiet but good at debate.',
+        'We chose the quiet student in the end.',
+        'We did not raise our hands during the debate.'
+      ],
+      answer:2,
+      why:'who had never raised his hand ...는 the student를 꾸미는 수식어입니다. 뼈대는 We chose the student이고, 핵심 사건은 "우리가 그 학생을 선택했다"입니다.'
+    },
+    {
+      cat:'core_info',
+      prompt:'이 문장의 가장 중요한 핵심은 무엇일까요?',
+      sentence:'The manager fired the clerk who had worked hardest for the company for over ten years without a single complaint.',
+      choices:[
+        'The clerk worked without any complaints.',
+        'The clerk was the hardest worker in the company.',
+        'The manager fired the clerk.',
+        'The manager ran the company for ten years.'
+      ],
+      answer:2,
+      why:'who절이 길게 늘어져도 뼈대는 The manager fired the clerk입니다. 열심히 일한 사실은 핵심 사건이 아닙니다.'
+    },
+    {
+      cat:'core_info',
+      prompt:'이 문장의 가장 중요한 정보는 무엇일까요?',
+      sentence:'A 13-year-old girl who was on the news because she was killed by her classmates was my sister.',
+      choices:['She was 13 years old.','She was on the news.','She was killed by her classmates.','She was my sister.'],
+      answer:3,
+      why:'긴 who절의 자극적인 내용은 모두 수식어입니다. 뼈대는 A girl was my sister입니다.'
+    },
+    {
+      cat:'core_info',
+      prompt:'이 문장의 핵심 결론은 무엇일까요?',
+      sentence:'I finally forgave the friend who had lied to me in front of the whole class and made me cry for days.',
+      choices:[
+        'The friend lied in front of the whole class.',
+        'The writer cried for days because of the lie.',
+        'The writer forgave the friend in the end.',
+        'The friend never apologized for the lie.'
+      ],
+      answer:2,
+      why:'핵심 동사 forgave가 문장 앞쪽에 있고 무거운 수식절이 뒤에 붙었습니다. 결론은 "결국 그 친구를 용서했다"입니다.'
+    },
+    {
+      cat:'core_info',
+      prompt:'이 문장의 가장 중요한 정보는 무엇일까요?',
+      sentence:'Although the movie that everyone praised for its amazing special effects won three awards, it bored me to death.',
+      choices:[
+        'Everyone praised the movie.',
+        'The movie had amazing special effects.',
+        'The movie won three awards.',
+        'The movie bored the writer.'
+      ],
+      answer:3,
+      why:'Although는 "비록 ~이지만"입니다. 칭찬과 수상은 양보절, 진짜 주절은 it bored me to death입니다.'
+    },
+    {
+      cat:'modifier_noise',
+      prompt:'가장 덜 중요한 정보(수식어 거품)를 모두 걷어내면 남는 것은?',
+      sentence:'The young teacher from a small town in the south gave the children of the village a free English lesson every Saturday.',
+      choices:[
+        'A teacher gave the children a lesson.',
+        'A teacher from a small town gave a lesson every Saturday.',
+        'The children of the village gave a lesson.',
+        'A small town gave the village a free lesson.'
+      ],
+      answer:0,
+      why:'주어 The young teacher, 동사 gave, 목적어 the children a lesson만 남습니다. 나머지는 전치사구와 형용사 수식어입니다.'
+    },
+    {
+      cat:'modifier_noise',
+      prompt:'가장 덜 중요한 정보를 걷어내면 남는 것은?',
+      sentence:'The book that my favorite author wrote after ten years of silence became a huge success in only one week.',
+      choices:[
+        'The book became a huge success.',
+        'The author wrote the book after ten years of silence.',
+        'The book became a success in only one week.',
+        'The author became a huge success in one week.'
+      ],
+      answer:0,
+      why:'that절과 after ten years of silence, in only one week은 모두 수식어입니다. 뼈대는 The book became a success입니다.'
+    }
+  ];
+
+  /* ----------------------------------------------------------- category */
+  var CATS = {
+    verb_vs_verbal:{ name:'동사 vs 준동사', total:0 },
+    main_verb_trap:{ name:'수식절 속 진짜 동사', total:0 },
+    agreement_grammar:{ name:'수일치 · 어법', total:0 },
+    structure_5:{ name:'5형식 · 사역/지각', total:0 },
+    nuance_tense:{ name:'시제 · 부정 뉘앙스', total:0 },
+    core_info:{ name:'핵심 정보 vs 수식어', total:0 },
+    modifier_noise:{ name:'수식어 거품 걷어내기', total:0 }
+  };
+
+  var DIAG = {
+    verb_vs_verbal:'준동사(분사·동명사·부정사)를 문장의 동사로 착각합니다. 동사 자리와 수식 자리를 가르는 훈련이 먼저 필요합니다.',
+    main_verb_trap:'관계대명사절·분사구 안의 동사를 문장 전체의 핵심 동사로 잡습니다. 주어와 진짜 동사를 먼저 찾는 순서가 없습니다.',
+    agreement_grammar:'수식어구에 가려진 진짜 주어를 못 찾아 수일치에서 흔들리고, 어법 오류를 눈으로 걸러내지 못합니다.',
+    structure_5:'사역·지각동사의 목적격보어 구조를 감으로 넘깁니다. 누가 무엇을 했는지(행위자)가 뒤집혀 읽힙니다.',
+    nuance_tense:'few·hardly 같은 부정 뉘앙스를 놓치거나, 현재완료·과거완료의 시간 관계를 반대로 읽습니다.',
+    core_info:'문장 끝의 길고 자극적인 수식어에 시선을 빼앗겨 주절의 핵심 사건을 놓칩니다. 원서를 술술 읽는 아이들이 가장 많이 걸리는 지점입니다.',
+    modifier_noise:'전치사구·관계절을 문장의 뼈대로 착각합니다. 거품을 걷어내면 남는 주어–동사–목적어가 보이지 않습니다.'
+  };
+
+  /* -------------------------------------------------------------- state */
+  var idx = 0;
+  var answers = new Array(QUESTIONS.length).fill(null);
+  var finished = false;
+
+  var $ = function(id){ return document.getElementById(id); };
+  var screens = { intro:$('screen-intro'), quiz:$('screen-quiz'), result:$('screen-result') };
+
+  function show(name){
+    Object.keys(screens).forEach(function(k){ screens[k].hidden = (k !== name); });
+    window.scrollTo({ top:0, behavior:'auto' });
+  }
+
+  /* -------------------------------------------------------------- render */
+  function renderQuestion(){
+    var q = QUESTIONS[idx];
+    $('qNow').textContent = String(idx + 1);
+    $('qTag').textContent = (idx + 1 < 10 ? '0' : '') + (idx + 1);
+    $('qBar').setAttribute('aria-valuenow', String(idx + 1));
+    $('qFill').style.width = ((idx + 1) / QUESTIONS.length * 100) + '%';
+
+    $('qPrompt').textContent = q.prompt;
+    var sentence = $('qSentence');
+    sentence.classList.toggle('q-sentence--list', !!q.list);
+    if(q.list){
+      sentence.innerHTML = '';
+      q.sentence.split('·').forEach(function(w){
+        var s = document.createElement('span');
+        s.textContent = w.trim();
+        sentence.appendChild(s);
+      });
+    }else{
+      sentence.textContent = q.sentence;
+    }
+
+    var opts = $('qOpts');
+    opts.innerHTML = '';
+    q.choices.forEach(function(text, i){
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'opt';
+      b.setAttribute('aria-pressed', answers[idx] === i ? 'true' : 'false');
+      b.dataset.i = String(i);
+      var key = document.createElement('span');
+      key.className = 'opt__key';
+      key.textContent = String.fromCharCode(65 + i);
+      var txt = document.createElement('span');
+      txt.className = 'opt__txt';
+      txt.textContent = text;
+      b.appendChild(key);
+      b.appendChild(txt);
+      b.addEventListener('click', function(){ select(i); });
+      opts.appendChild(b);
+    });
+
+    $('prevBtn').disabled = (idx === 0);
+    var next = $('nextBtn');
+    next.disabled = (answers[idx] === null);
+    next.textContent = (idx === QUESTIONS.length - 1) ? '결과 보기' : '다음';
+    $('qHint').textContent = (idx === QUESTIONS.length - 1)
+      ? '마지막 문항입니다. 결과 보기를 누르면 점수와 진단이 나옵니다.'
+      : '정답은 마지막에 한 번에 보여 드립니다.';
+  }
+
+  function select(i){
+    answers[idx] = i;
+    var buttons = $('qOpts').querySelectorAll('.opt');
+    for(var k = 0; k < buttons.length; k++){
+      buttons[k].setAttribute('aria-pressed', (k === i) ? 'true' : 'false');
+    }
+    $('nextBtn').disabled = false;
+  }
+
+  function next(){
+    if(answers[idx] === null) return;
+    if(idx === QUESTIONS.length - 1){ finish(); return; }
+    idx += 1;
+    renderQuestion();
+    window.scrollTo({ top:0, behavior:'smooth' });
+  }
+
+  function prev(){
+    if(idx === 0) return;
+    idx -= 1;
+    renderQuestion();
+    window.scrollTo({ top:0, behavior:'smooth' });
+  }
+
+  /* -------------------------------------------------------------- result */
+  function levelOf(score){
+    if(score <= 7){
+      return {
+        n:1,
+        title:'문법 레벨 1',
+        sub:'기초 뼈대 · 동사 자리부터',
+        headline:'이 아이는 원더영어더메타의 문법 레벨 1이 맞습니다.',
+        lead:'단어 뜻은 붙지만 문장의 뼈대를 세우는 힘이 아직 비어 있습니다. 지금은 어려운 지문을 늘리기보다, 주어와 진짜 동사를 찾는 훈련을 먼저 해야 합니다.'
+      };
+    }
+    if(score <= 14){
+      return {
+        n:2,
+        title:'문법 레벨 2',
+        sub:'구조 정리 · 수식어 걷어내기',
+        headline:'이 아이는 원더영어더메타의 문법 레벨 2가 맞습니다.',
+        lead:'읽는 힘은 이미 충분합니다. 다만 그 힘을 감에 기대고 있어서, 수식어가 길어지는 순간 핵심을 놓칩니다. 감을 구조로 바꾸는 단계입니다.'
+      };
+    }
+    return {
+      n:3,
+      title:'문법 레벨 3',
+      sub:'실전 구조 심화',
+      headline:'이 아이는 원더영어더메타의 문법 레벨 3(실전 구조 심화)이 맞습니다.',
+      lead:'문장의 뼈대를 이미 보고 읽습니다. 남은 것은 긴 지문과 실제 시험에서 그 힘을 속도로 바꾸는 훈련입니다.'
+    };
+  }
+
+  function finish(){
+    finished = true;
+    var score = 0;
+    var missed = {};
+    Object.keys(CATS).forEach(function(k){ missed[k] = 0; });
+    QUESTIONS.forEach(function(q, i){
+      if(answers[i] === q.answer) score += 1;
+      else missed[q.cat] += 1;
+    });
+
+    $('scoreNum').textContent = String(score);
+    $('scoreLabel').textContent = '20문항 중 ' + score + '개 정답';
+
+    var ticks = $('ticks');
+    ticks.innerHTML = '';
+    QUESTIONS.forEach(function(q, i){
+      var t = document.createElement('i');
+      t.className = (answers[i] === q.answer) ? 'ok' : 'ng';
+      ticks.appendChild(t);
+    });
+
+    var level = levelOf(score);
+    $('levelTitle').textContent = level.title;
+    $('levelSub').textContent = level.sub;
+    $('resultTitle').textContent = level.headline;
+    $('resultLead').textContent = level.lead;
+
+    /* diagnosis bullets */
+    var diag = $('diag');
+    diag.innerHTML = '';
+    var weak = Object.keys(CATS)
+      .filter(function(k){ return missed[k] > 0; })
+      .sort(function(a, b){
+        var ra = missed[a] / CATS[a].total, rb = missed[b] / CATS[b].total;
+        if(rb !== ra) return rb - ra;
+        return missed[b] - missed[a];
+      });
+
+    var bullets = [];
+    if(score === QUESTIONS.length){
+      bullets.push('20문항을 모두 맞혔습니다. 수식어를 걷어내고 주절의 핵심을 잡는 힘이 이미 안정적입니다.');
+      bullets.push('이 단계에서는 문제 양보다 <b>시간 압박 아래서의 정확도</b>가 관건입니다. 긴 지문·실전 세트로 속도를 붙이는 쪽이 남았습니다.');
+    }else{
+      weak.slice(0, 3).forEach(function(k){
+        var label = CATS[k].name;
+        var total = CATS[k].total;
+        var wrong = missed[k];
+        var count = (wrong === total)
+          ? total + '문항을 모두 놓쳤습니다.'
+          : total + '문항 중 ' + wrong + '문항을 놓쳤습니다.';
+        bullets.push('<b>' + label + '</b> — ' + count + ' ' + DIAG[k]);
+      });
+      if(bullets.length === 0){
+        bullets.push('놓친 문항이 한두 개에 그칩니다. 구조는 잡혀 있고, 남은 것은 정확도입니다.');
+      }
+      if(weak.length === 1 && score >= 10){
+        bullets.push('오답이 한 유형에만 몰려 있습니다. 전체 실력이 아니라 <b>그 한 지점</b>만 막히면 점수가 바로 올라갑니다.');
+      }
+    }
+    bullets.forEach(function(html){
+      var li = document.createElement('li');
+      li.innerHTML = html;
+      diag.appendChild(li);
+    });
+
+    /* category table */
+    var catList = $('catList');
+    catList.innerHTML = '';
+    Object.keys(CATS).forEach(function(k){
+      var total = CATS[k].total;
+      var wrong = missed[k];
+      var okRate = total ? (total - wrong) / total : 0;
+      var row = document.createElement('div');
+      row.className = 'cat' + (okRate < 0.6 ? ' is-weak' : '');
+      var name = document.createElement('span');
+      name.className = 'cat__name';
+      name.textContent = CATS[k].name;
+      var val = document.createElement('span');
+      val.className = 'cat__val';
+      val.textContent = (total - wrong) + ' / ' + total;
+      var bar = document.createElement('span');
+      bar.className = 'cat__bar';
+      var fill = document.createElement('i');
+      fill.style.width = (okRate * 100) + '%';
+      bar.appendChild(fill);
+      row.appendChild(name);
+      row.appendChild(val);
+      row.appendChild(bar);
+      catList.appendChild(row);
+    });
+
+    /* wrong answer review */
+    var review = $('review');
+    var list = $('reviewList');
+    list.innerHTML = '';
+    var wrongIdx = [];
+    QUESTIONS.forEach(function(q, i){ if(answers[i] !== q.answer) wrongIdx.push(i); });
+    $('reviewSum').textContent = wrongIdx.length
+      ? '놓친 문항 다시 보기 (' + wrongIdx.length + '문항)'
+      : '놓친 문항 다시 보기 (없음)';
+    if(wrongIdx.length === 0){
+      var p = document.createElement('p');
+      p.className = 'review__row';
+      p.style.padding = '16px 0';
+      p.textContent = '틀린 문항이 없습니다.';
+      list.appendChild(p);
+      review.open = false;
+    }else{
+      wrongIdx.forEach(function(i){
+        var q = QUESTIONS[i];
+        var item = document.createElement('div');
+        item.className = 'review__item';
+        var head = document.createElement('p');
+        head.className = 'review__q';
+        head.textContent = 'Q' + (i + 1) + ' · ' + CATS[q.cat].name;
+        var sent = document.createElement('p');
+        sent.className = 'review__sent';
+        sent.textContent = q.sentence;
+        var row = document.createElement('p');
+        row.className = 'review__row';
+        row.innerHTML = '내 답 <b class="ng">' + q.choices[answers[i]] + '</b> · 정답 <b class="ok">' + q.choices[q.answer] + '</b>';
+        var why = document.createElement('p');
+        why.className = 'review__row';
+        why.textContent = q.why;
+        item.appendChild(head);
+        item.appendChild(sent);
+        item.appendChild(row);
+        item.appendChild(why);
+        list.appendChild(item);
+      });
+      review.open = false;
+    }
+
+    show('result');
+  }
+
+  /* ---------------------------------------------------------- clipboard */
+  function summaryText(){
+    var score = 0;
+    QUESTIONS.forEach(function(q, i){ if(answers[i] === q.answer) score += 1; });
+    var level = levelOf(score);
+    var lines = [];
+    lines.push('[유창한 내 아이, 문법 진단]');
+    lines.push('점수: ' + score + ' / 20');
+    lines.push('추천: 원더영어더메타 ' + level.title + ' (' + level.sub + ')');
+    var missedCats = [];
+    var m = {};
+    QUESTIONS.forEach(function(q, i){ if(answers[i] !== q.answer){ m[q.cat] = (m[q.cat] || 0) + 1; } });
+    Object.keys(m).forEach(function(k){ missedCats.push(CATS[k].name + ' ' + m[k] + '문항'); });
+    if(missedCats.length) lines.push('놓친 유형: ' + missedCats.join(', '));
+    lines.push('진단: topdowngrammar.com/test');
+    return lines.join('\n');
+  }
+
+  function copyResult(){
+    var text = summaryText();
+    var status = $('copyStatus');
+    function done(){ status.textContent = '결과를 복사했습니다. 문자나 DM으로 보내세요.'; setTimeout(function(){ status.textContent = ''; }, 4000); }
+    function fail(){ status.textContent = '복사가 막혔습니다. 문구를 길게 눌러 직접 복사해 주세요.'; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done).catch(function(){
+        var ta = document.createElement('textarea');
+        ta.value = text; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); done(); }catch(e){ fail(); }
+        document.body.removeChild(ta);
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = text; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ fail(); }
+      document.body.removeChild(ta);
+    }
+  }
+
+  /* -------------------------------------------------------------- events */
+  $('startBtn').addEventListener('click', function(){
+    idx = 0;
+    answers = new Array(QUESTIONS.length).fill(null);
+    finished = false;
+    renderQuestion();
+    show('quiz');
+  });
+  $('nextBtn').addEventListener('click', next);
+  $('prevBtn').addEventListener('click', prev);
+  $('retryBtn').addEventListener('click', function(){
+    idx = 0;
+    answers = new Array(QUESTIONS.length).fill(null);
+    finished = false;
+    renderQuestion();
+    show('quiz');
+  });
+  $('copyBtn').addEventListener('click', copyResult);
+
+  document.addEventListener('keydown', function(e){
+    if(screens.quiz.hidden) return;
+    if(e.key >= '1' && e.key <= '4'){
+      var n = parseInt(e.key, 10) - 1;
+      if(n < QUESTIONS[idx].choices.length) select(n);
+    }else if(e.key === 'Enter'){
+      if(!$('nextBtn').disabled) next();
+    }else if(e.key === 'ArrowLeft'){
+      prev();
+    }else if(e.key === 'ArrowRight'){
+      if(answers[idx] !== null) next();
+    }
+  });
+
+  var head = $('siteHead');
+  var onScroll = function(){ head.classList.toggle('is-stuck', window.scrollY > 4); };
+  window.addEventListener('scroll', onScroll, { passive:true });
+  onScroll();
+
+  $('year').textContent = String(new Date().getFullYear());
+
+  /* tallies */
+  QUESTIONS.forEach(function(q){ CATS[q.cat].total += 1; });
+  document.documentElement.classList.remove('no-js');
+})();
+</script>
+</body>
+</html>
