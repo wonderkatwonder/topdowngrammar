@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>원더영어더메타 · 탑다운그래머 영재영어연구소 | 광주 봉선동</title>
-<meta name="description" content="광주 봉선동 원더영어더메타 · 탑다운그래머 영재영어연구소. 8품사와 문장 구조에서 출발하는 탑다운 문법, 원장이 직접 설계·출제하는 변형 시험지, 서술형 정밀 첨삭. 예비초4부터 수능까지 역산해 설계합니다. 겨울방학 특강 1/11 개강 · 예비초4~고3 레벨테스트 모집. 전화 상담 062-456-0646, 문자 010-7906-0646.">
+<meta name="description" content="광주 봉선동 원더영어더메타 · 탑다운그래머 영재영어연구소. 8품사와 문장 구조에서 출발하는 탑다운 문법, 원더가 직접 만든 리딩·어휘·문법 교재, 서술형 정밀 첨삭. 예비초4부터 수능까지 역산해 설계합니다. 영재고 2명 · 과학고 1명 · 매년 삼육중 다수 합격. 겨울방학 특강 1/11 개강 · 레벨테스트는 문자 예약 010-7906-0646.">
 <meta name="theme-color" content="#0F172A">
 <meta name="format-detection" content="telephone=no">
 <meta name="robots" content="index,follow">
@@ -972,6 +972,91 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
 .sched-foot p{font-size:.88rem;color:var(--ink-3);line-height:1.65;word-break:keep-all}
 .sched-foot b{color:var(--emerald-2)}
 
+/* ------------------------------------------------------- textbook & online */
+.textbook{background:var(--paper)}
+.book-grid{display:grid;gap:clamp(14px,2vw,20px);margin-top:clamp(28px,3.6vw,44px)}
+@media (min-width:880px){.book-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.book{display:flex;flex-direction:column;background:var(--ivory);border:1px solid var(--line);padding:clamp(20px,2.4vw,28px)}
+.book__kicker{font-size:.66rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.book__title{font-family:var(--serif);font-size:1.08rem;font-weight:600;letter-spacing:-.03em;margin-top:9px;line-height:1.45}
+.book__body{margin-top:12px;font-size:.9rem;line-height:1.82;color:var(--slate);word-break:keep-all}
+.book__body b{color:var(--ink-2);font-weight:600}
+.book__meta{margin-top:18px;padding-top:14px;border-top:1px solid var(--line-soft);font-size:.76rem;line-height:1.6;color:var(--slate-2)}
+.sub{margin-top:clamp(30px,3.8vw,46px);background:var(--ink);color:var(--ivory);border-radius:var(--radius);padding:clamp(24px,3.4vw,40px);display:grid;gap:clamp(22px,3vw,36px)}
+@media (min-width:900px){.sub{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);align-items:center}}
+.sub__label{font-size:.64rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-soft);font-weight:600}
+.sub__title{font-family:var(--serif);font-size:clamp(1.28rem,1.05rem + .9vw,1.72rem);font-weight:600;letter-spacing:-.035em;line-height:1.45;margin-top:10px}
+.sub__lead{margin-top:10px;font-size:.9rem;line-height:1.8;color:rgba(246,244,238,.74);word-break:keep-all}
+.sub__lead b{color:var(--ivory);font-weight:600}
+.sub__list{margin-top:18px;display:grid;gap:9px}
+.sub__list li{display:grid;grid-template-columns:1.8em minmax(0,1fr);gap:6px;font-size:.88rem;line-height:1.65;color:rgba(246,244,238,.84);word-break:keep-all}
+.sub__list i{font-family:var(--serif);font-style:normal;color:var(--gold-soft);font-size:.94rem}
+.sub__list b{display:block;color:var(--ivory);font-weight:600;margin-bottom:2px}
+.sub__box{border:1px solid var(--cream-line);background:rgba(255,255,255,.035);padding:clamp(18px,2.4vw,26px)}
+.sub__price{font-family:var(--serif);font-size:clamp(1.34rem,1.1rem + .8vw,1.66rem);font-weight:600;letter-spacing:-.03em;line-height:1.3}
+.sub__price small{display:block;margin-top:6px;font-family:var(--sans);font-size:.76rem;font-weight:500;letter-spacing:0;color:rgba(246,244,238,.62)}
+.sub__cta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.sub__note{margin-top:12px;font-size:.74rem;line-height:1.65;color:rgba(246,244,238,.56)}
+.pack{
+  margin-top:clamp(16px,2vw,22px);background:var(--ivory);border:1px solid var(--line);border-left:3px solid var(--gold);
+  padding:clamp(22px,3vw,32px);display:grid;gap:clamp(20px,2.6vw,32px);
+}
+@media (min-width:840px){.pack{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);align-items:center}}
+.pack__label{font-size:.64rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.pack__title{font-family:var(--serif);font-size:clamp(1.24rem,1.02rem + .8vw,1.56rem);font-weight:600;letter-spacing:-.035em;line-height:1.42;margin-top:9px}
+.pack__lead{margin-top:10px;font-size:.9rem;line-height:1.8;color:var(--slate);word-break:keep-all}
+.pack__list{margin-top:16px;display:grid;gap:7px}
+.pack__list li{font-size:.86rem;line-height:1.6;color:var(--slate);padding-left:14px;position:relative;word-break:keep-all}
+.pack__list li::before{content:"";position:absolute;left:0;top:.68em;width:5px;height:1px;background:var(--gold-soft)}
+.pack__list b{color:var(--ink);font-weight:600}
+.pack__act{border-top:1px solid var(--line);padding-top:18px}
+@media (min-width:840px){.pack__act{border-top:0;border-left:1px solid var(--line);padding-top:0;padding-left:clamp(20px,2.4vw,28px)}}
+.pack__price{font-family:var(--serif);font-size:clamp(1.3rem,1.1rem + .7vw,1.56rem);font-weight:600;letter-spacing:-.03em;line-height:1.3}
+.pack__price small{display:block;margin-top:5px;font-family:var(--sans);font-size:.74rem;font-weight:500;letter-spacing:0;color:var(--slate)}
+.pack__act .btn{margin-top:14px;width:100%}
+.pack__note{margin-top:10px;font-size:.72rem;line-height:1.6;color:var(--slate-2)}
+
+/* ---------------------------------------------------------------- classes */
+.classes{margin-top:clamp(26px,3.4vw,38px);padding-top:clamp(20px,2.6vw,28px);border-top:1px solid var(--line)}
+.classes__top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 18px}
+.classes__title{font-family:var(--serif);font-size:1.1rem;font-weight:600;letter-spacing:-.03em}
+.classes__cap{font-size:.82rem;color:var(--slate)}
+.classes__cap b{color:var(--emerald-2);font-weight:600}
+.class-grid{display:grid;gap:12px;margin-top:16px}
+@media (min-width:860px){.class-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.class-card{background:var(--paper);border:1px solid var(--line);padding:16px 18px}
+.class-card h4{font-size:.9rem;font-weight:600;color:var(--ink);letter-spacing:-.01em}
+.class-card p{margin-top:6px;font-size:.82rem;line-height:1.7;color:var(--slate);word-break:keep-all}
+.class-card p b{color:var(--ink-2);font-weight:600}
+
+/* ------------------------------------------------------------------ proof */
+.proof{background:var(--ivory-2)}
+.proof-grid{display:grid;gap:clamp(12px,1.8vw,18px);margin-top:clamp(26px,3.4vw,38px);grid-template-columns:1fr}
+@media (min-width:760px){.proof-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.proof-stat{background:var(--paper);border:1px solid var(--line);padding:20px 22px;text-align:center}
+.proof-stat b{display:block;font-family:var(--serif);font-size:clamp(1.5rem,1.2rem + 1vw,1.9rem);font-weight:600;letter-spacing:-.03em;color:var(--emerald-2)}
+.proof-stat span{display:block;margin-top:6px;font-size:.82rem;color:var(--slate)}
+.proof-quote{
+  margin-top:clamp(24px,3vw,34px);padding:clamp(20px,2.6vw,28px) clamp(20px,2.6vw,30px);
+  background:var(--paper);border-left:3px solid var(--emerald);
+  font-family:var(--serif);font-size:clamp(1.02rem,.94rem + .5vw,1.22rem);line-height:1.78;letter-spacing:-.02em;color:var(--ink);
+  word-break:keep-all;
+}
+.proof-quote b{font-weight:600;color:var(--emerald-2)}
+.proof-shots{display:grid;gap:clamp(10px,1.6vw,16px);margin-top:clamp(22px,3vw,32px);grid-template-columns:1fr}
+@media (min-width:720px){.proof-shots{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.proof-shot{margin:0;background:var(--paper);border:1px solid var(--line);overflow:hidden}
+.proof-shot img{display:block;width:100%;height:auto}
+.proof-shot figcaption{padding:9px 12px;font-size:.72rem;color:var(--slate);border-top:1px solid var(--line-soft)}
+.proof-note{margin-top:16px;font-size:.74rem;line-height:1.65;color:var(--slate-2)}
+
+/* ---------------------------------------------- 레벨테스트 안내 (contact) */
+.testinfo{margin-top:clamp(22px,2.8vw,30px);display:grid;gap:0;border-top:1px solid var(--cream-line-soft)}
+.testinfo > div{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:12px;padding:11px 0;border-bottom:1px solid var(--cream-line-soft)}
+.testinfo dt{font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-soft);font-weight:600;padding-top:3px}
+.testinfo dd{font-size:.86rem;line-height:1.65;color:rgba(246,244,238,.86);word-break:keep-all}
+.testinfo dd b{color:var(--ivory);font-weight:600}
+
 /* ---------------------------------------------------------------- print */
 @media print{
   .site-head,.hero-cta,.player__play,.form-card,.mobile-nav{display:none !important}
@@ -999,17 +1084,17 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
     <nav class="nav" aria-label="주요 메뉴">
       <a href="#system">원더 시스템</a>
       <a href="#roadmap">로드맵</a>
-      <a href="#track">레벨 트랙</a>
+      <a href="#textbook">자체 교재</a>
       <a href="#schedule">시간표</a>
-      <a href="#video">시강 영상</a>
+      <a href="#proof">합격 실적</a>
       <a href="#director">강사진</a>
       <a href="#contact">상담 안내</a>
     </nav>
 
     <div class="head-cta">
-      <a class="btn btn--primary btn--sm" href="tel:0624560646">
-        <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3.2 1.8h2.2l1 2.6-1.4 1a7.6 7.6 0 0 0 3.6 3.6l1-1.4 2.6 1v2.2c0 .8-.7 1.4-1.5 1.3C6.2 11.6 2.4 7.8 1.9 3.3c-.1-.8.5-1.5 1.3-1.5Z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>
-        062-456-0646
+      <a class="btn btn--primary btn--sm" href="sms:01079060646">
+        <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.4 3.1h11.2v7.2H8.1L5.1 12.6v-2.3H2.4z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>
+        문자 예약
       </a>
     </div>
 
@@ -1023,13 +1108,15 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
       <li><a href="#system">원더 시스템 <span>01</span></a></li>
       <li><a href="#roadmap">예비초4 → 수능 로드맵 <span>02</span></a></li>
       <li><a href="#track">레벨 트랙 · 네 개의 출발점 <span>03</span></a></li>
-      <li><a href="#schedule">평일 · 주말 상시 시간표 <span>NEW</span></a></li>
-      <li><a href="#video">시강 · 설명 영상 <span>04</span></a></li>
-      <li><a href="#director">시스템 · 강사진 <span>05</span></a></li>
-      <li><a href="#contact">상담 · 레벨테스트 <span>06</span></a></li>
+      <li><a href="#textbook">자체 교재 · 온라인 구독 <span>04</span></a></li>
+      <li><a href="#schedule">반 구성 · 전체 시간표 <span>05</span></a></li>
+      <li><a href="#proof">합격 실적 · 학부모 후기 <span>06</span></a></li>
+      <li><a href="#video">시강 · 설명 영상 <span>07</span></a></li>
+      <li><a href="#director">시스템 · 강사진 <span>08</span></a></li>
+      <li><a href="#contact">상담 · 레벨테스트 <span>09</span></a></li>
       <li><a href="./apply/">레벨테스트 예약 <span>바로가기</span></a></li>
       <li><a href="./test/">문법 구조 진단 <span>15문항</span></a></li>
-      <li><a class="btn btn--primary" href="tel:0624560646">전화 상담 062-456-0646</a></li>
+      <li><a class="btn btn--primary" href="sms:01079060646">문자로 예약 010-7906-0646</a></li>
     </ul>
   </div>
 </header>
@@ -1039,7 +1126,7 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
   <!-- ========================================================== notice -->
   <div class="notice">
     <div class="wrap notice-in">
-      <p class="notice__item"><span class="notice__tag">실적</span><b>삼육중 입학전형 본원 응시생 50% 합격</b></p>
+      <p class="notice__item"><span class="notice__tag">실적</span><b>영재고 2명 · 과학고 1명 · 매년 삼육중 다수 합격</b></p>
       <p class="notice__item">1/11 겨울방학 특강 개강 · 예비초4~고3</p>
       <a class="notice__cta" href="./apply/">레벨테스트 예약</a>
     </div>
@@ -1079,14 +1166,14 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
               문법 구조 진단
               <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.6 4.2h3.1M2.6 8h3.1M2.6 11.8h3.1M8.4 4.2h5M8.4 8h5M8.4 11.8h5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
             </a>
-            <p class="hero-diag__m">유창한 내 아이, 문법은 어느 정도일까?<br>15문항 · 약 5분 · 문항별 진단과 레벨 추천</p>
+            <p class="hero-diag__m">유창한 내 아이, 문법은 어느 정도일까?<br>15문항 · 약 5분 · 문항 유형별 진단</p>
           </div>
           <p class="hero-meta">
             <span>영어교육학 학·석·박사</span>
             <i class="dot" aria-hidden="true"></i>
             <span>前 D외고 교사</span>
             <i class="dot" aria-hidden="true"></i>
-            <a href="tel:0624560646">062-456-0646</a>
+            <a href="sms:01079060646">문자 010-7906-0646</a>
           </p>
         </div>
 
@@ -1427,16 +1514,118 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
     </div>
   </section>
 
+  <!-- ======================================================== textbook -->
+  <section class="sect textbook" id="textbook" aria-labelledby="textbookTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="sec-label"><span>04</span> Own Textbook</p>
+        <h2 class="sec-title" id="textbookTitle">교재도, 시험지도,<br>원더가 만듭니다.</h2>
+        <p class="sec-sub">
+          원더의 정규 수업은 세 권의 자체 교재 위에서 돌아갑니다.<br>
+          리딩·어휘·문법을 따로 떼지 않고<br class="br-m">
+          같은 지문, 같은 구조로 연결해 씁니다.<br>
+          온라인으로 듣는 과정도 같은 교재와 커리큘럼으로 이어집니다.
+        </p>
+      </div>
+
+      <div class="book-grid">
+        <article class="book reveal">
+          <p class="book__kicker">Reading</p>
+          <h3 class="book__title">리딩 교재</h3>
+          <p class="book__body">원서 욕심? 문법이 양치기로 안 되듯이 원서 읽기도 제대로 된 가이드와 함께 해야 빛을 발합니다. 토플과 국어 비문학 지문에서 따 온 주제를 바탕으로 원서 읽기에 대한 미련을 해소하고 국어까지 일석이조로 공부할 수 있도록 마련했습니다.</p>
+          <p class="book__meta">토플 · 국어 비문학 지문에서 따 온 주제<br>→ 독해와 어법을 같은 지문으로</p>
+        </article>
+
+        <article class="book reveal">
+          <p class="book__kicker">Vocabulary</p>
+          <h3 class="book__title">어휘 교재</h3>
+          <p class="book__body">단어 욕심? 인간은 컴퓨터가 아닙니다. 입력값 그대로 출력이 되어 주면 좋겠지만 무맥락으로 매일 200개 단어를 외우라는 것은 아이에게는 고문이요, 단기 기억을 확장하기 위한 중노동일 뿐입니다. 써 먹으려면 장기 기억으로 가야 하고, 그러기 위해서는 맥락이 필수죠. 원더의 어휘는 모두 맥락 안에서 학습하도록 설계되어 있으며, 해당 주제만 떠올려도 어휘가 동시에 떠오르도록 설계하였습니다.</p>
+          <p class="book__meta">지문 주제 안에서<br>→ 주제를 떠올리면 같이 떠오르는 어휘</p>
+        </article>
+
+        <article class="book reveal">
+          <p class="book__kicker">Grammar</p>
+          <h3 class="book__title">탑다운그래머 커리큘럼</h3>
+          <p class="book__body">8품사와 문장 구조에서 출발해, 동명사·부정사·분사를 뿌리에서 묶어 보는 원더만의 문법 커리큘럼입니다. 『15일 만에 끝내는 이해 중심 영문법, 탑다운 그래머』(와디즈 펀딩 700%)가 그 기준이고, 모든 반이 같은 커리큘럼과 원장이 직접 출제한 변형 시험지로 움직입니다.</p>
+          <p class="book__meta">기초 뼈대 → 구조 정리 → 실전 어법<br>→ 같은 기준, 같은 시험지</p>
+        </article>
+      </div>
+
+      <div class="sub reveal" id="online">
+        <div>
+          <p class="sub__label">Online Subscription</p>
+          <h3 class="sub__title">원더의 정규 과정을,<br>집에서 그대로.</h3>
+          <p class="sub__lead">
+            수학·과학에 투자할 시간도 부족하거나<br class="br-m">
+            사립중·영재고·예고 실기 준비 등으로 영어에 따로 쓸 시간이 없다면?<br>
+            <b>이것만으로도 수능·내신 대비가 가능합니다.</b>
+          </p>
+          <ul class="sub__list">
+            <li><i>①</i><span><b>자체 제작 리딩 &amp; 어법 세트 (주 2회)</b>토플·국어 비문학 기반 자체 제작 지문 및 실전 어법·독해 문항</span></li>
+            <li><i>②</i><span><b>맥락 기반 어휘 시스템 (주 2회)</b>지문 주제와 직결되어 장기 기억으로 남는 맥락 어휘 학습 자료</span></li>
+            <li><i>③</i><span><b>탑다운 문법 특강 &amp; 영상 해설 강의</b>문장 뼈대를 세우는 탑다운 문법 특강 + 주 2회 지문·어법 핵심 영상 해설</span></li>
+          </ul>
+        </div>
+        <div class="sub__box">
+          <p class="sub__price">월 200,000원<small>주 2회 · 월 8회 · 4주 단위<br>결제일로부터 30일 수강 · 연속 구독 시 복습 가능</small></p>
+          <div class="sub__cta">
+            <a class="btn btn--primary" href="sms:01079060646?&amp;body=[원더영어더메타 온라인 구독 신청]%0A· 학생 이름: %0A· 학년: %0A· 시작 희망일: ">온라인 구독 신청 (결제선생 청구)</a>
+          </div>
+          <p class="sub__note">신청 문자가 접수되면 결제선생 알림톡으로 청구서를 보내 드립니다. 알림톡에서 카드·계좌로 바로 결제하실 수 있습니다.</p>
+        </div>
+      </div>
+
+      <div class="pack reveal" id="online-30">
+        <div>
+          <p class="pack__label">Vacation Package</p>
+          <h3 class="pack__title">방학에 문법, 집에서 잡아라</h3>
+          <p class="pack__lead">중등 탑다운 문법 온라인 30강 완강 패키지. 방학 한 번에 문장 뼈대를 끝까지 세우고, 개강 후 수업을 따라갈 준비를 집에서 마칩니다.</p>
+          <ul class="pack__list">
+            <li>중등 탑다운 문법 <b>30강 완강</b></li>
+            <li>수강 기간 <b>결제일로부터 60일</b> · 만료 후 자동 종료</li>
+            <li>수강료 <b>250,000원</b></li>
+          </ul>
+        </div>
+        <div class="pack__act">
+          <p class="pack__price">250,000원<small>결제일로부터 60일 수강 · 만료 후 자동 종료</small></p>
+          <a class="btn btn--primary" href="sms:01079060646?&amp;body=[원더영어더메타 온라인 중등문법 30강 신청]%0A· 학생 이름: %0A· 학년: %0A· 결제 희망일: ">온라인 중등문법 30강 신청</a>
+          <p class="pack__note">신청 문자가 접수되면 결제선생 알림톡으로 청구서를 보내 드립니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ======================================================= schedule -->
   <section class="sect schedule" id="schedule" aria-labelledby="scheduleTitle">
     <div class="wrap">
       <div class="sec-head reveal">
-        <p class="sec-label"><span>03-B</span> Weekly Timetable</p>
+        <p class="sec-label"><span>05</span> Classes &amp; Timetable</p>
         <h2 class="sec-title" id="scheduleTitle">평일 정규반과 주말 상시 문법특강,<br>전체 시간표를 공개합니다.</h2>
         <p class="sec-sub">
           방학에만 문법을 잡을 수 있는 것은 아닙니다.<br>
           토·일요일에도 <strong>문법 Lv.1·2·3 상시 특강(4개월 완성)</strong>이 열려 있어 학기 중에도 언제든 시작할 수 있습니다.
         </p>
+      </div>
+
+      <div class="classes reveal">
+        <div class="classes__top">
+          <h3 class="classes__title">반 구성과 정원</h3>
+          <p class="classes__cap">초등 반 <b>8명 전후</b> · 중등 반 <b>10명 전후</b></p>
+        </div>
+        <div class="class-grid">
+          <article class="class-card">
+            <h4>예비초 4·5·6 &nbsp;Core / Prime</h4>
+            <p><b>초등 AR 2~3점대 권장.</b> 원서를 많이 읽었어도 문장 구조에서 멈추지 않도록, 8품사와 문장 뼈대를 세우고 배운 구조를 새 지문에 붙이는 단계까지 갑니다. Prime은 원장과 전담 강사가 함께 보는 심화 반입니다.</p>
+          </article>
+          <article class="class-card">
+            <h4>중등 &nbsp;Core / Prime / Master</h4>
+            <p><b>기초 뼈대 확립 → 독해 확장 → 영재고·고등 실전 대비.</b> Core는 비어 있는 문장 구조를 다시 세우고, Prime은 긴 지문으로 넓히며, Master는 내신과 영재고·고등 시험 형식까지 다룹니다.</p>
+          </article>
+          <article class="class-card">
+            <h4>고3 모의고사 &nbsp;Maverick</h4>
+            <p><b>중2 ~ 고3 · 원장 직강.</b> 수능형 모의고사를 구조로 풀어내는 실전 반입니다. 어법·빈칸·순서·삽입을 같은 문장 구조 훈련으로 묶어 시간을 벌어옵니다.</p>
+          </article>
+        </div>
       </div>
 
       <div class="sched-grid">
@@ -1577,8 +1766,55 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
 
       <div class="sched-foot reveal">
         <p><b>겨울방학 평일 오전 집중 특강(1/11~2/5)</b> 외에, 학기 중·주말에도 원하는 시간대의 문법 특강과 정규반으로 바로 합류하실 수 있습니다.</p>
-        <a class="btn btn--ghost" href="./test/">15문항 레벨 먼저 확인하기 →</a>
+        <a class="btn btn--ghost" href="./test/">15문항 진단 먼저 해보기 →</a>
       </div>
+    </div>
+  </section>
+
+  <!-- ========================================================== proof -->
+  <section class="sect proof" id="proof" aria-labelledby="proofTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="sec-label"><span>06</span> Results</p>
+        <h2 class="sec-title" id="proofTitle">영재고 2명 · 과학고 1명,<br>매년 삼육중 다수.</h2>
+        <p class="sec-sub">
+          합격은 수학·과학만으로 오지 않았습니다.<br>
+          영재고·과학고 입시에서 마지막에 갈리는 것은 영어였고,<br class="br-m">
+          그 영어를 원더에서 끝냈습니다.
+        </p>
+      </div>
+
+      <div class="proof-grid reveal">
+        <div class="proof-stat"><b>2명</b><span>영재고 합격</span></div>
+        <div class="proof-stat"><b>1명</b><span>과학고 합격</span></div>
+        <div class="proof-stat"><b>매년</b><span>삼육중 다수 합격</span></div>
+      </div>
+
+      <blockquote class="proof-quote reveal">
+        수학·과학 잘해서 갔다구요?<br>
+        <b>애초에 영어 없이는 못 갑니다.</b><br>
+        단기간 내 정확히 잡을 수 있는 건 원더 뿐입니다.
+      </blockquote>
+
+      <div class="proof-shots reveal">
+        <figure class="proof-shot">
+          <img src="assets/proof-chat-1.jpg" width="945" height="1962" loading="lazy" decoding="async"
+               alt="영재고 3차 면접을 마친 뒤 학부모가 보낸 카카오톡 — 영어시험이 매우 까다로웠다는 이야기">
+          <figcaption>3차 면접까지 — “영어시험이 매우 까다로웠다”</figcaption>
+        </figure>
+        <figure class="proof-shot">
+          <img src="assets/proof-chat-2.jpg" width="945" height="1962" loading="lazy" decoding="async"
+               alt="지원자 학부모 오픈채팅방에서도 영어시험이 화제였다는 학부모 카카오톡">
+          <figcaption>지원자 학부모 오픈채팅방에서도 화제가 된 영어시험</figcaption>
+        </figure>
+        <figure class="proof-shot">
+          <img src="assets/proof-chat-3.jpg" width="945" height="1962" loading="lazy" decoding="async"
+               alt="2025년 8월 영재고 합격 소식을 전하는 학부모 카카오톡">
+          <figcaption>2025년 8월 — 영재고 합격 소식</figcaption>
+        </figure>
+      </div>
+
+      <p class="proof-note">카카오톡 캡처는 학부모님의 이름·프로필·채팅방 이름을 모두 가려 올립니다. 대화 내용은 원문 그대로입니다.</p>
     </div>
   </section>
 
@@ -1594,7 +1830,7 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
   <section class="sect video" id="video" aria-labelledby="videoTitle">
     <div class="wrap">
       <div class="sec-head reveal">
-        <p class="sec-label"><span>04</span> Class</p>
+        <p class="sec-label"><span>07</span> Class</p>
         <h2 class="sec-title" id="videoTitle">설명보다 강의가<br>빠를 때가 있습니다.</h2>
         <p class="sec-sub">
           어떤 방식으로 가르치는지,<br>
@@ -1664,7 +1900,7 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
   <section class="sect director" id="director" aria-labelledby="directorTitle">
     <div class="wrap">
       <div class="sec-head reveal">
-        <p class="sec-label"><span>05</span> System &amp; Team</p>
+        <p class="sec-label"><span>08</span> System &amp; Team</p>
         <h2 class="sec-title" id="directorTitle">사람이 아니라<br>원더의 시스템이<br>가르칩니다.</h2>
         <p class="sec-sub">
           대형학원의 큰 간판은 아이의 성적을<br class="br-m">
@@ -1804,14 +2040,14 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
   <section class="sect dark contact" id="contact" aria-labelledby="contactTitle">
     <div class="wrap">
       <div class="sec-head reveal">
-        <p class="sec-label"><span>06</span> Consultation</p>
+        <p class="sec-label"><span>09</span> Consultation</p>
         <h2 class="sec-title" id="contactTitle">레벨테스트와 상담은<br>아이의 현재 위치에서 시작합니다.</h2>
         <p class="sec-sub">
-          지금 학년과 영어 상태를 알려 주시면,<br>
+          지금 학년과 영어 상태를 문자로 남겨 주시면,<br>
           상담에서 확인할 부분을 먼저 정리해 두겠습니다.<br>
-          전화가 가장 빠르고,<br>
-          문자(010-7906-0646)나<br class="br-m">
-          인스타그램 DM도 괜찮습니다.
+          <strong>수업 중에는 통화가 어렵습니다. 문자로만 예약을 받습니다.</strong><br>
+          신청 문자를 보내신 번호로, 수업이 끝난 뒤<br class="br-m">
+          밤 10시 전후에 전화드립니다.
         </p>
       </div>
 
@@ -1825,29 +2061,45 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
 
           <a class="contact-diag" href="./test/">
             <span class="contact-diag__t">먼저 문법 구조 진단 해보기</span>
-            <span class="contact-diag__m">15문항 · 약 5분 · 문항별 진단과 레벨 추천</span>
+            <span class="contact-diag__m">15문항 · 약 5분 · 문항 유형별 진단</span>
             <span class="contact-diag__go">진단 시작 →</span>
           </a>
 
-          <div class="contact-tel">
-            <div class="contact-tel__item">
-              <a class="num" href="tel:0624560646"><span>Tel · 전화 상담</span>062-456-0646</a>
-              <a class="btn btn--light btn--sm" href="tel:0624560646">전화 걸기</a>
+          <dl class="testinfo">
+            <div>
+              <dt>예약</dt>
+              <dd><b>문자로만 받습니다.</b> 수업 중에는 통화가 어렵습니다.<br><a href="sms:01079060646">010-7906-0646</a>으로 신청 문자를 보내 주세요.</dd>
             </div>
-            <div class="contact-tel__item">
-              <a class="num" href="sms:01079060646"><span>SMS · 문자 상담</span>010-7906-0646</a>
-              <a class="btn btn--outline-light btn--sm" href="sms:01079060646">문자 보내기</a>
+            <div>
+              <dt>응시</dt>
+              <dd>아이만 와서 <b>30분</b> 시험을 보고 갑니다.<br>학부모님이 함께 오지 않으셔도 됩니다.</dd>
             </div>
-          </div>
+            <div>
+              <dt>일시</dt>
+              <dd>평일 <b>16:00 ~ 21:00</b> 중 선택.<br>주말을 원하시면 별도로 연락 주세요.</dd>
+            </div>
+            <div>
+              <dt>비용</dt>
+              <dd>평일 <b>10,000원</b> · 주말 <b>20,000원</b><br>신청 문자 접수 후 <b>결제선생 알림톡 청구서</b>로 간편 결제합니다.</dd>
+            </div>
+            <div>
+              <dt>피드백</dt>
+              <dd>수업 종료 후 <b>밤 10시 전후</b>,<br>신청 문자를 보낸 번호로 전화드립니다.</dd>
+            </div>
+          </dl>
 
           <dl class="contact-list">
             <div class="contact-item">
               <dt>주소</dt>
-              <dd>광주광역시 남구 제석로80번길 54 (봉선동)</dd>
+              <dd>광주 남구 제석로80번길 54, 303호</dd>
             </div>
             <div class="contact-item">
               <dt>지도</dt>
               <dd><a href="http://place.map.kakao.com/889233501" target="_blank" rel="noopener">카카오맵에서 위치 보기</a></dd>
+            </div>
+            <div class="contact-item">
+              <dt>문자</dt>
+              <dd><a href="sms:01079060646">010-7906-0646</a></dd>
             </div>
             <div class="contact-item">
               <dt>Instagram</dt>
@@ -1863,10 +2115,10 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
         <div class="form-card reveal">
           <div class="form-card__head">
             <p class="form-card__title">레벨테스트 예약 · 상담 문의</p>
-            <p class="form-card__sub">여섯 가지만 적어 주시면 신청 문구를 만들어 드립니다.<br>문자로 바로 보내거나, 복사해서 인스타그램 DM으로 보내세요.</p>
-            <p class="form-fee">레벨테스트 <b>10,000원</b> (방문 진단 · 개별 분석)<br>피드백 전화는 원장 수업 종료 후 <b>밤 10시 전후</b>에 직접 드립니다.</p>
+            <p class="form-card__sub">아래 항목을 적어 주시면 신청 문구를 만들어 드립니다.<br>문자로 바로 보내거나, 복사해서 인스타그램 DM으로 보내세요.</p>
+            <p class="form-fee">평일 <b>10,000원</b> · 주말 <b>20,000원</b><br>평일 <b>16:00~21:00</b> · 주말은 별도 연락<br>신청 문자 접수 후 <b>결제선생 알림톡 청구서</b>로 간편 결제합니다.</p>
             <a class="form-apply" href="./apply/">전용 예약 페이지에서 한 번에 신청하기 →</a>
-            <noscript><p class="form-note" style="margin-top:10px">지금은 문의 문구 자동 생성이 꺼져 있습니다. <a href="tel:0624560646" style="text-decoration:underline">062-456-0646</a>으로 전화 주시거나 <a href="sms:01079060646" style="text-decoration:underline">010-7906-0646</a>으로 문자 주시면 바로 상담해 드립니다.</p></noscript>
+            <noscript><p class="form-note" style="margin-top:10px">지금은 신청 문구 자동 생성이 꺼져 있습니다. <a href="sms:01079060646" style="text-decoration:underline">010-7906-0646</a>으로 문자 주시면 바로 상담해 드립니다.</p></noscript>
           </div>
 
           <form id="inquiryForm" novalidate>
@@ -1891,23 +2143,15 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
                   <option>예비초4</option><option>초4</option><option>초5</option><option>초6</option>
                 </optgroup>
                 <optgroup label="중등">
-                  <option>예비중</option><option>중1</option><option>중2</option><option>중3</option>
+                  <option>예비중1</option><option>중1</option><option>중2</option><option>중3</option>
                 </optgroup>
                 <optgroup label="고등">
-                  <option>고1</option><option>고2</option><option>고3</option>
+                  <option>예비고1</option><option>고1</option><option>고2</option><option>예비고3</option><option>고3</option>
                 </optgroup>
                 <optgroup label="기타">
                   <option>학부모 문의</option>
                 </optgroup>
               </select>
-            </div>
-
-            <div class="field">
-              <label for="phone">학부모 연락처 <span class="req" aria-hidden="true">*</span></label>
-              <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel"
-                     placeholder="010-0000-0000" required
-                     pattern="[0-9+\-\s]{9,20}" title="숫자와 하이픈으로 연락처를 입력해 주세요">
-              <p class="hint">피드백 전화를 드릴 번호입니다.</p>
             </div>
 
             <div class="field-row">
@@ -1916,24 +2160,52 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
                 <input id="testDate" name="testDate" type="date" required>
               </div>
               <div class="field">
-                <label for="testTime">희망 시간대 <span class="req" aria-hidden="true">*</span></label>
+                <label for="testTime">희망 시간 <span class="req" aria-hidden="true">*</span></label>
                 <select id="testTime" name="testTime" required>
-                  <option value="" selected disabled>시간대 선택</option>
-                  <option>오전 9:00 ~ 11:00</option>
-                  <option>오전 11:00 ~ 13:00</option>
-                  <option>오후 1:00 ~ 3:00</option>
-                  <option>오후 3:00 ~ 5:00</option>
-                  <option>오후 5:00 ~ 7:00</option>
-                  <option>저녁 7:00 이후</option>
-                  <option value="__custom">직접 입력</option>
+                  <option value="" selected disabled>시간 선택</option>
+                  <option>16:00 ~ 17:00</option>
+                  <option>17:00 ~ 18:00</option>
+                  <option>18:00 ~ 19:00</option>
+                  <option>19:00 ~ 20:00</option>
+                  <option>20:00 ~ 21:00</option>
+                  <option value="주말 희망 (별도 연락)">주말 희망 (별도 연락)</option>
                 </select>
+                <p class="field__foot" style="display:block">평일 16:00~21:00 · 주말은 별도 연락 (주말 20,000원)</p>
               </div>
             </div>
 
-            <div class="field" id="customTimeField" hidden>
-              <label for="testTimeCustom">희망 시간 직접 입력 <span class="hint">(예: 토요일 오전 10시)</span></label>
-              <input id="testTimeCustom" name="testTimeCustom" type="text" maxlength="60"
-                     placeholder="예: 토요일 오전 10시쯤">
+            <div class="field">
+              <label for="readingYears">원서 학습 기간 <span class="req" aria-hidden="true">*</span> <span class="hint">없으면 ‘없음’</span></label>
+              <input id="readingYears" name="readingYears" type="text" autocomplete="off"
+                     placeholder="예: 3년 / 없음" required maxlength="30">
+            </div>
+
+            <div class="field">
+              <label for="prevLevel">기존 학원 레벨 <span class="hint">선택</span></label>
+              <input id="prevLevel" name="prevLevel" type="text" autocomplete="off"
+                     placeholder="예: 중2 문법반 / 기초 / 모름" maxlength="40">
+            </div>
+
+            <div class="field">
+              <label for="prevReason">이전 학원을 그만둔 이유 <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="prevReason" name="prevReason" rows="2" required maxlength="200"
+                        placeholder="예: 진도만 나가고 아이가 이해했는지 몰라서 / 거리가 멀어서"></textarea>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="abroad">외국 체류 경험 <span class="req" aria-hidden="true">*</span></label>
+                <select id="abroad" name="abroad" required>
+                  <option value="" selected disabled>선택</option>
+                  <option value="없음">없음</option>
+                  <option value="있음">있음</option>
+                </select>
+              </div>
+              <div class="field" id="abroadPeriodField" hidden>
+                <label for="abroadPeriod">체류 기간 <span class="req" aria-hidden="true">*</span></label>
+                <input id="abroadPeriod" name="abroadPeriod" type="text" autocomplete="off"
+                       placeholder="예: 미국 2년" maxlength="40">
+              </div>
             </div>
 
             <div class="field">
@@ -1951,8 +2223,8 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
             </div>
             <p class="form-note">
               이 페이지는 입력한 내용을 서버로 보내지 않습니다.<br>
-              아래에서 문자(<a href="sms:01079060646" style="text-decoration:underline;text-underline-offset:2px">010-7906-0646</a>)로 바로 보내시거나,<br>
-              전화(<a href="tel:0624560646" style="text-decoration:underline;text-underline-offset:2px">062-456-0646</a>)로 상담하실 수 있습니다.
+              <b>신청 문자를 보내신 번호로, 수업 종료 후 밤 10시 전후 피드백 전화를 드립니다.</b><br>
+              문자는 <a href="sms:01079060646" style="text-decoration:underline;text-underline-offset:2px">010-7906-0646</a>으로 보내 주세요.
             </p>
           </form>
 
@@ -1988,8 +2260,8 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
         </div>
         <p class="foot-info">
           원더영어더메타 · 탑다운그래머 영재영어연구소<br>
-          광주광역시 남구 제석로80번길 54 (봉선동)<br>
-          <a href="tel:0624560646">062-456-0646</a> · <a href="sms:01079060646">010-7906-0646</a> (문자)
+          광주 남구 제석로80번길 54, 303호<br>
+          <a href="sms:01079060646">010-7906-0646</a> (문자 예약 · 수업 중 통화 불가)
         </p>
       </div>
 
@@ -1999,6 +2271,8 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
           <li><a href="#system">원더 시스템</a></li>
           <li><a href="#roadmap">예비초4 → 수능 로드맵</a></li>
           <li><a href="#track">레벨 트랙</a></li>
+          <li><a href="#textbook">자체 교재 · 온라인 구독</a></li>
+          <li><a href="#proof">합격 실적</a></li>
           <li><a href="#video">시강 · 설명 영상</a></li>
           <li><a href="#director">시스템 · 강사진</a></li>
           <li><a href="#contact">상담 · 레벨테스트</a></li>
@@ -2019,7 +2293,7 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
 
     <div class="foot-bottom">
       <p>© <span id="year">2026</span> 탑다운그래머 영재영어연구소 · 원더영어더메타</p>
-      <p>전화 062-456-0646 · 문자 010-7906-0646</p>
+      <p>문자 예약 010-7906-0646</p>
     </div>
   </div>
 </footer>
@@ -2116,25 +2390,29 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
   var status = document.getElementById('copyStatus');
   var urgent = document.getElementById('urgent');
   var urgentCount = document.getElementById('urgentCount');
-  var phone = document.getElementById('phone');
   var grade = document.getElementById('grade');
   var studentName = document.getElementById('studentName');
   var school = document.getElementById('school');
   var testDate = document.getElementById('testDate');
   var testTime = document.getElementById('testTime');
-  var customTimeField = document.getElementById('customTimeField');
-  var testTimeCustom = document.getElementById('testTimeCustom');
+  var readingYears = document.getElementById('readingYears');
+  var prevLevel = document.getElementById('prevLevel');
+  var prevReason = document.getElementById('prevReason');
+  var abroad = document.getElementById('abroad');
+  var abroadPeriodField = document.getElementById('abroadPeriodField');
+  var abroadPeriod = document.getElementById('abroadPeriod');
 
-  var requiredEls = [studentName, school, grade, phone, testDate, testTime, urgent];
+  var requiredEls = [studentName, school, grade, testDate, testTime, readingYears, prevReason, abroad, urgent];
 
   urgent.addEventListener('input', function(){
     urgentCount.textContent = urgent.value.length + ' / 300';
   });
 
-  testTime.addEventListener('change', function(){
-    var custom = testTime.value === '__custom';
-    customTimeField.hidden = !custom;
-    testTimeCustom.required = custom;
+  abroad.addEventListener('change', function(){
+    var has = abroad.value === '있음';
+    abroadPeriodField.hidden = !has;
+    abroadPeriod.required = has;
+    if (has) abroadPeriod.focus({preventScroll:true});
   });
 
   /* 오늘 이전 날짜는 고를 수 없게 */
@@ -2155,21 +2433,26 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
   }
 
   function timeLabel(){
-    if (testTime.value === '__custom') return testTimeCustom.value.trim();
     return testTime.value;
   }
 
-  phone.addEventListener('input', function(){
-    phone.value = phone.value.replace(/[^\d\-+ ]/g, '').slice(0, 20);
-  });
+  function abroadLabel(){
+    if (abroad.value === '있음') {
+      return '있음' + (abroadPeriod.value.trim() ? ' (' + abroadPeriod.value.trim() + ')' : '');
+    }
+    return abroad.value;
+  }
 
   function buildMessage(){
     var lines = ['[원더영어더메타 레벨테스트 신청]'];
     lines.push('· 학생 이름: ' + studentName.value.trim());
     lines.push('· 학교: ' + school.value.trim());
     lines.push('· 학년: ' + grade.value);
-    lines.push('· 학부모 연락처: ' + phone.value.trim());
     lines.push('· 희망 일시: ' + dateLabel() + ' ' + timeLabel());
+    lines.push('· 원서 학습 기간: ' + readingYears.value.trim());
+    if (prevLevel.value.trim()) lines.push('· 기존 학원 레벨: ' + prevLevel.value.trim());
+    lines.push('· 이전 학원 그만둔 이유: ' + prevReason.value.trim().replace(/\n+/g, ' / '));
+    lines.push('· 외국 체류 경험: ' + abroadLabel());
     lines.push('· 가장 시급한 부분: ' + urgent.value.trim().replace(/\n+/g, ' / '));
     return lines.join('\n');
   }
@@ -2191,15 +2474,21 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
     requiredEls.forEach(function(el){
       var field = el.closest('.field');
       var valid = el.checkValidity();
-      if (el === testTime && testTime.value === '__custom') {
-        valid = testTimeCustom.value.trim().length >= 2;
+      if (el === abroad && abroad.value === '있음') {
+        valid = abroadPeriod.value.trim().length > 0;
       }
       if (!valid) {
         ok = false;
         if (field) field.setAttribute('data-invalid','');
-        if (!first) first = (el === testTime && testTime.value === '__custom') ? testTimeCustom : el;
+        if (el === abroad && abroad.value === '있음') {
+          abroadPeriodField.setAttribute('data-invalid','');
+          if (!first) first = abroadPeriod;
+          return;
+        }
+        if (!first) first = el;
       } else if (field) {
         field.removeAttribute('data-invalid');
+        if (el === abroad) abroadPeriodField.removeAttribute('data-invalid');
       }
     });
     if (!ok && first) first.focus();
@@ -2262,8 +2551,8 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
   resetBtn.addEventListener('click', function(){
     form.reset();
     urgentCount.textContent = '0 / 300';
-    customTimeField.hidden = true;
-    testTimeCustom.required = false;
+    abroadPeriodField.hidden = true;
+    abroadPeriod.required = false;
     out.hidden = true;
     status.textContent = '';
     smsBtn.setAttribute('href', SMS_TO);
@@ -2291,7 +2580,7 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
   "hasMap": "http://place.map.kakao.com/889233501",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "제석로80번길 54",
+    "streetAddress": "제석로80번길 54, 303호",
     "addressLocality": "광주광역시 남구",
     "addressRegion": "광주광역시",
     "addressCountry": "KR"
@@ -2306,7 +2595,7 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
     "jobTitle": "대표 원장"
   },
   "areaServed": "광주광역시 남구 봉선동",
-  "description": "예비초4부터 고3까지, 무선행·기초선행·심화선행·고도선행 네 개의 레벨 트랙과 영재고·과학고 특별반으로 운영하는 탑다운 영어. 겨울방학 특강 1월 11일 개강.",
+  "description": "예비초4부터 고3까지, 무선행·기초선행·심화선행·고도선행 네 개의 레벨 트랙과 영재고·과학고 특별반으로 운영하는 탑다운 영어. 원더가 직접 만든 리딩·어휘·문법 교재와 결제선생 알림톡 레벨테스트 예약. 겨울방학 특강 1월 11일 개강.",
   "knowsLanguage": ["ko", "en"]
 }
 </script>
