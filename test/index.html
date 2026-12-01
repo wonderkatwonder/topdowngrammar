@@ -368,9 +368,9 @@ ol,ul{padding:0;list-style:none}
         <span class="brand__sub">Wonder English The Meta</span>
       </span>
     </a>
-    <a class="btn btn--primary btn--sm head-btn" href="https://topdowngrammar.com/#contact">
+    <a class="btn btn--primary btn--sm head-btn" href="../apply/">
       <span class="head-btn__wide">상담 · 레벨테스트</span>
-      <span class="head-btn__narrow">상담</span>
+      <span class="head-btn__narrow">예약</span>
     </a>
   </div>
 </header>
@@ -495,7 +495,7 @@ ol,ul{padding:0;list-style:none}
           레벨테스트에서 아이가 쓴 문장을 직접 보고, 시작 지점을 정합니다.
         </p>
         <div class="cta__actions">
-          <a class="btn btn--primary" href="https://topdowngrammar.com/#contact">상담 · 레벨테스트 신청</a>
+          <a class="btn btn--primary" id="applyCta" href="../apply/">레벨테스트 예약하기</a>
           <a class="btn btn--outline-light" href="tel:0624560646">062-456-0646 전화</a>
         </div>
         <p class="cta__note">광주 남구 봉선동 · 원더영어더메타 · 탑다운그래머 영재영어연구소</p>
@@ -514,7 +514,7 @@ ol,ul{padding:0;list-style:none}
 <footer class="site-foot">
   <div class="wrap foot-in">
     <p>© <span id="year">2026</span> 탑다운그래머 영재영어연구소 · 원더영어더메타</p>
-    <p><a href="https://topdowngrammar.com/">topdowngrammar.com</a> · <a href="https://topdowngrammar.com/#contact">상담 안내</a></p>
+    <p><a href="https://topdowngrammar.com/">topdowngrammar.com</a> · <a href="../apply/">레벨테스트 예약</a></p>
   </div>
 </footer>
 
@@ -837,6 +837,10 @@ ol,ul{padding:0;list-style:none}
 
     $('scoreNum').textContent = String(score);
     $('scoreLabel').textContent = '15문항 중 ' + score + '개 정답';
+
+    /* 예약 CTA에 점수를 실어 /apply/ 로 넘깁니다 */
+    var cta = $('applyCta');
+    if (cta) cta.href = '../apply/?score=' + score;
 
     var ticks = $('ticks');
     ticks.innerHTML = '';
