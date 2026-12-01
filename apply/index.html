@@ -96,12 +96,17 @@ ul,ol{padding:0;list-style:none}
   border-bottom:1px solid var(--line-soft);
 }
 .head-in{display:flex;align-items:center;justify-content:space-between;gap:12px;height:60px}
-.brand{display:inline-flex;align-items:center;gap:10px;min-height:44px;min-width:0}
+.brand{display:inline-flex;align-items:center;gap:10px;min-height:44px;min-width:0;overflow:hidden}
 .brand__logo{display:block;width:auto;height:26px;flex:none}
 .brand__txt{display:flex;flex-direction:column;line-height:1.1;min-width:0}
-.brand__name{font-family:var(--serif);font-weight:600;font-size:.98rem;letter-spacing:-.03em}
+.brand__name{font-family:var(--serif);font-weight:600;font-size:.98rem;letter-spacing:-.03em;white-space:nowrap}
 .brand__sub{font-size:.52rem;letter-spacing:.18em;text-transform:uppercase;color:var(--slate-2);margin-top:3px;white-space:nowrap}
-.head-tel{flex:none}
+.head-tel{flex:none;white-space:nowrap;font-size:.8rem;padding:0 .8em;min-height:40px}
+@media (max-width:470px){
+  .brand__sub{display:none}
+  .brand__logo{height:23px}
+  .head-tel{font-size:.76rem;padding:0 .7em}
+}
 
 /* ---------------------------------------------------------------- buttons */
 .btn{
