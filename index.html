@@ -2195,7 +2195,7 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
               <label for="weekendSample">주말 추가 1:1 샘플 수업 <span class="hint">선택 · 주말 테스트 시에만 이어서 가능</span></label>
               <select id="weekendSample" name="weekendSample">
                 <option value="no" selected>신청 안 함 (레벨테스트만 진행)</option>
-                <option value="yes">원함(+50,000원)</option>
+                <option value="yes">원함(테스트 포함 50,000원)</option>
               </select>
               <p class="field__foot" style="display:block">주말(토·일) 레벨테스트를 신청하실 때만 테스트 직후 이어서 진행 가능합니다.</p>
             </div>
@@ -2438,7 +2438,7 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
     lines.push('· 이전 학원 그만둔 이유: ' + prevReason.value.trim().replace(/\n+/g, ' / '));
     lines.push('· 외국 체류 경험: ' + abroadLabel());
     lines.push('· 가장 시급한 부분: ' + urgent.value.trim().replace(/\n+/g, ' / '));
-    if (weekendSample && weekendSample.value === 'yes') lines.push('· 주말 추가 1:1 샘플 수업: 신청 (테스트 직후 이어서 30분 · +50,000원)');
+    if (weekendSample && weekendSample.value === 'yes') lines.push('· 주말 추가 1:1 샘플 수업: 신청 (테스트 직후 이어서 30분 · 테스트 포함 50,000원)');
     return lines.join('\n');
   }
 
