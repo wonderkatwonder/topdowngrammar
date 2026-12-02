@@ -474,6 +474,15 @@ ul,ol{padding:0;list-style:none}
             <p class="field__note">한 단어만 적어 주셔도 됩니다. 레벨테스트에서 가장 먼저 볼 지점으로 잡겠습니다.</p>
           </div>
 
+                    <div class="field">
+            <label for="weekendSample">주말 추가 1:1 샘플 수업 <span class="hint">선택 · 주말 테스트 시에만 이어서 가능</span></label>
+            <select id="weekendSample" name="weekendSample">
+              <option value="no" selected>신청 안 함 (레벨테스트만 · 10,000원)</option>
+              <option value="yes">신청함 — 주말 테스트 직후 이어서 30분 (+50,000원)</option>
+            </select>
+            <p class="field__note">주말(토·일) 레벨테스트를 신청하실 때만 테스트 직후 이어서 진행 가능합니다.</p>
+          </div>
+
           <div class="form-actions">
             <button class="btn btn--primary btn--block" type="submit" id="submitBtn">신청 문구 만들고 문자 보내기</button>
           </div>
@@ -582,6 +591,7 @@ ul,ol{padding:0;list-style:none}
   var abroadPeriodField = document.getElementById('abroadPeriodField');
   var abroadPeriod = document.getElementById('abroadPeriod');
   var urgent = document.getElementById('urgent');
+  var weekendSample = document.getElementById('weekendSample');
 
   var requiredEls = [studentName, school, grade, testDate, testTime, readingYears, prevLevelReading, prevLevelGrammar, prevReason, abroad, urgent];
 
@@ -683,6 +693,7 @@ ul,ol{padding:0;list-style:none}
     lines.push('· 이전 학원 그만둔 이유: ' + prevReason.value.trim().replace(/\n+/g, ' / '));
     lines.push('· 외국 체류 경험: ' + abroadLabel());
     lines.push('· 가장 시급한 부분: ' + urgent.value.trim().replace(/\n+/g, ' / '));
+    if (weekendSample && weekendSample.value === 'yes') lines.push('· 주말 추가 1:1 샘플 수업: 신청 (테스트 직후 이어서 30분 · +50,000원)');
     if (score !== null) {
       lines.push('· 15문항 진단 결과: ' + score + ' / 15');
     }
