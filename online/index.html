@@ -173,6 +173,41 @@
   .faq summary{font-weight:700;cursor:pointer;list-style:none}
   .faq details p{margin:10px 0 0;font-size:14.5px;color:var(--muted)}
 
+  /* video preview */
+  .video-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:20px;align-items:stretch}
+  @media (max-width:860px){.video-grid{grid-template-columns:1fr}}
+  .player{
+    position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;
+    background:linear-gradient(145deg,#0B1A33 0%,#152C52 100%);
+    border:1px solid rgba(255,255,255,.12);color:#fff;
+  }
+  .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .player__btn{
+    position:absolute;inset:0;width:100%;height:100%;border:0;background:transparent;
+    color:#fff;padding:24px;display:flex;flex-direction:column;justify-content:space-between;
+    text-align:left;cursor:pointer;font-family:var(--font);
+  }
+  .player__btn:hover .player__play{transform:scale(1.06);background:#E3BD4A}
+  .player__top{display:flex;justify-content:space-between;align-items:center;width:100%;font-size:12.5px;font-weight:700}
+  .player__kicker{color:var(--gold);letter-spacing:.04em}
+  .player__len{background:rgba(255,255,255,.14);padding:4px 10px;border-radius:999px;font-size:12px}
+  .player__meta{max-width:90%}
+  .player__title{display:block;font-size:clamp(18px,2.2vw,24px);font-weight:800;line-height:1.3;margin-bottom:6px}
+  .player__desc{display:block;font-size:13.5px;color:#C8D3E6;line-height:1.5}
+  .player__play{
+    position:absolute;right:22px;bottom:22px;width:54px;height:54px;border-radius:50%;
+    background:var(--gold);color:var(--navy);display:grid;place-items:center;
+    transition:transform .18s ease,background .18s ease;
+  }
+  .player__play svg{width:20px;height:20px;fill:currentColor;margin-left:2px}
+  .video-side{display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+  .channel-bar{
+    background:var(--surface);border:1px solid var(--line);border-radius:14px;
+    padding:16px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;
+  }
+  .channel-bar b{display:block;font-size:14.5px}
+  .channel-bar span{font-size:12.5px;color:var(--muted)}
+
   footer{
     border-top:1px solid var(--line);padding:28px 0 42px;font-size:13px;color:var(--muted);
   }
@@ -263,10 +298,64 @@
   </div>
 </section>
 
+<section class="sect" id="preview" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-label">02 · Class Preview</p>
+      <h2 class="sec-title">실제 원더 직강, 먼저 보고 결정하세요</h2>
+      <p class="sec-sub">설명이 얼마나 촘촘하고 명확한지는 8품사 현강과 고3 모의고사 해설 영상에서 바로 확인됩니다.</p>
+    </div>
+
+    <div class="video-grid">
+      <div class="player" data-video="6IbUCRjfyD4" data-title="대치동 원더영어더메타 현강, 영어의 품사? 몇 개인지 아니?">
+        <button class="player__btn" type="button" aria-label="영상 재생 — 영어의 품사, 몇 개인지 아니?, 16분 31초">
+          <span class="player__top">
+            <span class="player__kicker">현강 실황 · 8품사 수업</span>
+            <span class="player__len">16:31</span>
+          </span>
+          <span class="player__meta">
+            <span class="player__title">영어의 품사, 몇 개인지 아니?</span>
+            <span class="player__desc">초등·중등부터 고3 문법까지 관통하는 원더 탑다운 8품사 실제 수업 장면</span>
+          </span>
+          <span class="player__play" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M8 4.5 19 12 8 19.5V4.5Z"/></svg>
+          </span>
+        </button>
+      </div>
+
+      <div class="video-side">
+        <div class="player" data-video="FeZApXqlkjI" data-title="2027학년도 9모 영어 31번 문제풀이 광주 봉선동 원더영어">
+          <button class="player__btn" type="button" aria-label="영상 재생 — 2027학년도 9모 영어 31번 문제풀이, 6분 55초">
+            <span class="player__top">
+              <span class="player__kicker">문항 해설 · 탑다운그래머</span>
+              <span class="player__len">6:55</span>
+            </span>
+            <span class="player__meta">
+              <span class="player__title">2027학년도 9모 영어 31번</span>
+              <span class="player__desc">고3 실전 문항 구조 풀이</span>
+            </span>
+            <span class="player__play" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M8 4.5 19 12 8 19.5V4.5Z"/></svg>
+            </span>
+          </button>
+        </div>
+
+        <div class="channel-bar">
+          <div>
+            <b>YouTube @topdowngrammar</b>
+            <span>더 많은 강의·해설 영상 보기</span>
+          </div>
+          <a class="btn btn--primary btn--sm" href="https://www.youtube.com/@topdowngrammar" target="_blank" rel="noopener" style="padding:9px 14px;font-size:13px;">채널 열기</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="sect" id="how" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head">
-      <p class="sec-label">02 · Why Not Mega/Daesung</p>
+      <p class="sec-label">03 · Why Not Mega/Daesung</p>
       <h2 class="sec-title">수능 일타 인강 대신, 원더여야 하는 이유</h2>
       <p class="sec-sub">대형 인강은 고3용이고, 동네 학원은 3년을 끕니다. 초5~중2가 수학·과학 시간을 지키면서 고3 문법까지 끝내는 자리는 따로 있습니다.</p>
     </div>
@@ -293,7 +382,7 @@
 <section class="sect" id="apply-online" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head">
-      <p class="sec-label">03 · Apply Now</p>
+      <p class="sec-label">04 · Apply Now</p>
       <h2 class="sec-title">온라인 클래스 신청하기</h2>
       <p class="sec-sub">작성 후 버튼을 누르면 신청 내용이 문자(010-7906-0646)로 바로 연결됩니다.</p>
     </div>
@@ -361,6 +450,22 @@
 </footer>
 
 <script>
+  document.querySelectorAll('.player[data-video]').forEach(function(player){
+    var btn = player.querySelector('.player__btn');
+    if(!btn) return;
+    btn.addEventListener('click', function(){
+      var id = player.getAttribute('data-video');
+      var title = player.getAttribute('data-title') || '탑다운그래머 시강 영상';
+      var frame = document.createElement('iframe');
+      frame.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1&rel=0&modestbranding=1&playsinline=1';
+      frame.title = title;
+      frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      frame.allowFullscreen = true;
+      player.innerHTML = '';
+      player.appendChild(frame);
+    });
+  });
+
   function sendOnlineSms(e){
     e.preventDefault();
     var c = document.getElementById('course').value;
