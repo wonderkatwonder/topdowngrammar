@@ -247,6 +247,11 @@ br.br-m{display:none}
 .mobile-nav a span{font-family:var(--serif);font-size:.8rem;color:var(--gold)}
 .mobile-nav .btn{width:100%;margin-top:18px}
 
+@media (min-width:900px) and (max-width:1180px){
+  .head-cta{display:none}
+  .nav{gap:clamp(12px,1.6vw,22px)}
+  .nav a{font-size:.82rem}
+}
 @media (min-width:900px){
   .nav,.head-cta{display:flex}
   .nav-toggle,.mobile-nav,.nav-open .mobile-nav{display:none}
@@ -1091,15 +1096,13 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
     </a>
 
     <nav class="nav" aria-label="주요 메뉴">
-      <a href="#online-hub">온라인 클래스</a>
-      <a href="./online/">온라인 전용</a>
-      <a href="#system">원더 시스템</a>
-      <a href="#roadmap">로드맵</a>
-      <a href="#textbook">자체 교재</a>
-      <a href="./app/">숙제·포인트</a>
-      <a href="#schedule">봉선동 시간표</a>
-      <a href="#proof">합격 실적</a>
-      <a href="#contact">상담 안내</a>
+      <a href="./app/">원더키즈</a>
+      <a href="./online/">온라인</a>
+      <a href="#contact">상담·레벨테스트</a>
+      <a href="#roadmap">원더영어더메타는 어떤 곳인가</a>
+      <a href="#video">시강·설명 영상</a>
+      <a href="#schedule">원더영어더메타 시스템</a>
+      <a href="#proof">합격 실적·후기</a>
     </nav>
 
     <div class="head-cta">
@@ -1109,7 +1112,7 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
       </a>
     </div>
 
-    <a class="head-app" href="./app/">숙제·포인트</a>
+    <a class="head-app" href="./app/">원더키즈</a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobileNav" aria-label="메뉴 열기">
       <span></span>
     </button>
@@ -1117,20 +1120,13 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
 
   <div class="mobile-nav" id="mobileNav">
     <ul>
-      <li><a href="./online/">온라인 전용 페이지 <span>바로가기</span></a></li>
-      <li><a href="#online-hub">온라인 구독 · 30강 <span>01</span></a></li>
-      <li><a href="#system">원더 시스템 <span>02</span></a></li>
-      <li><a href="#roadmap">예비초4 → 수능 로드맵 <span>03</span></a></li>
-      <li><a href="#track">레벨 트랙 · 네 개의 출발점 <span>04</span></a></li>
-      <li><a href="#textbook">자체 교재 <span>05</span></a></li>
-      <li><a href="#schedule">봉선동 반 구성 · 시간표 <span>06</span></a></li>
-      <li><a href="#proof">합격 실적 · 학부모 후기 <span>07</span></a></li>
-      <li><a href="#video">시강 · 설명 영상 <span>08</span></a></li>
-      <li><a href="#director">시스템 · 강사진 <span>09</span></a></li>
-      <li><a href="#contact">상담 · 레벨테스트 <span>10</span></a></li>
-      <li><a href="./apply/">레벨테스트 예약 <span>바로가기</span></a></li>
-      <li><a href="./test/">문법 구조 진단 <span>15문항</span></a></li>
-      <li><a href="./app/">숙제 · 포인트 <span>학부모 로그인</span></a></li>
+      <li><a href="./app/">원더키즈 <span>학부모 로그인</span></a></li>
+      <li><a href="./online/">온라인 <span>구독 · 30강</span></a></li>
+      <li><a href="#contact">상담·레벨테스트 <span>01</span></a></li>
+      <li><a href="#roadmap">원더영어더메타는 어떤 곳인가 <span>02</span></a></li>
+      <li><a href="#video">시강·설명 영상 <span>03</span></a></li>
+      <li><a href="#schedule">원더영어더메타 시스템 <span>04</span></a></li>
+      <li><a href="#proof">합격 실적·후기 <span>05</span></a></li>
       <li><a class="btn btn--primary" href="sms:01079060646">문자로 예약 010-7906-0646</a></li>
     </ul>
   </div>
@@ -1167,7 +1163,11 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
             역산하여 설계하는 <strong>탑다운 온라인 &amp; 직강 영어</strong>.
           </p>
           <div class="hero-cta">
-            <a class="btn btn--primary" href="./online/">
+            <a class="btn btn--primary" href="./app/">
+              회원 로그인
+              <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4.6 7V5.3a3.4 3.4 0 0 1 6.8 0V7M3.4 7h9.2v6H3.4z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="./online/">
               온라인 클래스 바로 신청
               <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h9M8.5 3.5 13 8l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </a>
@@ -1273,144 +1273,6 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
           <p class="pack__note">신청 문자가 접수되면 결제선생 알림톡으로 청구서를 보내 드립니다.</p>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- ======================================================== system -->
-  <section class="sect system" id="system" aria-labelledby="systemTitle">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <p class="sec-label"><span>01</span> Why Top-Down</p>
-        <h2 class="sec-title" id="systemTitle">원서도 읽고 문법도 돌렸는데,<br>왜 학년이 올라갈수록 흔들릴까요.</h2>
-        <p class="sec-sub">
-          영어유치원 2년, 원서 독해 4년,<br class="br-m">
-          중등 문법 문제집을 몇 바퀴씩 풀고도<br>
-          정작 8품사와 문장 구조 앞에서 멈추는 아이들이 많습니다.<br>
-          감으로 읽고 단어 개수와 진도로 버티는 공부는<br class="br-m">
-          학년이 올라갈수록 한계가 분명하기 때문입니다.<br>
-          탑다운은 8품사와 문장 구조라는 뼈대를 먼저 세우고,<br class="br-m">
-          그 위에 개념과 어휘를 연결합니다.<br>
-          그래서 잊어도 다시 붙고,<br class="br-m">
-          처음 보는 변형 문제에도 흔들리지 않습니다.
-        </p>
-      </div>
-
-      <div class="compare reveal">
-        <div class="compare-col compare-col--muted">
-          <h3>Bottom-Up</h3>
-          <p class="compare-tit">흔한 수업</p>
-          <ul>
-            <li>단어 암기량과 문제집 진도 돌리기에<br class="br-m"> 바쁜 수업</li>
-            <li>감으로 읽고 공식을 외워,<br class="br-m"> 시험 유형만 바뀌어도 무너짐</li>
-            <li>독해·문법·내신을 서로 다른 과목처럼 따로</li>
-            <li>배운 것을 아이가 자기 말로 설명하지 못함</li>
-          </ul>
-        </div>
-        <div class="compare-col compare-col--ours">
-          <h3>Top-Down</h3>
-          <p class="compare-tit">원더 시스템</p>
-          <ul>
-            <li>8품사와 문장 구조를 먼저 세우고,<br class="br-m"> 문맥으로 어휘를 연결</li>
-            <li>같은 지문을 독해로, 어법으로, 서술형으로</li>
-            <li>출제자의 의도로 문제를 읽는 훈련</li>
-            <li>이해 → 적용 → 표현까지 아이가 설명</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="callout reveal">
-        <svg class="callout__ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-          <circle cx="12" cy="12" r="8.1" fill="none" stroke="currentColor" stroke-width="1.3"/>
-          <circle cx="12" cy="12" r="3.3" fill="none" stroke="currentColor" stroke-width="1.3"/>
-          <path d="M12 1.9v3.2M12 18.9v3.2M1.9 12h3.2M18.9 12h3.2" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
-        </svg>
-        <p>
-          <b>양치기보다 먼저,<br class="br-m"> 10점 쏘는 법을 익히고 연습해야 합니다.</b><br>
-          원리를 모른 채 문제만 반복하는 것은<br class="br-m">
-          눈을 가린 채 벽을 더듬는 일과 같습니다.<br>
-          이해 없는 암기가 학습의 전부일 수는 없습니다.<br>
-          먼저 이해하고 그 위에 암기를 더할 때,<br class="br-m">
-          비로소 흔들리지 않는 실력이 됩니다.
-        </p>
-      </div>
-
-      <div class="vstrip reveal" role="group" aria-label="과녁으로 보는 양치기와 탑다운의 차이">
-        <figure>
-          <img src="assets/target-scatter.jpg" width="1100" height="629" loading="lazy" decoding="async"
-               alt="과녁 주변에 흩어진 화살들 — 수백 발을 쏘고 그중 몇 발의 10점을 기대하는 모습">
-        </figure>
-        <figure>
-          <img src="assets/target-ten.jpg" width="1100" height="628" loading="lazy" decoding="async"
-               alt="과녁 한가운데 모인 화살들 — 10점 쏘는 법을 알고 쏜 결과">
-        </figure>
-        <figure>
-          <img src="assets/target-owl.jpg" width="1100" height="628" loading="lazy" decoding="async"
-               alt="원더영어더메타 브랜드 카드 — 운이 아닌, 실력의 10점. 사고하는 영어 원더영어더메타">
-        </figure>
-      </div>
-
-      <div class="pillars reveal">
-        <article class="pillar">
-          <span class="pillar__num">01</span>
-          <h3>8품사에서 시작하는<br>탑다운 문법</h3>
-          <p>
-            동명사와 to부정사는 동사를 명사로,<br>
-            분사는 동사를 형용사로 만든 것입니다.<br>
-            이름이 달라도 뿌리가 같다는 걸 먼저 알면,<br>
-            <em>처음 보는 변형 문제</em>에서도 속지 않습니다.
-          </p>
-        </article>
-        <article class="pillar">
-          <span class="pillar__num">02</span>
-          <h3>원장이 직접 설계하고<br>출제하는 변형 시험지</h3>
-          <p>
-            수능형 지문 하나를<br>
-            독해 위주로, 어법 위주로, 서술형으로<br>
-            두세 차례 꼼꼼히 봅니다.<br>
-            시중 문제집을 그대로 풀리는<br>
-            수업이 아닙니다.
-          </p>
-        </article>
-        <article class="pillar">
-          <span class="pillar__num">03</span>
-          <h3>서술형 정밀 첨삭</h3>
-          <p>
-            이해만 했는지, 실제로 적용하는지를<br>
-            영작까지 곁들여 확인합니다.<br>
-            아이가 쓴 문장 하나하나에<br>
-            <em>원장의 첨삭</em>이 붙습니다.
-          </p>
-        </article>
-      </div>
-
-      <div class="callout reveal">
-        <svg class="callout__ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-          <path d="M12 3.2 19 6v5.4c0 4-2.9 7.6-7 8.9-4.1-1.3-7-4.9-7-8.9V6l7-2.8Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
-          <path d="m8.8 11.8 2.2 2.2 4.2-4.4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-        <p>
-          <b>모든 반은 같은 기준으로<br class="br-m"> 운영됩니다.</b><br>
-          반마다 다른 교재, 다른 시험지로<br class="br-m">
-          흔들리지 않도록,<br>
-          원장이 설계한 커리큘럼과<br class="br-m">
-          시험지, 첨삭 기준을<br>
-          모든 반이 함께 씁니다.<br>
-          담임이 바뀌어도 수업의 기준은<br class="br-m">
-          바뀌지 않습니다.
-        </p>
-      </div>
-
-      <figure class="quote reveal">
-        <div class="quote__mark" aria-hidden="true">“</div>
-        <div>
-          <blockquote>
-            암기식 학습보다 더디게 보여도,<br>
-            사실은 발견하고 이해하는 학습이<br class="br-m">
-            가장 빠른 길.
-          </blockquote>
-          <figcaption><b>대표 원장</b> · CEO저널 인터뷰에서</figcaption>
-        </div>
-      </figure>
     </div>
   </section>
 
@@ -1629,11 +1491,89 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
     </div>
   </section>
 
+  <!-- ========================================================= video -->
+  <!--
+    시강 영상 임베드 안내
+    · 각 .player 의 data-video 값이 재생할 YouTube 영상 ID 입니다.
+      (메인 FeZApXqlkjI / 서브 6IbUCRjfyD4 — 두 영상 모두 @topdowngrammar 채널 공개 영상)
+    · 다른 영상으로 바꾸려면 data-video 의 11자리 ID만 교체하면 됩니다.
+      예: https://www.youtube.com/watch?v=XXXXXXXXXXX  →  data-video="XXXXXXXXXXX"
+    · 클릭 전에는 표지가 보이고, 클릭하면 youtube-nocookie 임베드가 그 자리에 로드됩니다.
+  -->
+  <section class="sect video" id="video" aria-labelledby="videoTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="sec-label"><span>05</span> Class</p>
+        <h2 class="sec-title" id="videoTitle">설명보다 강의가<br>빠를 때가 있습니다.</h2>
+        <p class="sec-sub">
+          어떤 방식으로 가르치는지,<br>
+          설명이 얼마나 촘촘한지는<br class="br-m">
+          영상에서 바로 보입니다.<br>
+          상담 전에 한 편만 보고 오시면<br>
+          상담이 훨씬 구체적으로 진행됩니다.
+        </p>
+      </div>
+
+      <div class="video-grid">
+        <div class="player reveal" data-video="FeZApXqlkjI" data-title="2027학년도 9모 영어 31번 문제풀이 광주 봉선동 원더영어">
+          <button class="player__btn" type="button" aria-label="영상 재생 — 2027학년도 9모 영어 31번 문제풀이 광주 봉선동 원더영어, 6분 55초">
+            <span class="player__cover" aria-hidden="true"></span>
+            <span class="player__grid" aria-hidden="true"></span>
+            <span class="player__top">
+              <span class="player__kicker">문항 해설 · 탑다운그래머</span>
+              <span class="player__len">6:55</span>
+            </span>
+            <span class="player__meta">
+              <span class="player__title">2027학년도 9모<br>영어 31번 문제풀이</span>
+              <span class="player__desc">2027학년도 9모 영어 31번 문항을 실제로 풀어보는 해설 영상입니다.</span>
+            </span>
+            <span class="player__play" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><path d="M8 4.5 19 12 8 19.5V4.5Z"/></svg>
+            </span>
+          </button>
+        </div>
+
+        <div class="video-side reveal">
+          <div class="player player--sm" data-video="6IbUCRjfyD4" data-title="대치동 원더영어더메타 현강, 영어의 품사? 몇 개인지 아니?">
+            <button class="player__btn" type="button" aria-label="영상 재생 — 대치동 원더영어더메타 현강, 영어의 품사? 몇 개인지 아니?, 16분 31초">
+              <span class="player__cover" aria-hidden="true"></span>
+              <span class="player__grid" aria-hidden="true"></span>
+              <span class="player__top">
+                <span class="player__kicker">현강 실황</span>
+                <span class="player__len">16:31</span>
+              </span>
+              <span class="player__meta">
+                <span class="player__title">영어의 품사,<br>몇 개인지 아니?</span>
+                <span class="player__desc">대치동 현강 수업 장면</span>
+              </span>
+              <span class="player__play" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><path d="M8 4.5 19 12 8 19.5V4.5Z"/></svg>
+              </span>
+            </button>
+          </div>
+
+          <p>채널에는 모의고사 문항별 해설과<br>실제 수업 장면이 함께 올라와 있습니다.<br>궁금한 문항부터 보셔도 좋습니다.</p>
+
+          <div class="channel">
+            <div class="channel__id">
+              <b>YouTube @topdowngrammar</b>
+              <span>탑다운그래머 · 강의와 해설 영상</span>
+            </div>
+            <a class="btn btn--ghost btn--sm" href="https://www.youtube.com/@topdowngrammar" target="_blank" rel="noopener">
+              채널 열기
+              <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M6 3h7v7M13 3 6.5 9.5M4 5.5v6.5h6.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ======================================================= schedule -->
   <section class="sect schedule" id="schedule" aria-labelledby="scheduleTitle">
     <div class="wrap">
       <div class="sec-head reveal">
-        <p class="sec-label"><span>05</span> Classes &amp; Timetable</p>
+        <p class="sec-label"><span>06</span> Classes &amp; Timetable</p>
         <h2 class="sec-title" id="scheduleTitle">평일 정규반과 주말 어법·서술형 특강,<br>전체 시간표를 공개합니다.</h2>
         <p class="sec-sub">
           방학에만 잡을 수 있는 것은 아닙니다.<br>
@@ -1807,81 +1747,141 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
 
 
 
-  <!-- ========================================================= video -->
-  <!--
-    시강 영상 임베드 안내
-    · 각 .player 의 data-video 값이 재생할 YouTube 영상 ID 입니다.
-      (메인 FeZApXqlkjI / 서브 6IbUCRjfyD4 — 두 영상 모두 @topdowngrammar 채널 공개 영상)
-    · 다른 영상으로 바꾸려면 data-video 의 11자리 ID만 교체하면 됩니다.
-      예: https://www.youtube.com/watch?v=XXXXXXXXXXX  →  data-video="XXXXXXXXXXX"
-    · 클릭 전에는 표지가 보이고, 클릭하면 youtube-nocookie 임베드가 그 자리에 로드됩니다.
-  -->
-  <section class="sect video" id="video" aria-labelledby="videoTitle">
+  <!-- ======================================================== system -->
+  <section class="sect system" id="system" aria-labelledby="systemTitle">
     <div class="wrap">
       <div class="sec-head reveal">
-        <p class="sec-label"><span>07</span> Class</p>
-        <h2 class="sec-title" id="videoTitle">설명보다 강의가<br>빠를 때가 있습니다.</h2>
+        <p class="sec-label"><span>07</span> Why Top-Down</p>
+        <h2 class="sec-title" id="systemTitle">원서도 읽고 문법도 돌렸는데,<br>왜 학년이 올라갈수록 흔들릴까요.</h2>
         <p class="sec-sub">
-          어떤 방식으로 가르치는지,<br>
-          설명이 얼마나 촘촘한지는<br class="br-m">
-          영상에서 바로 보입니다.<br>
-          상담 전에 한 편만 보고 오시면<br>
-          상담이 훨씬 구체적으로 진행됩니다.
+          영어유치원 2년, 원서 독해 4년,<br class="br-m">
+          중등 문법 문제집을 몇 바퀴씩 풀고도<br>
+          정작 8품사와 문장 구조 앞에서 멈추는 아이들이 많습니다.<br>
+          감으로 읽고 단어 개수와 진도로 버티는 공부는<br class="br-m">
+          학년이 올라갈수록 한계가 분명하기 때문입니다.<br>
+          탑다운은 8품사와 문장 구조라는 뼈대를 먼저 세우고,<br class="br-m">
+          그 위에 개념과 어휘를 연결합니다.<br>
+          그래서 잊어도 다시 붙고,<br class="br-m">
+          처음 보는 변형 문제에도 흔들리지 않습니다.
         </p>
       </div>
 
-      <div class="video-grid">
-        <div class="player reveal" data-video="FeZApXqlkjI" data-title="2027학년도 9모 영어 31번 문제풀이 광주 봉선동 원더영어">
-          <button class="player__btn" type="button" aria-label="영상 재생 — 2027학년도 9모 영어 31번 문제풀이 광주 봉선동 원더영어, 6분 55초">
-            <span class="player__cover" aria-hidden="true"></span>
-            <span class="player__grid" aria-hidden="true"></span>
-            <span class="player__top">
-              <span class="player__kicker">문항 해설 · 탑다운그래머</span>
-              <span class="player__len">6:55</span>
-            </span>
-            <span class="player__meta">
-              <span class="player__title">2027학년도 9모<br>영어 31번 문제풀이</span>
-              <span class="player__desc">2027학년도 9모 영어 31번 문항을 실제로 풀어보는 해설 영상입니다.</span>
-            </span>
-            <span class="player__play" aria-hidden="true">
-              <svg viewBox="0 0 24 24" focusable="false"><path d="M8 4.5 19 12 8 19.5V4.5Z"/></svg>
-            </span>
-          </button>
+      <div class="compare reveal">
+        <div class="compare-col compare-col--muted">
+          <h3>Bottom-Up</h3>
+          <p class="compare-tit">흔한 수업</p>
+          <ul>
+            <li>단어 암기량과 문제집 진도 돌리기에<br class="br-m"> 바쁜 수업</li>
+            <li>감으로 읽고 공식을 외워,<br class="br-m"> 시험 유형만 바뀌어도 무너짐</li>
+            <li>독해·문법·내신을 서로 다른 과목처럼 따로</li>
+            <li>배운 것을 아이가 자기 말로 설명하지 못함</li>
+          </ul>
         </div>
-
-        <div class="video-side reveal">
-          <div class="player player--sm" data-video="6IbUCRjfyD4" data-title="대치동 원더영어더메타 현강, 영어의 품사? 몇 개인지 아니?">
-            <button class="player__btn" type="button" aria-label="영상 재생 — 대치동 원더영어더메타 현강, 영어의 품사? 몇 개인지 아니?, 16분 31초">
-              <span class="player__cover" aria-hidden="true"></span>
-              <span class="player__grid" aria-hidden="true"></span>
-              <span class="player__top">
-                <span class="player__kicker">현강 실황</span>
-                <span class="player__len">16:31</span>
-              </span>
-              <span class="player__meta">
-                <span class="player__title">영어의 품사,<br>몇 개인지 아니?</span>
-                <span class="player__desc">대치동 현강 수업 장면</span>
-              </span>
-              <span class="player__play" aria-hidden="true">
-                <svg viewBox="0 0 24 24" focusable="false"><path d="M8 4.5 19 12 8 19.5V4.5Z"/></svg>
-              </span>
-            </button>
-          </div>
-
-          <p>채널에는 모의고사 문항별 해설과<br>실제 수업 장면이 함께 올라와 있습니다.<br>궁금한 문항부터 보셔도 좋습니다.</p>
-
-          <div class="channel">
-            <div class="channel__id">
-              <b>YouTube @topdowngrammar</b>
-              <span>탑다운그래머 · 강의와 해설 영상</span>
-            </div>
-            <a class="btn btn--ghost btn--sm" href="https://www.youtube.com/@topdowngrammar" target="_blank" rel="noopener">
-              채널 열기
-              <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M6 3h7v7M13 3 6.5 9.5M4 5.5v6.5h6.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </a>
-          </div>
+        <div class="compare-col compare-col--ours">
+          <h3>Top-Down</h3>
+          <p class="compare-tit">원더 시스템</p>
+          <ul>
+            <li>8품사와 문장 구조를 먼저 세우고,<br class="br-m"> 문맥으로 어휘를 연결</li>
+            <li>같은 지문을 독해로, 어법으로, 서술형으로</li>
+            <li>출제자의 의도로 문제를 읽는 훈련</li>
+            <li>이해 → 적용 → 표현까지 아이가 설명</li>
+          </ul>
         </div>
       </div>
+
+      <div class="callout reveal">
+        <svg class="callout__ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="8.1" fill="none" stroke="currentColor" stroke-width="1.3"/>
+          <circle cx="12" cy="12" r="3.3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+          <path d="M12 1.9v3.2M12 18.9v3.2M1.9 12h3.2M18.9 12h3.2" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+        </svg>
+        <p>
+          <b>양치기보다 먼저,<br class="br-m"> 10점 쏘는 법을 익히고 연습해야 합니다.</b><br>
+          원리를 모른 채 문제만 반복하는 것은<br class="br-m">
+          눈을 가린 채 벽을 더듬는 일과 같습니다.<br>
+          이해 없는 암기가 학습의 전부일 수는 없습니다.<br>
+          먼저 이해하고 그 위에 암기를 더할 때,<br class="br-m">
+          비로소 흔들리지 않는 실력이 됩니다.
+        </p>
+      </div>
+
+      <div class="vstrip reveal" role="group" aria-label="과녁으로 보는 양치기와 탑다운의 차이">
+        <figure>
+          <img src="assets/target-scatter.jpg" width="1100" height="629" loading="lazy" decoding="async"
+               alt="과녁 주변에 흩어진 화살들 — 수백 발을 쏘고 그중 몇 발의 10점을 기대하는 모습">
+        </figure>
+        <figure>
+          <img src="assets/target-ten.jpg" width="1100" height="628" loading="lazy" decoding="async"
+               alt="과녁 한가운데 모인 화살들 — 10점 쏘는 법을 알고 쏜 결과">
+        </figure>
+        <figure>
+          <img src="assets/target-owl.jpg" width="1100" height="628" loading="lazy" decoding="async"
+               alt="원더영어더메타 브랜드 카드 — 운이 아닌, 실력의 10점. 사고하는 영어 원더영어더메타">
+        </figure>
+      </div>
+
+      <div class="pillars reveal">
+        <article class="pillar">
+          <span class="pillar__num">01</span>
+          <h3>8품사에서 시작하는<br>탑다운 문법</h3>
+          <p>
+            동명사와 to부정사는 동사를 명사로,<br>
+            분사는 동사를 형용사로 만든 것입니다.<br>
+            이름이 달라도 뿌리가 같다는 걸 먼저 알면,<br>
+            <em>처음 보는 변형 문제</em>에서도 속지 않습니다.
+          </p>
+        </article>
+        <article class="pillar">
+          <span class="pillar__num">02</span>
+          <h3>원장이 직접 설계하고<br>출제하는 변형 시험지</h3>
+          <p>
+            수능형 지문 하나를<br>
+            독해 위주로, 어법 위주로, 서술형으로<br>
+            두세 차례 꼼꼼히 봅니다.<br>
+            시중 문제집을 그대로 풀리는<br>
+            수업이 아닙니다.
+          </p>
+        </article>
+        <article class="pillar">
+          <span class="pillar__num">03</span>
+          <h3>서술형 정밀 첨삭</h3>
+          <p>
+            이해만 했는지, 실제로 적용하는지를<br>
+            영작까지 곁들여 확인합니다.<br>
+            아이가 쓴 문장 하나하나에<br>
+            <em>원장의 첨삭</em>이 붙습니다.
+          </p>
+        </article>
+      </div>
+
+      <div class="callout reveal">
+        <svg class="callout__ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M12 3.2 19 6v5.4c0 4-2.9 7.6-7 8.9-4.1-1.3-7-4.9-7-8.9V6l7-2.8Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+          <path d="m8.8 11.8 2.2 2.2 4.2-4.4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <p>
+          <b>모든 반은 같은 기준으로<br class="br-m"> 운영됩니다.</b><br>
+          반마다 다른 교재, 다른 시험지로<br class="br-m">
+          흔들리지 않도록,<br>
+          원장이 설계한 커리큘럼과<br class="br-m">
+          시험지, 첨삭 기준을<br>
+          모든 반이 함께 씁니다.<br>
+          담임이 바뀌어도 수업의 기준은<br class="br-m">
+          바뀌지 않습니다.
+        </p>
+      </div>
+
+      <figure class="quote reveal">
+        <div class="quote__mark" aria-hidden="true">“</div>
+        <div>
+          <blockquote>
+            암기식 학습보다 더디게 보여도,<br>
+            사실은 발견하고 이해하는 학습이<br class="br-m">
+            가장 빠른 길.
+          </blockquote>
+          <figcaption><b>대표 원장</b> · CEO저널 인터뷰에서</figcaption>
+        </div>
+      </figure>
     </div>
   </section>
 
@@ -2023,11 +2023,35 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
     </div>
   </section>
 
+  <!-- ========================================================== proof -->
+  <section class="sect proof" id="proof" aria-labelledby="proofTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="sec-label"><span>09</span> Results &amp; Reviews</p>
+        <h2 class="sec-title" id="proofTitle">결과는 숫자로 남고,<br>과정은 학부모님이 말합니다.</h2>
+        <p class="sec-sub">합격생을 만든 것은 한 번의 요행이 아니라, 매주 쌓인 시험지와 첨삭입니다.</p>
+      </div>
+
+      <div class="proof-grid reveal">
+        <div class="proof-stat"><b>영재고 2명</b><span>2026학년도 합격</span></div>
+        <div class="proof-stat"><b>과학고 1명</b><span>2026학년도 합격</span></div>
+        <div class="proof-stat"><b>정원 50% 이상</b><span>삼육중 2024~2027학년도 매년</span></div>
+      </div>
+
+      <div class="proof-shots reveal">
+        <figure class="proof-shot"><img src="./assets/proof-chat-1.jpg" alt="학부모 후기 카카오톡 캡처" loading="lazy" decoding="async"><figcaption>학부모 후기 ①</figcaption></figure>
+        <figure class="proof-shot"><img src="./assets/proof-chat-2.jpg" alt="학부모 후기 카카오톡 캡처" loading="lazy" decoding="async"><figcaption>학부모 후기 ②</figcaption></figure>
+        <figure class="proof-shot"><img src="./assets/proof-chat-3.jpg" alt="학부모 후기 카카오톡 캡처" loading="lazy" decoding="async"><figcaption>학부모 후기 ③</figcaption></figure>
+      </div>
+      <p class="proof-note">카카오톡으로 받은 후기 원문입니다. 학생·학부모 개인정보는 가림 처리했습니다.</p>
+    </div>
+  </section>
+
   <!-- ======================================================= contact -->
   <section class="sect dark contact" id="contact" aria-labelledby="contactTitle">
     <div class="wrap">
       <div class="sec-head reveal">
-        <p class="sec-label"><span>09</span> Consultation</p>
+        <p class="sec-label"><span>10</span> Consultation</p>
         <h2 class="sec-title" id="contactTitle">레벨테스트와 상담은<br>아이의 현재 위치에서 시작합니다.</h2>
         <p class="sec-sub">
           지금 학년과 영어 상태를 문자로 남겨 주시면,<br>
@@ -2282,16 +2306,13 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
       <div class="foot-col">
         <h4>바로가기</h4>
         <ul>
-          <li><a href="#system">원더 시스템</a></li>
-          <li><a href="#roadmap">예비초4 → 수능 로드맵</a></li>
-          <li><a href="#track">레벨 트랙</a></li>
-          <li><a href="#textbook">자체 교재 · 온라인 구독</a></li>
-          <li><a href="#proof">합격 실적</a></li>
-          <li><a href="#video">시강 · 설명 영상</a></li>
-          <li><a href="#director">시스템 · 강사진</a></li>
+          <li><a href="./app/">원더키즈 (학부모 로그인)</a></li>
+          <li><a href="./online/">온라인 (구독 · 30강)</a></li>
           <li><a href="#contact">상담 · 레벨테스트</a></li>
-          <li><a href="./apply/">레벨테스트 예약 (전용 페이지)</a></li>
-          <li><a href="./test/">문법 구조 진단 (15문항)</a></li>
+          <li><a href="#roadmap">원더영어더메타는 어떤 곳인가</a></li>
+          <li><a href="#video">시강 · 설명 영상</a></li>
+          <li><a href="#schedule">원더영어더메타 시스템</a></li>
+          <li><a href="#proof">합격 실적 · 후기</a></li>
         </ul>
       </div>
 
