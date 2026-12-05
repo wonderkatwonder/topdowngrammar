@@ -200,7 +200,7 @@ br.br-m{display:none}
 .nav{display:none;align-items:center;gap:clamp(18px,2.4vw,34px)}
 .nav a{
   font-size:.9rem;font-weight:500;color:var(--ink-3);position:relative;padding-block:6px;
-  transition:color .2s var(--ease);
+  white-space:nowrap;transition:color .2s var(--ease);
 }
 .nav a::after{
   content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:var(--emerald);
@@ -247,15 +247,12 @@ br.br-m{display:none}
 .mobile-nav a span{font-family:var(--serif);font-size:.8rem;color:var(--gold)}
 .mobile-nav .btn{width:100%;margin-top:18px}
 
-@media (min-width:900px) and (max-width:1180px){
-  .head-cta{display:none}
-  .nav{gap:clamp(12px,1.6vw,22px)}
-  .nav a{font-size:.82rem}
-}
-@media (min-width:900px){
+@media (min-width:1280px){
   .nav,.head-cta{display:flex}
   .nav-toggle,.mobile-nav,.nav-open .mobile-nav{display:none}
   .head-in{height:76px}
+  .nav{gap:clamp(14px,1.6vw,26px)}
+  .nav a{font-size:.84rem}
 }
 
 /* ---------------------------------------------------------------- hero */
