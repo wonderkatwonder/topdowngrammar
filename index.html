@@ -492,6 +492,11 @@ br.br-m{display:none}
   word-break:keep-all;
 }
 .stage__body p{color:rgba(246,244,238,.66);font-size:.95rem;line-height:1.8;word-break:keep-all;max-width:50ch}
+.stage__shot{margin:18px 0 0;max-width:430px;border:1px solid rgba(255,255,255,.14);border-radius:10px;overflow:hidden;background:#0d0d0d}
+.stage__shot img{display:block;width:100%;height:auto}
+.stage__shot figcaption{padding:9px 12px;font-size:.72rem;line-height:1.5;color:rgba(246,244,238,.6);border-top:1px solid rgba(255,255,255,.1)}
+@media (max-width:640px){.stage__shot{max-width:100%}}
+
 .stage__steps{display:grid;gap:10px;margin-top:4px}
 .stage__steps li{
   display:grid;grid-template-columns:5.6em 1fr;gap:12px;align-items:baseline;
@@ -1331,6 +1336,10 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
               <li><b>모의고사</b><span>변형 문제로 다시 만나<br class="br-m"> 고등 내신 형식에 미리 적응</span></li>
               <li><b>서술형</b><span>이해 → 적용 → 표현을 문장으로 확인</span></li>
             </ul>
+            <figure class="stage__shot">
+              <img src="./assets/proof-chat-4.jpg?v=2" alt="중등 내신 시험 이후 학부모님과 나눈 카카오톡" loading="lazy" decoding="async">
+              <figcaption>2026년 7월, 중등 내신 시험 뒤 학부모님과 나눈 카톡. 개인정보는 가림 처리했습니다.</figcaption>
+            </figure>
           </div>
         </li>
 
