@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>우리 아이 문법, 어디서 멈췄나 · 10문항 진단 | 원더영어더메타 겨울특강</title>
-<meta name="description" content="예/아니오 10문항으로 우리 아이가 초등·중등 Core·Prime 중 어디서 멈췄는지 확인합니다. 원더영어더메타 겨울특강 반 배정용 셀프 진단.">
+<title>원서만 읽은 우리 아이, 서술형에서 무너지지 않게 · 겨울방학 문법특강 | 원더영어더메타</title>
+<meta name="description" content="예/아니오 8문항. 초등부·중등부 각각 어디서 멈췄는지 확인하고 Core·Prime 반을 정합니다. 원더영어더메타 겨울방학 문법특강.">
 <meta name="theme-color" content="#0F172A">
 <meta name="robots" content="noindex,follow">
 <link rel="canonical" href="https://topdowngrammar.com/quiz/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="우리 아이 문법, 어디서 멈췄나 · 10문항">
-<meta property="og:description" content="예/아니오 10문항. 서술형에서 막히는 아이와, 아는데 점수가 안 나오는 아이는 다른 반이어야 합니다.">
+<meta property="og:title" content="원서만 읽은 우리 아이, 서술형에서 무너지지 않게">
+<meta property="og:description" content="이번 겨울방학, 원더가 잡습니다. 예/아니오 8문항 진단.">
 <meta property="og:url" content="https://topdowngrammar.com/quiz/">
 <meta property="og:image" content="https://topdowngrammar.com/assets/og-cover.png">
 <link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon.png">
@@ -18,10 +18,9 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700&display=swap">
 <style>
 :root{
-  --ink:#0F172A; --ink-2:#182337; --ink-3:#2B3A52;
-  --paper:#FFFFFF; --ivory:#F6F4EE; --slate:#5B667A; --slate-2:#7C8598;
-  --gold:#8C6A33; --gold-soft:#C6A877; --emerald:#0E5C46;
-  --line:rgba(246,244,238,.14); --line-soft:rgba(246,244,238,.08);
+  --ink:#0F172A; --ink-2:#182337;
+  --paper:#FFFFFF; --ivory:#F6F4EE; --slate-2:#7C8598;
+  --gold:#C6A877; --gold-deep:#8C6A33;
   --serif:"Noto Serif KR",serif;
   --sans:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
 }
@@ -30,45 +29,45 @@ html,body{margin:0;padding:0}
 body{
   background:var(--ink); color:var(--ivory); font-family:var(--sans);
   min-height:100vh; display:flex; justify-content:center;
-  background-image:
-    linear-gradient(var(--line-soft) 1px, transparent 1px),
-    linear-gradient(90deg, var(--line-soft) 1px, transparent 1px);
+  background-image:linear-gradient(rgba(246,244,238,.035) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(246,244,238,.035) 1px,transparent 1px);
   background-size:44px 44px;
 }
-.wrap{width:100%; max-width:520px; padding:28px 22px 48px; display:flex; flex-direction:column}
-.top{display:flex; align-items:center; gap:10px; margin-bottom:26px}
-.top img{width:34px; height:34px; border-radius:50%; background:var(--ink-2)}
-.top span{font-size:12px; letter-spacing:.14em; color:var(--gold-soft); text-transform:uppercase}
-.bar{height:2px; background:rgba(246,244,238,.12); margin-bottom:30px; position:relative}
-.bar i{position:absolute; left:0; top:0; bottom:0; width:0; background:var(--gold-soft); transition:width .35s ease}
-h1{font-family:var(--serif); font-size:clamp(22px,6.4vw,28px); line-height:1.45; margin:0 0 14px; letter-spacing:-.01em}
-.sub{color:var(--slate-2); font-size:14.5px; line-height:1.75; margin:0 0 28px}
-.qnum{font-size:12px; color:var(--gold-soft); letter-spacing:.12em; margin-bottom:12px}
-.q{font-family:var(--serif); font-size:clamp(19px,5.4vw,23px); line-height:1.6; margin:0 0 26px; word-break:keep-all}
-.btns{display:flex; gap:12px; margin-top:auto}
+.wrap{width:100%; max-width:520px; padding:26px 22px 44px; display:flex; flex-direction:column}
+.top{display:flex; align-items:center; gap:10px; margin-bottom:22px}
+.top img{width:34px;height:34px;border-radius:50%;background:var(--ink-2)}
+.top span{font-size:12px;letter-spacing:.14em;color:var(--gold);text-transform:uppercase}
+.bar{height:2px;background:rgba(246,244,238,.12);margin-bottom:28px;position:relative}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--gold);transition:width .35s ease}
+.eyebrow{font-size:13px;letter-spacing:.12em;color:var(--gold);margin-bottom:14px}
+h1{font-family:var(--serif);font-size:clamp(25px,7vw,32px);line-height:1.5;margin:0 0 12px;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--gold)}
+.lead{font-family:var(--serif);font-size:clamp(18px,5vw,21px);color:var(--gold);margin:0 0 18px}
+.sub{color:var(--slate-2);font-size:14.5px;line-height:1.75;margin:0 0 26px}
+.pick{display:flex;flex-direction:column;gap:12px}
 button{
-  flex:1; font-family:var(--sans); font-size:17px; font-weight:600; letter-spacing:.02em;
-  padding:18px 12px; border-radius:2px; border:1px solid rgba(246,244,238,.22);
-  background:transparent; color:var(--ivory); cursor:pointer; transition:.18s ease;
+  font-family:var(--sans);font-size:17px;font-weight:600;letter-spacing:.02em;
+  padding:18px 14px;border-radius:2px;border:1px solid rgba(246,244,238,.22);
+  background:transparent;color:var(--ivory);cursor:pointer;transition:.18s ease;
 }
-button.yes{background:var(--ivory); color:var(--ink); border-color:var(--ivory)}
+button.solid{background:var(--ivory);color:var(--ink);border-color:var(--ivory)}
 button:active{transform:translateY(1px)}
-button.ghost{font-size:14px; font-weight:500; padding:12px; border-color:rgba(246,244,238,.14); color:var(--slate-2)}
-.result-eyebrow{font-size:12px; letter-spacing:.14em; color:var(--gold-soft); margin-bottom:14px}
-.result-name{font-family:var(--serif); font-size:clamp(26px,7.4vw,34px); line-height:1.35; margin:0 0 10px}
-.result-time{display:inline-block; font-size:14px; color:var(--gold-soft); border:1px solid rgba(198,168,119,.42); padding:7px 13px; border-radius:2px; margin-bottom:22px}
-.result-why{font-size:15px; line-height:1.85; color:rgba(246,244,238,.86); margin:0 0 22px; word-break:keep-all}
-.result-why b{color:var(--ivory)}
-.cardbox{border:1px solid var(--line); padding:20px; margin-bottom:14px}
-.cardbox h3{margin:0 0 8px; font-size:14px; letter-spacing:.06em; color:var(--gold-soft); font-weight:600}
-.cardbox p{margin:0; font-size:14.5px; line-height:1.75; color:rgba(246,244,238,.82)}
-a.cta{
-  display:block; text-align:center; text-decoration:none; font-weight:700; font-size:17px;
-  padding:18px; background:var(--ivory); color:var(--ink); border-radius:2px; margin-top:8px;
-}
-a.cta.line{background:transparent; color:var(--ivory); border:1px solid rgba(246,244,238,.22); margin-top:10px}
-.tiny{font-size:12.5px; color:var(--slate-2); line-height:1.7; margin-top:18px}
-.foot{margin-top:auto; padding-top:34px; font-size:11.5px; color:rgba(124,133,152,.75); line-height:1.7}
+.small{font-size:13.5px;font-weight:500;color:var(--slate-2);border:none;padding:10px;background:none}
+.qnum{font-size:12px;color:var(--gold);letter-spacing:.12em;margin-bottom:12px}
+.q{font-family:var(--serif);font-size:clamp(20px,5.6vw,24px);line-height:1.6;margin:0 0 26px;word-break:keep-all}
+.btns{display:flex;gap:12px}
+.btns button{flex:1}
+.result-eyebrow{font-size:12px;letter-spacing:.14em;color:var(--gold);margin-bottom:12px}
+.result-name{font-family:var(--serif);font-size:clamp(26px,7.4vw,34px);line-height:1.35;margin:0 0 10px}
+.result-time{display:inline-block;font-size:14px;color:var(--gold);border:1px solid rgba(198,168,119,.42);padding:7px 13px;border-radius:2px;margin-bottom:20px}
+.result-why{font-size:15px;line-height:1.85;color:rgba(246,244,238,.86);margin:0 0 20px;word-break:keep-all}
+.cardbox{border:1px solid rgba(246,244,238,.14);padding:18px;margin-bottom:14px}
+.cardbox h3{margin:0 0 8px;font-size:13px;letter-spacing:.06em;color:var(--gold);font-weight:600}
+.cardbox p{margin:0;font-size:14.5px;line-height:1.75;color:rgba(246,244,238,.82)}
+a.cta{display:block;text-align:center;text-decoration:none;font-weight:700;font-size:17px;padding:18px;background:var(--ivory);color:var(--ink);border-radius:2px;margin-top:8px}
+a.cta.line{background:transparent;color:var(--ivory);border:1px solid rgba(246,244,238,.22);margin-top:10px}
+.tiny{font-size:12.5px;color:var(--slate-2);line-height:1.7;margin-top:16px}
+.foot{margin-top:auto;padding-top:30px;font-size:11.5px;color:rgba(124,133,152,.75);line-height:1.7}
 .hide{display:none!important}
 </style>
 </head>
@@ -76,24 +75,29 @@ a.cta.line{background:transparent; color:var(--ivory); border:1px solid rgba(246
 <div class="wrap">
   <div class="top">
     <img src="../assets/logo-owl-head-on-dark.png" alt="">
-    <span>원더영어더메타 · 겨울특강</span>
+    <span>원더영어더메타 · 겨울방학</span>
   </div>
   <div class="bar"><i id="bar"></i></div>
 
   <section id="intro">
-    <h1>우리 아이는<br>어디서 멈췄을까.</h1>
-    <p class="sub">예/아니오로 10문항. 1분이면 끝납니다.<br>서술형에서 막히는 아이와, 아는데 점수가 안 나오는 아이는 다른 반이어야 합니다.</p>
-    <div class="btns"><button class="yes" onclick="start()">시작하기</button></div>
+    <div class="eyebrow">겨울방학 · 문법특강</div>
+    <h1>원서만 읽은 우리 아이,<br>서술형 시험에<br>무너지지 않도록</h1>
+    <p class="lead">이번 겨울방학, 원더가 잡습니다!</p>
+    <p class="sub">예/아니오 8문항. 1분이면 끝납니다.<br>초등부와 중등부는 문항이 다릅니다. 해당되는 쪽을 고르세요.</p>
+    <div class="pick">
+      <button class="solid" onclick="start('e')">초등부 진단</button>
+      <button onclick="start('m')">중등부 진단</button>
+    </div>
   </section>
 
   <section id="quiz" class="hide">
-    <div class="qnum" id="qnum">01 / 10</div>
+    <div class="qnum" id="qnum">01 / 08</div>
     <p class="q" id="qtext"></p>
     <div class="btns">
-      <button class="yes" onclick="answer(true)">예</button>
+      <button class="solid" onclick="answer(true)">예</button>
       <button onclick="answer(false)">아니오</button>
     </div>
-    <div class="btns" style="margin-top:10px"><button class="ghost" onclick="back()">← 이전</button></div>
+    <div class="btns" style="margin-top:10px"><button class="small" onclick="back()">← 이전</button></div>
   </section>
 
   <section id="result" class="hide">
@@ -107,64 +111,68 @@ a.cta.line{background:transparent; color:var(--ivory); border:1px solid rgba(246
     </div>
     <a class="cta" href="https://topdowngrammar.com/test/?v=2">15문항 정밀 진단 받기</a>
     <a class="cta line" href="tel:01079060646">전화 문의 010-7906-0646</a>
-    <p class="tiny">정원 차면 마감합니다. 반 배정은 이 결과가 아니라 15문항 진단과 상담으로 정합니다.</p>
-    <div class="btns" style="margin-top:16px"><button class="ghost" onclick="reset()">다시 하기</button></div>
+    <p class="tiny">자리 나간 순서로 마감합니다. 반 배정은 이 결과가 아니라 15문항 진단과 상담으로 정합니다.</p>
+    <div class="btns" style="margin-top:14px"><button class="small" onclick="reset()">다시 하기</button></div>
   </section>
 
   <div class="foot">원더영어더메타 · 탑다운그래머<br>광주 남구 봉선동 · 상담 010-7906-0646</div>
 </div>
 
 <script>
-const QS = [
-  {q:"아이가 초등학생이다.", tag:"grade"},
-  {q:"선생님이 서술형 빈칸에 무엇을 쓰라는 건지도 모르겠다고 한다.", tag:"core"},
-  {q:"영어 문장을 만들라고 하면 어순이 엉킨다.", tag:"core"},
-  {q:"영작 숙제를 늘 빈칸으로 남겨 온다.", tag:"core"},
-  {q:"to부정사·동명사 같은 말을 들어도 뭔 소린지 모르겠다고 한다.", tag:"core"},
-  {q:"문제집은 꾸준히 푸는데 시험 점수는 그대로다.", tag:"prime"},
-  {q:"아는 문법인데 시험지에서 틀린다.", tag:"prime"},
-  {q:"내신 서술형에서 늘 한두 줄씩 깎인다.", tag:"prime"},
-  {q:"‘be going to 써야겠다’처럼 아이가 근거를 대며 답을 고른다.", tag:"prime"},
-  {q:"문법 용어는 아는데 문제에 적용을 못 한다.", tag:"prime"}
-];
-const RESULTS = {
-  "elementary-core":{
-    name:"초등 Core 문법",
-    time:"9:00 – 11:00",
-    why:"문장을 직접 만들어 본 적이 없는 상태입니다. 이 상태로 중학교에 가면 서술형에서 <b>무엇을 쓰라는 건지부터</b> 막힙니다.",
-    what:"8품사에서 시작해 문장 뼈대를 손으로 세우게 합니다. 겨울에 문장을 직접 만드는 훈련을 끝냅니다."
-  },
-  "elementary-prime":{
-    name:"초등 Prime 문법",
-    time:"11:00 – 13:00",
-    why:"문장은 만들 줄 아는데 <b>점수로 안 바뀌는</b> 상태입니다. 아는 것과 시험지에서 꺼내 쓰는 것은 다른 능력입니다.",
-    what:"서술형 채점 기준에 맞춰 답을 고치는 훈련을 합니다. 아는 어법을 실제 답안으로 바꾸는 반입니다."
-  },
-  "middle-core":{
-    name:"중등 Core 문법",
-    time:"10:00 – 12:00",
-    why:"내신 서술형에서 매번 반 줄씩 깎이는 상태입니다. 어법을 외우고 있어도 <b>문제로 바꾸는 힘</b>이 비어 있습니다.",
-    what:"어법을 서술형·영작 문제로 바꿔 푸는 훈련을 합니다. 내신 감점 지점을 하나씩 지웁니다."
-  },
-  "middle-prime":{
-    name:"중등 Prime 문법",
-    time:"10:00 – 12:00",
-    why:"기본기는 있는데 시험에서 새는 상태입니다. 여기서부터는 <b>수능 어법</b>까지 시야에 넣어야 합니다.",
-    what:"고등 어법의 뼈대를 미리 세우고, 서술형과 수능형 문항을 같이 잡습니다."
-  }
+const TRACK = {
+  e: {label:"초등부", coreAt:[0,1,2,3], qs:[
+    "서술형 빈칸에 무엇을 쓰라는 건지 모르겠다고 한다.",
+    "영어 문장을 만들라고 하면 어순이 엉킨다.",
+    "영작 숙제를 늘 빈칸으로 남겨 온다.",
+    "to부정사·동명사가 뭔 소린지 모르겠다고 한다.",
+    "문제집은 꾸준히 푸는데 점수는 그대로다.",
+    "아는 문법인데 시험지에서 틀린다.",
+    "“be going to 써야겠다”처럼 근거를 대며 답을 고른다.",
+    "문법 용어는 아는데 문제에 적용을 못 한다."
+  ]},
+  m: {label:"중등부", coreAt:[1,2,3], qs:[
+    "내신 서술형에서 늘 한두 줄씩 깎인다.",
+    "서술형 빈칸에 무엇을 쓰라는 건지 모르겠다고 한다.",
+    "영작에서 어순이 엉킨다.",
+    "문장을 외워서 쓴다. 만들어 쓰지는 못한다.",
+    "아는 문법인데 시험지에서 틀린다.",
+    "수능 어법 문제를 보면 모르는 게 절반이다.",
+    "어법 용어는 아는데 문제로 못 바꾼다.",
+    "문제집은 푸는데 점수는 그대로다."
+  ]}
 };
-let i=0, answers=[];
-function start(){document.getElementById('intro').classList.add('hide');document.getElementById('quiz').classList.remove('hide');i=0;answers=[];render();}
+const RES = {
+  "e-core":{name:"초등 Core 문법",time:"9:00 – 11:00",
+    why:"문장을 직접 만들어 본 적이 없는 상태입니다. 이대로 중학교에 가면 서술형에서 무엇을 쓰라는 건지부터 막힙니다.",
+    what:"8품사에서 시작해 문장 뼈대를 손으로 세우게 합니다. 겨울에 문장을 만드는 훈련을 끝냅니다."},
+  "e-prime":{name:"초등 Prime 문법",time:"11:00 – 13:00",
+    why:"문장은 만들 줄 아는데 점수로 안 바뀌는 상태입니다. 아는 것과 시험지에서 꺼내 쓰는 것은 다른 능력입니다.",
+    what:"서술형 채점 기준에 맞춰 답을 고칩니다. 아는 어법을 실제 답안으로 바꾸는 반입니다."},
+  "m-core":{name:"중등 Core 문법",time:"10:00 – 12:00",
+    why:"내신 서술형에서 매번 반 줄씩 깎이는 상태입니다. 어법을 외우고 있어도 문제로 바꾸는 힘이 비어 있습니다.",
+    what:"어법을 서술형·영작 문제로 바꿔 푸는 훈련을 합니다. 감점 지점을 하나씩 지웁니다."},
+  "m-prime":{name:"중등 Prime 문법",time:"10:00 – 12:00",
+    why:"기본기는 있는데 시험에서 새는 상태입니다. 여기서부터는 수능 어법까지 시야에 넣어야 합니다.",
+    what:"고등 어법의 뼈대를 미리 세우고, 서술형과 수능형 문항을 같이 잡습니다."}
+};
+let track=null, i=0, answers=[];
+function start(t){
+  track=t; i=0; answers=[];
+  document.getElementById('intro').classList.add('hide');
+  document.getElementById('result').classList.add('hide');
+  document.getElementById('quiz').classList.remove('hide');
+  render();
+}
 function render(){
-  const q=QS[i];
-  document.getElementById('qnum').textContent=String(i+1).padStart(2,'0')+' / '+QS.length;
-  document.getElementById('qtext').textContent=q.q;
-  document.getElementById('bar').style.width=(i/QS.length*100)+'%';
+  const qs=TRACK[track].qs;
+  document.getElementById('qnum').textContent=String(i+1).padStart(2,'0')+' / '+qs.length;
+  document.getElementById('qtext').textContent=qs[i];
+  document.getElementById('bar').style.width=(i/qs.length*100)+'%';
   window.scrollTo(0,0);
 }
 function answer(v){
   answers[i]=v;
-  if(i<QS.length-1){i++;render();}else{show();}
+  if(i<TRACK[track].qs.length-1){i++;render();}else{show();}
 }
 function back(){
   if(i>0){i--;answers=answers.slice(0,i);render();}
@@ -172,18 +180,14 @@ function back(){
 }
 function show(){
   document.getElementById('bar').style.width='100%';
-  const grade=answers[0]?'elementary':'middle';
-  let core=0,prime=0;
-  for(let k=1;k<QS.length;k++){
-    if(!answers[k])continue;
-    if(QS[k].tag==='core')core++;
-    if(QS[k].tag==='prime')prime++;
-  }
+  const coreAt=TRACK[track].coreAt;
+  let core=0, prime=0;
+  answers.forEach((v,k)=>{ if(v){ coreAt.includes(k)?core++:prime++; } });
   const state=core>prime?'core':'prime';
-  const r=RESULTS[grade+'-'+state];
+  const r=RES[track+'-'+state];
   document.getElementById('rname').textContent=r.name;
   document.getElementById('rtime').textContent=r.time;
-  document.getElementById('rwhy').innerHTML=r.why;
+  document.getElementById('rwhy').textContent=r.why;
   document.getElementById('rwhat').textContent=r.what;
   document.getElementById('quiz').classList.add('hide');
   document.getElementById('result').classList.remove('hide');
