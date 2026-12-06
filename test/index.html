@@ -261,6 +261,12 @@ ol,ul{padding:0;list-style:none}
   padding-bottom:clamp(36px,6vw,60px);
 }
 .report .rp-wrap{width:100%;max-width:760px;margin-inline:auto;padding-inline:clamp(16px,4.4vw,24px);animation:rpIn .38s var(--ease) both}
+@media (min-width:900px){
+  .report .rp-wrap{max-width:980px}
+  .rp-main{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start;margin-top:clamp(16px,2.4vw,22px)}
+  .rp-main .rp-card{margin-top:0}
+  .rp-cta{margin-top:14px}
+}
 
 .rp-top{border-bottom:1px solid var(--rp-line-2);background:rgba(6,13,25,.55)}
 .rp-topin{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-block:13px}
@@ -483,6 +489,7 @@ ol,ul{padding:0;list-style:none}
 
     <div class="rp-wrap">
 
+      <div class="rp-main">
       <!-- 진단 결과 -->
       <div class="rp-card rp-card--first aq-hero">
         <div class="aq-row">
@@ -522,6 +529,7 @@ ol,ul{padding:0;list-style:none}
           관계대명사절이 길어지면 주어를 놓칩니다. 주어–동사 먼저 표시하는 3분 루틴으로 잡겠습니다.
         </p>
         <p class="aq-sample">예시 데이터 · 김원더 (실제 학생 정보 아님)</p>
+      </div>
       </div>
 
       <!-- 상담 신청 -->
