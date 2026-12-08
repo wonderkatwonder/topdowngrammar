@@ -266,13 +266,25 @@ br.br-d{display:none}
 }
 .hero-in{position:relative}
 .hero-grid{display:grid;gap:clamp(38px,5vw,64px)}
+.hero-hook{
+  margin-top:clamp(18px,2.2vw,26px);
+  font-family:var(--sans);
+  font-size:clamp(.95rem,.55vw + .75rem,1.3rem);
+  font-weight:500;
+  line-height:1.52;
+  letter-spacing:-.015em;
+  color:var(--ink-2);
+  word-break:keep-all;
+}
+.hero-hook span{display:block}
+.hero-hook span + span{margin-top:.12em}
 .hero-title{
   font-family:var(--serif);
   font-weight:600;
-  font-size:clamp(1.78rem,4.6vw,2.35rem);
-  line-height:1.28;
-  letter-spacing:-.045em;
-  margin-top:clamp(20px,2.6vw,30px);
+  font-size:clamp(2.1rem,3.6vw,3.25rem);
+  line-height:1.24;
+  letter-spacing:-.04em;
+  margin-top:clamp(12px,1.4vw,16px);
   word-break:keep-all;
 }
 .hero-title em{
@@ -393,7 +405,7 @@ br.br-d{display:none}
 }
 @media (min-width:980px){
   .hero-grid{grid-template-columns:minmax(0,1.16fr) minmax(0,.84fr);align-items:center}
-  .hero-title{font-size:clamp(2rem,3vw,2.25rem);line-height:1.24}
+  .hero-title{line-height:1.2}
   .hero-title br.br-d{display:inline}
 }
 
@@ -1156,10 +1168,13 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
       <div class="hero-grid">
         <div class="hero-copy reveal">
           <p class="eyebrow">봉선동 영어 · 원더영어더메타</p>
+          <p class="hero-hook">
+            <span>아직도 단어장만 돌리나요?</span>
+            <span>아직도 양치기 문제풀이 중인가요?</span>
+          </p>
           <h1 class="hero-title" id="heroTitle">
-            아직도 단어장만 돌리나요?<br>
-            아직도 양치기<br class="br-m"> 문제풀이 중인가요?<br>
-            봉선동 1·2등은 이미<br class="br-d"> <em>문장 뼈대</em>부터 잡습니다.
+            봉선동 1·2등은 이미<br>
+            <em>문장 뼈대</em>부터 잡습니다.
           </h1>
           <p class="hero-lead">
             진짜 몰라서 못 오는 겁니다. 감으로 때려 맞추는 영어를 끊는 순간,<br>
