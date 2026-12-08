@@ -154,6 +154,7 @@ ol,ul{padding:0;list-style:none}
 /* 모바일 전용 줄바꿈 — 넓은 화면에서는 감춰 데스크톱 줄 길이를 지킵니다 */
 br.br-m{display:none}
 @media (max-width:639px){br.br-m{display:inline}}
+br.br-d{display:none}
 
 /* ---------------------------------------------------------------- buttons */
 .btn{
@@ -393,6 +394,7 @@ br.br-m{display:none}
 @media (min-width:980px){
   .hero-grid{grid-template-columns:minmax(0,1.16fr) minmax(0,.84fr);align-items:center}
   .hero-title{font-size:clamp(2rem,3vw,2.25rem);line-height:1.24}
+  .hero-title br.br-d{display:inline}
 }
 
 /* ---------------------------------------------------------------- system */
@@ -1156,8 +1158,8 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
           <p class="eyebrow">봉선동 영어 · 원더영어더메타</p>
           <h1 class="hero-title" id="heroTitle">
             아직도 단어장만 돌리나요?<br>
-            아직도 양치기 문제풀이 중인가요?<br>
-            봉선동 1·2등은 이미 <em>문장 뼈대</em>부터 잡습니다.
+            아직도 양치기<br class="br-m"> 문제풀이 중인가요?<br>
+            봉선동 1·2등은 이미<br class="br-d"> <em>문장 뼈대</em>부터 잡습니다.
           </h1>
           <p class="hero-lead">
             진짜 몰라서 못 오는 겁니다. 감으로 때려 맞추는 영어를 끊는 순간,<br>
