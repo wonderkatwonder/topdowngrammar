@@ -267,13 +267,13 @@ br.br-d{display:none}
 .hero-in{position:relative}
 .hero-grid{display:grid;gap:clamp(38px,5vw,64px)}
 .hero-hook{
-  margin-top:clamp(18px,2.2vw,26px);
+  margin-top:clamp(14px,1.7vw,18px);
   font-family:var(--sans);
-  font-size:clamp(.95rem,.55vw + .75rem,1.3rem);
-  font-weight:500;
-  line-height:1.52;
-  letter-spacing:-.015em;
-  color:var(--ink-2);
+  font-size:clamp(.95rem,.55vw + .76rem,1.22rem);
+  font-weight:600;
+  line-height:1.5;
+  letter-spacing:-.02em;
+  color:var(--ink);
   word-break:keep-all;
 }
 .hero-hook span{display:block}
@@ -281,10 +281,10 @@ br.br-d{display:none}
 .hero-title{
   font-family:var(--serif);
   font-weight:600;
-  font-size:clamp(2.1rem,3.6vw,3.25rem);
-  line-height:1.24;
+  font-size:clamp(1.875rem,6.6vw,2.0625rem);
+  line-height:1.26;
   letter-spacing:-.04em;
-  margin-top:clamp(12px,1.4vw,16px);
+  margin-top:clamp(14px,1.6vw,20px);
   word-break:keep-all;
 }
 .hero-title em{
@@ -405,7 +405,7 @@ br.br-d{display:none}
 }
 @media (min-width:980px){
   .hero-grid{grid-template-columns:minmax(0,1.16fr) minmax(0,.84fr);align-items:center}
-  .hero-title{line-height:1.2}
+  .hero-title{font-size:clamp(2.6rem,3.2vw,2.875rem);line-height:1.22}
   .hero-cta{gap:10px}
   .hero-title br.br-d{display:inline}
 }
@@ -1169,14 +1169,13 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .7s var(--ease
       <div class="hero-grid">
         <div class="hero-copy reveal">
           <p class="eyebrow">봉선동 영어 · 원더영어더메타</p>
-          <p class="hero-hook">
-            <span>아직도 단어장만 돌리나요?</span>
-            <span>아직도 양치기 문제풀이 중인가요?</span>
-          </p>
           <h1 class="hero-title" id="heroTitle">
-            봉선동 1·2등은 이미<br>
-            <em>문장 뼈대</em>부터 잡습니다.
+            아직도 단어장만 돌리나요?<br>
+            아직도<br class="br-d"> <em>양치기 문제풀이</em> 중인가요?
           </h1>
+          <p class="hero-hook">
+            <span>봉선동 1·2등은 이미 문장 뼈대부터 잡습니다.</span>
+          </p>
           <p class="hero-lead">
             진짜 몰라서 못 오는 겁니다. 감으로 때려 맞추는 영어를 끊는 순간,<br>
             격차는 한 학기 만에 벌어집니다.
