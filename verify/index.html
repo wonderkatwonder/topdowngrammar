@@ -300,6 +300,8 @@ fieldset{border:0;padding:0}
 
 .form-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 .form-actions .btn{flex:1 1 auto}
+.form-error{font-size:.8rem;font-weight:600;color:#B4453A;margin-top:10px}
+.form-error[hidden]{display:none}
 .form-note{margin-top:12px;font-size:.74rem;line-height:1.6;color:var(--slate);word-break:keep-all}
 .form-note a{border-bottom:1px solid rgba(15,23,42,.28);padding-bottom:1px}
 .form-note a:hover{color:var(--emerald);border-color:var(--emerald)}
@@ -569,6 +571,7 @@ fieldset{border:0;padding:0}
           <div class="form-actions">
             <button class="btn btn--primary btn--block" type="submit" id="submitBtn">신청 문구 만들고 문자 보내기</button>
           </div>
+          <p class="form-error" id="formError" role="alert" hidden></p>
           <p class="form-note">
             서버에 저장하지 않습니다. 제출하면 문자 앱이 열리고, 내용이 그대로 채워집니다.<br>
             문자 앱이 열리지 않으면 아래에서 <b>문구 복사</b> 후 <b>010-7906-0646</b>으로 보내 주세요.
@@ -661,6 +664,7 @@ fieldset{border:0;padding:0}
   var copyBtn = document.getElementById('copyBtn');
   var resetBtn = document.getElementById('resetBtn');
   var status = document.getElementById('copyStatus');
+  var formError = document.getElementById('formError');
 
   var parentName = document.getElementById('parentName');
   var grade = document.getElementById('grade');
@@ -819,9 +823,11 @@ fieldset{border:0;padding:0}
     e.preventDefault();
     status.textContent = '';
     if (!validate()) {
-      status.textContent = '빨간 표시된 항목을 확인해 주세요.';
+      formError.textContent = '빨간 표시된 항목을 확인해 주세요.';
+      formError.hidden = false;
       return;
     }
+    formError.hidden = true;
     var message = buildMessage();
     preview.textContent = message;
     var smsHref = SMS_TO + '?&body=' + encodeURIComponent(fitSmsBody(message));
@@ -868,6 +874,7 @@ fieldset{border:0;padding:0}
     form.querySelectorAll('[data-invalid]').forEach(function(el){ el.removeAttribute('data-invalid'); });
     out.hidden = true;
     status.textContent = '';
+    formError.hidden = true;
     smsBtn.setAttribute('href', SMS_TO);
     syncSession();
     syncType();
