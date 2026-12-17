@@ -634,17 +634,17 @@ ul,ol{padding:0;list-style:none}
 
   function enforceSampleDay(){
     if (!weekendSample || weekendSample.value !== 'yes') return true;
-    if (testDate.value && !isFriOrSat(testDate.value)) {
+    if (!testDate.value) return true;
+    if (!isFriOrSat(testDate.value)) {
       alert('샘플 수업 신청은 금, 토만 가능합니다.');
       testDate.value = '';
       testTime.value = '';
-      testDate.focus();
       return false;
     }
     return true;
   }
 
-  testDate.addEventListener('change', enforceSampleDay);
+  testDate.addEventListener('blur', enforceSampleDay);
   if (weekendSample) {
     weekendSample.addEventListener('change', enforceSampleDay);
   }
@@ -701,7 +701,7 @@ ul,ol{padding:0;list-style:none}
         if (el === abroad) abroadPeriodField.removeAttribute('data-invalid');
       }
     });
-    if (weekendSample && weekendSample.value === 'yes' && !isFriOrSat(testDate.value)) {
+    if (weekendSample && weekendSample.value === 'yes' && testDate.value && !isFriOrSat(testDate.value)) {
       alert('샘플 수업 신청은 금, 토만 가능합니다.');
       testDate.value = '';
       testTime.value = '';
