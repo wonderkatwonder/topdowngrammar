@@ -130,6 +130,8 @@ fieldset{border:0;padding:0;min-width:0}
   color:var(--slate);font-size:clamp(.96rem,.93rem + .2vw,1.04rem);
   line-height:1.82;max-width:56ch;word-break:keep-all;
 }
+br.br-m{display:none}
+@media (max-width:639px){br.br-m{display:inline}}
 
 /* ---------------------------------------------------------------- buttons */
 .btn{
@@ -569,8 +571,8 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .65s var(--eas
         <p class="when"><span class="when__tag">일정</span>12/24(목) 사전예약 예고 · 1/11(월) 정식 출시 예정</p>
         <p class="hero-lead">
           8품사와 문장 구조에서 출발하는 탑다운 문법을 한 권으로 묶었습니다.<br>
-          <b>200쪽 풀컬러</b> · <b>2022 개정 중3 교과서 10종 진도 매핑 수록</b><br>
-          중3부터 고3까지, <b>3년 넘게 꺼내 보는 소장용 영문법 사전</b>입니다.
+          <b>200쪽 풀컬러</b> · <b>2022 개정 중3 교과서<br class="br-m">10종 진도 매핑 수록</b><br>
+          중3부터 고3까지, <br class="br-m"><b>3년 넘게 꺼내 보는 소장용 영문법 사전</b>입니다.
         </p>
         <div class="buyline">
           <p class="price"><strong>23,000</strong><span class="price__unit">원</span><span class="price__ship">무료배송</span></p>
