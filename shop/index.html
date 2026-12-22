@@ -224,7 +224,6 @@ fieldset{border:0;padding:0;min-width:0}
   margin-top:clamp(14px,1.8vw,22px);word-break:keep-all;
 }
 .hero-title .bk{color:var(--gold);font-weight:500}
-.hero-title .ttl{display:inline-block}
 .when{
   display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px 10px;
   margin-top:clamp(16px,2vw,22px);padding:8px 12px;
@@ -245,14 +244,14 @@ fieldset{border:0;padding:0;min-width:0}
   margin-top:clamp(20px,2.4vw,28px);
 }
 .price{
-  display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 8px;
+  display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 0;
   font-family:var(--serif);line-height:1;
   font-size:clamp(1.9rem,1.5rem + 1.4vw,2.5rem);
   font-weight:600;letter-spacing:-.03em;
 }
-.price__unit{font-family:var(--sans);font-size:.44em;font-weight:600;letter-spacing:0;color:var(--ink-3);margin-left:-3px}
+.price__unit{font-family:var(--sans);font-size:.44em;font-weight:600;letter-spacing:0;color:var(--ink-3);margin-left:3px}
 .price__ship{
-  align-self:center;font-family:var(--sans);font-size:.74rem;font-weight:600;letter-spacing:0;
+  align-self:center;margin-left:12px;font-family:var(--sans);font-size:.74rem;font-weight:600;letter-spacing:0;
   color:var(--emerald-2);background:var(--emerald-tint);border:1px solid rgba(14,92,70,.22);
   padding:2px 9px;border-radius:1px;
 }
@@ -301,10 +300,11 @@ fieldset{border:0;padding:0;min-width:0}
 .book__top{display:flex;justify-content:space-between;align-items:center;gap:10px;position:relative;z-index:1}
 .book__brand{
   font-family:var(--serif);font-weight:700;letter-spacing:-.04em;
-  font-size:clamp(.95rem,.8rem + .5vw,1.15rem);color:var(--ivory);
+  font-size:clamp(.95rem,.8rem + .5vw,1.15rem);color:var(--ivory);white-space:nowrap;
 }
 .book__brand i{font-style:normal;color:var(--gold-soft)}
 .book__series{font-size:.5rem;letter-spacing:.2em;color:rgba(246,244,238,.55);white-space:nowrap}
+@media (max-width:1099px){.book__series{display:none}}
 .book__mid{margin-block:auto;position:relative;z-index:1}
 .book__label{font-size:.6rem;font-weight:600;letter-spacing:.18em;color:var(--gold-soft)}
 .book__title{
@@ -419,6 +419,7 @@ fieldset{border:0;padding:0;min-width:0}
 .btn--pay{
   width:100%;min-height:56px;padding:12px 1.2em;
   font-size:.9rem;line-height:1.4;text-align:center;white-space:normal;letter-spacing:-.01em;
+  word-break:keep-all;
 }
 .form-submit__note{
   margin-top:10px;text-align:center;
@@ -563,13 +564,13 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .65s var(--eas
       <div class="reveal">
         <p class="eyebrow">Go Wonder · 초판 사전예약</p>
         <h1 class="hero-title" id="heroTitle">
-          <span class="bk">《</span><span class="ttl">서술형 세대를 위한<br>영어 문법 사전</span><span class="bk">》</span>
+          <span class="bk">《</span>서술형 세대를 위한<br>영어 문법 사전<span class="bk">》</span>
         </h1>
         <p class="when"><span class="when__tag">일정</span>12/24(목) 사전예약 예고 · 1/11(월) 정식 출시 예정</p>
         <p class="hero-lead">
           8품사와 문장 구조에서 출발하는 탑다운 문법을 한 권으로 묶었습니다.<br>
-          <b>200쪽 풀컬러</b> · <b>2022 개정 중3 교과서 10종 진도 매핑 수록</b> —
-          중3부터 고3까지 <b>3년 넘게 꺼내 보는 소장용 영문법 사전</b>입니다.
+          <b>200쪽 풀컬러</b> · <b>2022 개정 중3 교과서 10종 진도 매핑 수록</b><br>
+          중3부터 고3까지, <b>3년 넘게 꺼내 보는 소장용 영문법 사전</b>입니다.
         </p>
         <div class="buyline">
           <p class="price"><strong>23,000</strong><span class="price__unit">원</span><span class="price__ship">무료배송</span></p>
