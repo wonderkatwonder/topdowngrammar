@@ -39,8 +39,9 @@
   · [채워 넣을 자리] — 확인되면 이 파일에서 해당 문구만 바꾸면 됩니다.
       FILL-1  대표자명                 → 푸터 .foot-info 의 '대표자' dd
       FILL-2  사업장 주소·통신판매업 신고번호 → 푸터 .foot-info 의 해당 dd
-      FILL-3  토스페이먼츠 퀵오픈 결제 연동 → #payBtn 클릭 동작 / 결제 모듈
+      FILL-3  토스페이먼츠 퀵오픈 결제 연동 → 결제 버튼으로 교체 (현재는 문자·복사 사전예약 접수)
   · 가격·일정: 23,000원 무료배송 · 12/24(목) 사전예약 예고 · 1/11(월) 정식 출시 예정
+  · 히어로 표지 이미지: shop/book-mockup.png (720×960)
   · 푸터에 본명·개인 휴대폰·자택 상세주소는 넣지 않았습니다.
   ============================================================================
 -->
@@ -130,6 +131,7 @@ fieldset{border:0;padding:0;min-width:0}
   color:var(--slate);font-size:clamp(.96rem,.93rem + .2vw,1.04rem);
   line-height:1.82;max-width:56ch;word-break:keep-all;
 }
+.sec-sub b{font-weight:600;color:var(--ink-2)}
 br.br-m{display:none}
 @media (max-width:639px){br.br-m{display:inline}}
 
@@ -267,59 +269,22 @@ br.br-m{display:none}
 
 /* ---------------------------------------------------------------- book cover */
 .book-wrap{
-  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;
-  position:relative;padding-block:12px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;
+  position:relative;padding-block:12px;margin:0;
 }
 .book-wrap::before{
-  content:"";position:absolute;width:min(78%,380px);aspect-ratio:1;border-radius:50%;
-  background:radial-gradient(circle,rgba(14,92,70,.16),transparent 66%);
+  content:"";position:absolute;width:min(82%,400px);aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle,rgba(14,92,70,.14),transparent 66%);
   filter:blur(4px);transform:translate(10%,5%);pointer-events:none;
 }
-.book{
-  position:relative;width:clamp(228px,26vw,316px);aspect-ratio:.72;
-  transform:rotate(-2.4deg);
-  filter:drop-shadow(0 34px 34px rgba(15,23,42,.28));
+.book-shot{
+  position:relative;width:min(100%,408px);aspect-ratio:3/4;
+  border-radius:6px;overflow:hidden;
+  border:1px solid rgba(140,106,51,.22);
+  background:var(--ivory-2);
+  box-shadow:0 36px 60px -34px rgba(15,23,42,.42),0 10px 22px -14px rgba(15,23,42,.18);
 }
-.book__pages{
-  position:absolute;top:5px;right:-8px;bottom:5px;width:8px;z-index:-1;
-  background:repeating-linear-gradient(90deg,#EFEBE0 0,#EFEBE0 1px,#C9C2B0 2px,#FFFFFF 3px);
-  border-radius:0 2px 2px 0;
-}
-.book__cover{
-  position:absolute;inset:0;overflow:hidden;
-  display:flex;flex-direction:column;
-  padding:clamp(22px,2.6vw,34px);
-  color:var(--ivory);border-radius:2px 3px 3px 2px;
-  background:linear-gradient(150deg,#1B2942 0%,#0F172A 58%,#0B1322 100%);
-}
-.book__cover::before{
-  content:"";position:absolute;inset:12px;border:1px solid rgba(198,168,119,.42);pointer-events:none;
-}
-.book__cover::after{
-  content:"";position:absolute;left:0;top:0;bottom:0;width:12px;pointer-events:none;
-  background:linear-gradient(90deg,rgba(0,0,0,.45),rgba(255,255,255,.07) 55%,rgba(0,0,0,.25));
-}
-.book__top{display:flex;justify-content:space-between;align-items:center;gap:10px;position:relative;z-index:1}
-.book__brand{
-  font-family:var(--serif);font-weight:700;letter-spacing:-.04em;
-  font-size:clamp(.95rem,.8rem + .5vw,1.15rem);color:var(--ivory);white-space:nowrap;
-}
-.book__brand i{font-style:normal;color:var(--gold-soft)}
-.book__series{font-size:.5rem;letter-spacing:.2em;color:rgba(246,244,238,.55);white-space:nowrap}
-@media (max-width:1099px){.book__series{display:none}}
-.book__mid{margin-block:auto;position:relative;z-index:1}
-.book__label{font-size:.6rem;font-weight:600;letter-spacing:.18em;color:var(--gold-soft)}
-.book__title{
-  font-family:var(--serif);font-weight:600;
-  font-size:clamp(1.14rem,1rem + .9vw,1.6rem);
-  line-height:1.44;letter-spacing:-.04em;margin-top:10px;word-break:keep-all;
-}
-.book__rule{width:38px;height:1px;background:var(--gold-soft);margin:14px 0 12px}
-.book__desc{font-size:.68rem;line-height:1.66;color:rgba(246,244,238,.72);word-break:keep-all}
-.book__bottom{
-  display:flex;justify-content:space-between;gap:10px;position:relative;z-index:1;
-  font-size:.58rem;letter-spacing:.08em;color:rgba(246,244,238,.55);
-}
+.book-shot img{width:100%;height:100%;object-fit:cover}
 .book-caption{position:relative;font-size:.7rem;color:var(--slate-2);letter-spacing:.02em}
 
 /* ---------------------------------------------------------------- highlights */
@@ -394,6 +359,10 @@ br.br-m{display:none}
 .field-row{display:grid;gap:0 14px;margin-bottom:14px}
 @media (min-width:560px){.field-row{grid-template-columns:1fr 1fr}}
 .field--zip{max-width:220px}
+.field__err{font-size:.74rem;line-height:1.45;color:#B42318}
+.field__err:empty{display:none}
+.field input[aria-invalid="true"]{border-color:#B42318}
+.field input[aria-invalid="true"]:focus{box-shadow:0 0 0 3px rgba(180,35,24,.12)}
 
 .qtyrow{display:flex;flex-wrap:wrap;align-items:flex-end;gap:10px 18px}
 .field--qty{width:min(190px,100%);margin-bottom:0}
@@ -476,9 +445,10 @@ br.br-m{display:none}
 /* ---------------------------------------------------------------- modal */
 .modal{
   border:0;border-top:3px solid var(--gold);border-radius:var(--radius);
-  padding:0;width:min(92vw,460px);max-width:none;
+  padding:0;width:min(92vw,500px);max-width:none;
   background:var(--paper);color:var(--ink);
-  box-shadow:0 40px 90px -30px rgba(15,23,42,.6);overflow:hidden;
+  box-shadow:0 40px 90px -30px rgba(15,23,42,.6);overflow-x:hidden;overflow-y:auto;
+  max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);
 }
 .modal::backdrop{background:rgba(15,23,42,.58);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px)}
 .modal[open]{animation:modalIn .22s var(--ease)}
@@ -496,8 +466,29 @@ br.br-m{display:none}
   margin-top:12px;padding-top:12px;border-top:1px solid var(--line-soft);
   font-size:.78rem;line-height:1.6;color:var(--slate);word-break:keep-all;
 }
-.modal__actions{display:flex;gap:10px;margin-top:20px}
-.modal__actions .btn{flex:1 1 0;min-height:48px}
+.modal__note b{font-weight:600;color:var(--ink-2)}
+.nowrap{white-space:nowrap}
+.modal__receipt{
+  margin-top:16px;border:1px solid var(--line);background:var(--ivory);
+  padding:2px 16px;
+}
+.modal__receipt > div{
+  display:flex;justify-content:space-between;align-items:baseline;gap:14px;
+  padding:9px 0;border-bottom:1px solid var(--line-soft);font-size:.84rem;
+}
+.modal__receipt > div:last-child{border-bottom:0}
+.modal__receipt > div[hidden]{display:none}
+.modal__receipt dt{flex:none;color:var(--slate);font-size:.78rem}
+.modal__receipt dd{font-weight:600;color:var(--ink);text-align:right;word-break:keep-all;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.modal__actions{display:flex;flex-direction:column;gap:10px;margin-top:20px}
+.modal__actions .btn{width:100%;min-height:50px}
+.modal__status{margin-top:10px;min-height:1.25em;text-align:center;font-size:.78rem;font-weight:600;color:var(--emerald-2);word-break:keep-all}
+.modal__status.is-err{color:#B42318}
+.modal__close{
+  display:block;margin:12px auto 0;padding:6px 12px;background:none;border:0;
+  font-size:.8rem;color:var(--slate);border-bottom:1px solid rgba(15,23,42,.2);cursor:pointer;
+}
+.modal__close:hover{color:var(--ink)}
 
 /* ---------------------------------------------------------------- footer */
 .site-foot{
@@ -556,7 +547,7 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .65s var(--eas
   <div class="notice">
     <div class="wrap notice-in">
       <p class="notice__item"><span class="notice__tag">사전예약</span><b>12/24(목) 사전예약 예고 · 1/11(월) 정식 출시 예정</b></p>
-      <a class="notice__cta" href="#order">주문서 작성 →</a>
+      <a class="notice__cta" href="#order">사전예약 신청 →</a>
     </div>
   </div>
 
@@ -577,7 +568,7 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .65s var(--eas
         <div class="buyline">
           <p class="price"><strong>23,000</strong><span class="price__unit">원</span><span class="price__ship">무료배송</span></p>
           <a class="btn btn--primary" href="#order">
-            사전예약 주문서 작성하기
+            사전예약 신청서 작성하기
             <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 2.5v10M3.8 8.6 8 12.8l4.2-4.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
         </div>
@@ -589,28 +580,12 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .65s var(--eas
         <p class="hero-note">초판 사전예약 · 종이책 단일 판매 (PDF 등 디지털 파일 미제공)</p>
       </div>
 
-      <div class="book-wrap reveal" aria-hidden="true">
-        <div class="book">
-          <div class="book__pages"></div>
-          <div class="book__cover">
-            <div class="book__top">
-              <span class="book__brand">Go Wonder<i>!</i></span>
-              <span class="book__series">TOP DOWN GRAMMAR</span>
-            </div>
-            <div class="book__mid">
-              <p class="book__label">초판 · 사전예약</p>
-              <p class="book__title">서술형 세대를 위한<br>영어 문법 사전</p>
-              <div class="book__rule"></div>
-              <p class="book__desc">2022 개정 초중고 교과서 10종<br>진도 매핑 수록</p>
-            </div>
-            <div class="book__bottom">
-              <span>200쪽 풀컬러</span>
-              <span>Go Wonder</span>
-            </div>
-          </div>
+      <figure class="book-wrap reveal">
+        <div class="book-shot">
+          <img src="book-mockup.png" width="720" height="960" alt="Go Wonder 《서술형 세대를 위한 영어 문법 사전》 표지 이미지" fetchpriority="high" decoding="async">
         </div>
-        <p class="book-caption">표지 구성 시안 · 실제 표지와 다를 수 있습니다</p>
-      </div>
+        <figcaption class="book-caption">표지 시안 · 실제 표지와 다를 수 있습니다</figcaption>
+      </figure>
     </div>
   </section>
 
@@ -651,16 +626,16 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .65s var(--eas
     <div class="wrap">
       <div class="sec-head reveal">
         <p class="sec-label"><span>02</span> Pre-Order</p>
-        <h2 class="sec-title" id="orderTitle">사전예약 주문서</h2>
-        <p class="sec-sub">결제 연동 전이라 지금은 주문서를 미리 작성해 보는 준비용 화면입니다. 입력하신 내용은 아직 전송·저장되지 않습니다.</p>
+        <h2 class="sec-title" id="orderTitle">사전예약 신청서</h2>
+        <p class="sec-sub">수량과 받으실 주소를 적고 <b>사전예약 신청하기</b>를 누르면, 입력하신 내용으로 문자를 보내거나 예약 내용을 복사할 수 있습니다. 지금은 결제되지 않으며, 정식 오픈 시 결제 안내 문자를 보내드립니다.</p>
       </div>
 
       <div class="order-grid">
         <!-- form -->
         <form class="form-card reveal" id="orderForm" novalidate autocomplete="on">
           <div class="form-card__head">
-            <h3 class="form-card__title">주문 정보 입력</h3>
-            <p class="form-card__sub">사전예약 오픈 전 <b>미리 작성해 보는 화면</b>입니다. 아래 결제 버튼은 아직 연결되지 않았습니다.</p>
+            <h3 class="form-card__title">사전예약 정보 입력</h3>
+            <p class="form-card__sub">사전예약 신청서를 작성해 주세요. <b>지금은 결제되지 않고</b>, 정식 오픈 시 결제 안내 문자를 보내드립니다.</p>
           </div>
 
           <fieldset class="fset">
@@ -685,11 +660,13 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .65s var(--eas
             <div class="field-row">
               <div class="field">
                 <label for="name">이름 <span class="req" aria-hidden="true">*</span></label>
-                <input id="name" name="name" type="text" autocomplete="name" placeholder="받는 분 이름 (구매자)">
+                <input id="name" name="name" type="text" autocomplete="name" placeholder="받는 분 이름 (구매자)" aria-describedby="nameErr">
+                <p class="field__err" id="nameErr" aria-live="polite"></p>
               </div>
               <div class="field">
                 <label for="phone">휴대폰 번호 <span class="req" aria-hidden="true">*</span></label>
-                <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="010-0000-0000">
+                <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="010-0000-0000" aria-describedby="phoneErr">
+                <p class="field__err" id="phoneErr" aria-live="polite"></p>
               </div>
             </div>
           </fieldset>
@@ -699,12 +676,14 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .65s var(--eas
             <div class="field-row">
               <div class="field field--zip">
                 <label for="zip">우편번호 <span class="req" aria-hidden="true">*</span></label>
-                <input id="zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="00000">
+                <input id="zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="00000" aria-describedby="zipErr">
+                <p class="field__err" id="zipErr" aria-live="polite"></p>
               </div>
             </div>
             <div class="field">
               <label for="addr1">기본주소 <span class="req" aria-hidden="true">*</span></label>
-              <input id="addr1" name="addr1" type="text" autocomplete="address-line1" placeholder="도로명 주소">
+              <input id="addr1" name="addr1" type="text" autocomplete="address-line1" placeholder="도로명 주소" aria-describedby="addr1Err">
+              <p class="field__err" id="addr1Err" aria-live="polite"></p>
             </div>
             <div class="field">
               <label for="addr2">상세주소 <span class="hint">선택</span></label>
@@ -730,11 +709,11 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .65s var(--eas
           </div>
 
           <div class="form-submit">
-            <button type="button" class="btn btn--primary btn--pay" id="payBtn" aria-haspopup="dialog">
-              <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2.6" y="7" width="10.8" height="7" rx="1.2" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5.3 7V5.1a2.7 2.7 0 0 1 5.4 0V7" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
-              카드결제 연결 준비 중 (토스페이먼츠 퀵오픈 연동 예정)
+            <button type="button" class="btn btn--primary btn--pay" id="reserveBtn" aria-haspopup="dialog">
+              <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.2 3.6h11.6v8.8H2.2z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><path d="m2.6 4.2 5.4 4.4 5.4-4.4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              사전예약 신청하기
             </button>
-            <p class="form-submit__note">지금은 결제가 진행되지 않습니다. 버튼을 누르면 오픈 일정을 안내해 드립니다.</p>
+            <p class="form-submit__note">지금은 결제되지 않습니다. 신청 후 문자로 사전예약을 보내거나 예약 내용을 복사해 보내 주시면 됩니다.</p>
           </div>
         </form>
 
@@ -759,7 +738,7 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .65s var(--eas
             <strong id="sumTotal" aria-live="polite">23,000원</strong>
           </div>
           <p class="summary__when">12/24(목) 사전예약 예고<br>1/11(월) 정식 출시 예정</p>
-          <p class="summary__note">종이책 단일 판매 · 디지털 파일 미제공</p>
+          <p class="summary__note">사전예약 신청 단계 · 지금 결제되지 않음<br>종이책 단일 판매 · 디지털 파일 미제공</p>
         </aside>
       </div>
     </div>
@@ -780,7 +759,7 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .65s var(--eas
     <dl class="foot-info">
       <div>
         <dt>상호</dt>
-        <dd>Go Wonder <small>(변경신고 진행 중)</small></dd>
+        <dd>Go Wonder</dd>
       </div>
       <div>
         <dt>대표자</dt>
@@ -803,20 +782,36 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .65s var(--eas
   </div>
 </footer>
 
-<!-- ============================================================ notice modal -->
-<dialog class="modal" id="payDialog" aria-labelledby="payTitle">
+<!-- ============================================================ pre-order modal -->
+<dialog class="modal" id="reserveDialog" aria-labelledby="reserveTitle">
   <div class="modal__body">
-    <p class="modal__eyebrow">Pre-Order · 준비 중</p>
-    <h2 class="modal__title" id="payTitle">아직 결제를 받을 수 없어요</h2>
+    <p class="modal__eyebrow">Pre-Order · 사전예약 신청</p>
+    <h2 class="modal__title" id="reserveTitle">사전예약 신청 내용을 확인해 주세요</h2>
     <p class="modal__text">
-      지금은 사전예약 주문서를 미리 작성해 보는 단계입니다.<br>
-      카드결제는 <b>토스페이먼츠 퀵오픈</b> 연동 후 열리고,
-      사전예약 예고는 <b>12/24(목)</b>, 정식 출시는 <b>1/11(월)</b> 예정입니다.
+      현재 결제 연동 전으로, <b>사전예약 신청만 먼저 받습니다.</b><br>
+      (정식 오픈 시 결제 안내 문자 발송 · 지금 결제되지 않음)
     </p>
-    <p class="modal__note">입력하신 내용은 아직 어디에도 전송·저장되지 않았습니다.</p>
+
+    <dl class="modal__receipt" id="reserveSummary">
+      <div><dt>성함</dt><dd id="rcName">—</dd></div>
+      <div><dt>수량</dt><dd id="rcQty">—</dd></div>
+      <div><dt>합계</dt><dd id="rcTotal">—</dd></div>
+      <div><dt>연락처</dt><dd id="rcPhone">—</dd></div>
+      <div><dt>받는 주소</dt><dd id="rcAddr">—</dd></div>
+      <div id="rcMemoRow" hidden><dt>배송 메모</dt><dd id="rcMemo">—</dd></div>
+    </dl>
+
+    <p class="modal__note">
+      <b>문자로 사전예약 보내기</b>를 누르면 위 내용이 문자 앱에 채워집니다.
+      PC에서는 <b>예약 내용 복사하기</b>로 복사한 뒤 <b><span class="nowrap">010-7906-0646</span></b>으로 보내 주세요.
+    </p>
+
     <div class="modal__actions">
-      <button type="button" class="btn btn--primary" id="payDialogClose" autofocus>확인</button>
+      <a class="btn btn--primary" id="smsLink" href="sms:01079060646" autofocus>문자로 사전예약 보내기</a>
+      <button type="button" class="btn" id="copyBtn">예약 내용 복사하기</button>
     </div>
+    <p class="modal__status" id="copyStatus" role="status" aria-live="polite"></p>
+    <button type="button" class="modal__close" id="reserveClose">닫기</button>
   </div>
 </dialog>
 
@@ -869,10 +864,104 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .65s var(--eas
     updateTotals();
   }
 
-  /* ---------------------------------------------------- payment notice modal */
-  var payBtn = document.getElementById('payBtn');
-  var dialog = document.getElementById('payDialog');
-  var closeBtn = document.getElementById('payDialogClose');
+  /* ---------------------------------------------------- pre-order reservation */
+  var SHOP_SMS = '01079060646';
+  var reserveBtn = document.getElementById('reserveBtn');
+  var dialog = document.getElementById('reserveDialog');
+  var closeBtn = document.getElementById('reserveClose');
+  var smsLink = document.getElementById('smsLink');
+  var copyBtn = document.getElementById('copyBtn');
+  var copyStatus = document.getElementById('copyStatus');
+
+  var fields = {
+    name: document.getElementById('name'),
+    phone: document.getElementById('phone'),
+    zip: document.getElementById('zip'),
+    addr1: document.getElementById('addr1'),
+    addr2: document.getElementById('addr2'),
+    memo: document.getElementById('memo')
+  };
+  var errEls = {
+    name: document.getElementById('nameErr'),
+    phone: document.getElementById('phoneErr'),
+    zip: document.getElementById('zipErr'),
+    addr1: document.getElementById('addr1Err')
+  };
+
+  function setError(key, msg){
+    var input = fields[key], el = errEls[key];
+    if (el) el.textContent = msg || '';
+    if (input){
+      if (msg) input.setAttribute('aria-invalid', 'true');
+      else input.removeAttribute('aria-invalid');
+    }
+  }
+
+  function digits(v){ return (v || '').replace(/[^0-9]/g, ''); }
+
+  function validate(){
+    var ok = true, first = null;
+    if (!(fields.name.value || '').trim()){ setError('name', '성함을 입력해 주세요.'); ok = false; first = first || fields.name; }
+    else setError('name', '');
+
+    var ph = digits(fields.phone.value);
+    if (!ph){ setError('phone', '휴대폰 번호를 입력해 주세요.'); ok = false; first = first || fields.phone; }
+    else if (ph.length < 9 || ph.length > 11){ setError('phone', '휴대폰 번호를 정확히 입력해 주세요. (예: 010-1234-5678)'); ok = false; first = first || fields.phone; }
+    else setError('phone', '');
+
+    var zp = digits(fields.zip.value);
+    if (!zp){ setError('zip', '우편번호를 입력해 주세요.'); ok = false; first = first || fields.zip; }
+    else if (zp.length !== 5){ setError('zip', '우편번호 5자리를 입력해 주세요.'); ok = false; first = first || fields.zip; }
+    else setError('zip', '');
+
+    if (!(fields.addr1.value || '').trim()){ setError('addr1', '기본주소를 입력해 주세요.'); ok = false; first = first || fields.addr1; }
+    else setError('addr1', '');
+
+    if (!ok && first) first.focus();
+    return ok;
+  }
+
+  Object.keys(errEls).forEach(function(k){
+    var input = fields[k];
+    if (input) input.addEventListener('input', function(){
+      if (input.getAttribute('aria-invalid')) setError(k, '');
+    });
+  });
+
+  function currentQty(){
+    var q = parseInt(qtyEl && qtyEl.value, 10);
+    return (q >= 1 && q <= 5) ? q : 1;
+  }
+
+  function addressText(){
+    var zip = digits(fields.zip.value);
+    var addr = ['(' + zip + ')', (fields.addr1.value || '').trim(), (fields.addr2.value || '').trim()].filter(Boolean).join(' ');
+    return addr;
+  }
+
+  function reservationText(){
+    var q = currentQty();
+    var total = UNIT * q;
+    var memo = (fields.memo.value || '').trim();
+    var lines = [
+      '[Go Wonder 사전예약]',
+      '《서술형 세대를 위한 영어 문법 사전》 초판 사전예약 신청',
+      '',
+      '성함: ' + fields.name.value.trim(),
+      '수량: ' + q + '권',
+      '합계: ' + won(total) + ' (무료배송)',
+      '연락처: ' + fields.phone.value.trim(),
+      '받는 주소: ' + addressText()
+    ];
+    if (memo) lines.push('배송 메모: ' + memo);
+    lines.push('', '지금은 결제 전 단계이며, 정식 오픈 시 결제 안내 문자를 보내드립니다.');
+    return lines.join('\n');
+  }
+
+  function smsSeparator(){
+    var ua = navigator.userAgent || '';
+    return /iPhone|iPad|iPod|Macintosh|Mac OS X/.test(ua) ? '&body=' : '?body=';
+  }
 
   function openDialog(){
     if (!dialog) return;
@@ -888,13 +977,78 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .65s var(--eas
     else dialog.removeAttribute('open');
   }
 
-  if (payBtn) payBtn.addEventListener('click', openDialog);
+  function setText(id, txt){
+    var el = document.getElementById(id);
+    if (el) el.textContent = txt;
+  }
+
+  function fillDialog(){
+    var q = currentQty();
+    var total = UNIT * q;
+    var memo = (fields.memo.value || '').trim();
+    setText('rcName', fields.name.value.trim());
+    setText('rcQty', q + '권');
+    setText('rcTotal', won(total) + ' (무료배송)');
+    setText('rcPhone', fields.phone.value.trim());
+    setText('rcAddr', addressText());
+    setText('rcMemo', memo);
+    var memoRow = document.getElementById('rcMemoRow');
+    if (memoRow) memoRow.hidden = !memo;
+    if (smsLink) smsLink.setAttribute('href', 'sms:' + SHOP_SMS + smsSeparator() + encodeURIComponent(reservationText()));
+    if (copyStatus){ copyStatus.textContent = ''; copyStatus.classList.remove('is-err'); }
+    if (copyBtn) copyBtn.textContent = '예약 내용 복사하기';
+  }
+
+  if (reserveBtn) reserveBtn.addEventListener('click', function(){
+    if (!validate()) return;
+    fillDialog();
+    openDialog();
+  });
   if (closeBtn) closeBtn.addEventListener('click', closeDialog);
   if (dialog){
     dialog.addEventListener('click', function(e){
       if (e.target === dialog) closeDialog();
     });
   }
+
+  function legacyCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.top = '0';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch(err){ ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+
+  var copyTimer = null;
+  function onCopied(){
+    if (copyStatus){ copyStatus.classList.remove('is-err'); copyStatus.textContent = '클립보드 복사 완료 — 010-7906-0646으로 보내 주세요.'; }
+    if (copyBtn){
+      copyBtn.textContent = '클립보드 복사 완료';
+      clearTimeout(copyTimer);
+      copyTimer = setTimeout(function(){ copyBtn.textContent = '예약 내용 복사하기'; }, 2400);
+    }
+  }
+  function onCopyFail(){
+    if (copyStatus){ copyStatus.classList.add('is-err'); copyStatus.textContent = '복사가 안 되면 문자로 사전예약 보내기를 이용해 주세요.'; }
+  }
+
+  if (copyBtn) copyBtn.addEventListener('click', function(){
+    var text = reservationText();
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(onCopied, function(){
+        if (legacyCopy(text)) onCopied(); else onCopyFail();
+      });
+    } else {
+      if (legacyCopy(text)) onCopied(); else onCopyFail();
+    }
+  });
 
   /* ---------------------------------------------------- reveal on scroll */
   var reveals = document.querySelectorAll('.reveal');
