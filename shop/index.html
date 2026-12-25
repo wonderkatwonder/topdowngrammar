@@ -46,7 +46,7 @@
   · [채워 넣을 자리] — 확인되면 이 파일에서 해당 문구만 바꾸면 됩니다.
       FILL-1  대표자명                 → 푸터 .foot-info 의 '대표자' dd
       FILL-2  사업장 주소·통신판매업 신고번호 → 푸터 .foot-info 의 해당 dd
-      FILL-3  토스페이먼츠 퀵오픈 결제 연동 → 결제 버튼으로 교체 (현재는 문자·복사 사전예약 접수)
+      FILL-3  토스페이먼츠 퀵오픈 결제 연동 → 결제 버튼으로 교체 (현재는 자동 접수(Google Sheets·메일), 실패 시 문자·복사 대체)
   · 가격·일정: 23,000원 무료배송 · 12/24(목) 사전예약 예고 · 1/11(월) 정식 출시 예정
   · 히어로 표지 이미지: shop/book-mockup.png (720×960)
   · 푸터에 본명·개인 휴대폰·자택 상세주소는 넣지 않았습니다.
@@ -99,6 +99,7 @@ body{
   text-rendering:optimizeLegibility;
 }
 img{display:block;max-width:100%;height:auto}
+[hidden]{display:none !important}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit}
 h1,h2,h3,h4,p,figure,blockquote,ol,ul,dl,dt,dd,legend,fieldset{margin:0}
@@ -409,6 +410,17 @@ br.br-m{display:none}
   margin-top:10px;text-align:center;
   font-size:.74rem;line-height:1.6;color:var(--slate);word-break:keep-all;
 }
+.form-submit__error{
+  margin:0 0 12px;padding:10px 12px;
+  background:#FDECEA;border:1px solid rgba(180,35,24,.28);border-radius:var(--radius);
+  color:#B42318;text-align:center;font-size:.82rem;font-weight:600;line-height:1.55;
+  word-break:keep-all;
+}
+.form-submit__fallback{display:flex;flex-direction:column;gap:10px;margin-top:12px}
+.form-submit__fallback .btn{width:100%}
+.form-submit__status{margin-top:8px;min-height:1.2em;text-align:center;font-size:.76rem;font-weight:600;color:var(--emerald-2);word-break:keep-all}
+.form-submit__status.is-err{color:#B42318}
+.btn:disabled{opacity:.62;cursor:progress;transform:none}
 .reserve-notice{
   margin:0 0 12px;padding:11px 14px;
   background:var(--emerald-tint);
@@ -502,7 +514,6 @@ br.br-m{display:none}
 .modal__receipt > div[hidden]{display:none}
 .modal__receipt dt{flex:none;color:var(--slate);font-size:.78rem}
 .modal__receipt dd{font-weight:600;color:var(--ink);text-align:right;word-break:keep-all;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
-.modal .reserve-notice{margin:14px 0 0}
 .modal__actions{display:flex;flex-direction:column;gap:10px;margin-top:12px}
 .modal__actions .btn{width:100%;min-height:50px}
 .modal__status{margin-top:10px;min-height:1.25em;text-align:center;font-size:.78rem;font-weight:600;color:var(--emerald-2);word-break:keep-all}
@@ -651,7 +662,7 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .65s var(--eas
       <div class="sec-head reveal">
         <p class="sec-label"><span>02</span> Pre-Order</p>
         <h2 class="sec-title" id="orderTitle">사전예약 신청서</h2>
-        <p class="sec-sub">수량과 받으실 주소를 적고 <b>사전예약 신청하기</b>를 누르면, 입력하신 내용으로 문자를 보내거나 예약 내용을 복사할 수 있습니다. 지금은 결제되지 않으며, 정식 오픈 시 결제 안내 문자를 보내드립니다.</p>
+        <p class="sec-sub">수량과 받으실 주소를 적고 <b>사전예약 신청하기</b>를 누르면 별도 문자 전송 없이 바로 사전예약이 접수됩니다. 지금은 결제되지 않으며, 정식 오픈 시 결제 안내 문자를 보내드립니다.</p>
       </div>
 
       <div class="order-grid">
@@ -733,12 +744,18 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .65s var(--eas
           </div>
 
           <div class="form-submit">
-            <p class="reserve-notice">‘사전예약 신청하기’를 누르셔서 문자가 전송되어야 신청 예약이 완료됩니다.</p>
+            <p class="reserve-notice">별도 문자 전송 없이 버튼 한 번으로 바로 사전예약이 접수됩니다.</p>
+            <p class="form-submit__error" id="reserveError" role="alert" hidden>접수 처리 중 일시 오류가 발생했습니다. 잠시 후 다시 시도하시거나 아래 버튼으로 문자로 보내 주세요.</p>
             <button type="button" class="btn btn--primary btn--pay" id="reserveBtn" aria-haspopup="dialog">
               <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.2 3.6h11.6v8.8H2.2z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><path d="m2.6 4.2 5.4 4.4 5.4-4.4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
               사전예약 신청하기
             </button>
-            <p class="form-submit__note">지금은 결제되지 않습니다. 신청 후 문자로 사전예약을 보내거나 예약 내용을 복사해 보내 주시면 됩니다.</p>
+            <p class="form-submit__note">지금은 결제되지 않습니다. 정식 오픈 시 입력하신 휴대폰 번호로 결제 안내 문자를 보내드립니다.</p>
+            <div class="form-submit__fallback" id="formFallback" hidden>
+              <a class="btn btn--gold" id="formSmsLink" href="sms:01079060646">문자로 사전예약 보내기</a>
+              <button type="button" class="btn" id="formCopyBtn">예약 내용 복사하기</button>
+            </div>
+            <p class="form-submit__status" id="formCopyStatus" role="status" aria-live="polite"></p>
           </div>
         </form>
 
@@ -810,14 +827,12 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .65s var(--eas
 <!-- ============================================================ pre-order modal -->
 <dialog class="modal" id="reserveDialog" aria-labelledby="reserveTitle">
   <div class="modal__body">
-    <p class="modal__eyebrow">Pre-Order · 사전예약 신청</p>
-    <h2 class="modal__title" id="reserveTitle">사전예약 신청 내용을 확인해 주세요</h2>
-    <p class="modal__text">
-      현재 결제 연동 전으로, <b>사전예약 신청만 먼저 받습니다.</b><br>
-      (정식 오픈 시 결제 안내 문자 발송 · 지금 결제되지 않음)
-    </p>
+    <p class="modal__eyebrow" id="reserveEyebrow">Pre-Order · 접수 완료</p>
+    <h2 class="modal__title" id="reserveTitle">사전예약 접수가 완료되었습니다</h2>
+    <p class="modal__text" id="reserveText">사전예약이 정상 접수되었습니다. 아래 접수 내용을 확인해 주세요.</p>
 
     <dl class="modal__receipt" id="reserveSummary">
+      <div id="rcIdRow"><dt>접수번호</dt><dd id="rcId">—</dd></div>
       <div><dt>성함</dt><dd id="rcName">—</dd></div>
       <div><dt>수량</dt><dd id="rcQty">—</dd></div>
       <div><dt>합계</dt><dd id="rcTotal">—</dd></div>
@@ -826,14 +841,15 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .65s var(--eas
       <div id="rcMemoRow" hidden><dt>배송 메모</dt><dd id="rcMemo">—</dd></div>
     </dl>
 
-    <p class="modal__note">
-      <b>문자로 사전예약 보내기</b>를 누르면 위 내용이 문자 앱에 채워집니다.
+    <p class="modal__note" id="reserveNote">지금은 결제되지 않았습니다. 정식 오픈 시 입력하신 휴대폰 번호로 결제 안내 문자를 보내드립니다.</p>
+    <p class="modal__note" id="fallbackNote" hidden>
+      자동 접수가 되지 않았습니다. 아래 <b>문자로 사전예약 보내기</b>를 누르면 위 내용이 문자 앱에 채워집니다.
       PC에서는 <b>예약 내용 복사하기</b>로 복사한 뒤 <b><span class="nowrap">010-7906-0646</span></b>으로 보내 주세요.
     </p>
 
-    <p class="reserve-notice">‘사전예약 신청하기’를 누르셔서 문자가 전송되어야 신청 예약이 완료됩니다.</p>
     <div class="modal__actions">
-      <a class="btn btn--primary" id="smsLink" href="sms:01079060646" autofocus>문자로 사전예약 보내기</a>
+      <button type="button" class="btn btn--primary" id="reserveDone" autofocus>확인</button>
+      <a class="btn btn--gold" id="smsLink" href="sms:01079060646" hidden>문자로 사전예약 보내기</a>
       <button type="button" class="btn" id="copyBtn">예약 내용 복사하기</button>
     </div>
     <p class="modal__status" id="copyStatus" role="status" aria-live="polite"></p>
@@ -892,8 +908,23 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .65s var(--eas
 
   /* ---------------------------------------------------- pre-order reservation */
   var SHOP_SMS = '01079060646';
+  var PREORDER_API = 'https://script.google.com/macros/s/AKfycbwZUwZvoVH002FTjNre31K_8zN7eOHqKSHcn_1VAqHX7wzhc0TYjWnfS_NESKya0-aW/exec';
+  var orderForm = document.getElementById('orderForm');
   var reserveBtn = document.getElementById('reserveBtn');
+  var reserveBtnHTML = reserveBtn ? reserveBtn.innerHTML : '';
+  var reserveError = document.getElementById('reserveError');
+  var formFallback = document.getElementById('formFallback');
+  var formSmsLink = document.getElementById('formSmsLink');
+  var formCopyBtn = document.getElementById('formCopyBtn');
+  var formCopyStatus = document.getElementById('formCopyStatus');
   var dialog = document.getElementById('reserveDialog');
+  var dialogEyebrow = document.getElementById('reserveEyebrow');
+  var reserveTitle = document.getElementById('reserveTitle');
+  var reserveText = document.getElementById('reserveText');
+  var reserveNote = document.getElementById('reserveNote');
+  var fallbackNote = document.getElementById('fallbackNote');
+  var rcIdRow = document.getElementById('rcIdRow');
+  var reserveDone = document.getElementById('reserveDone');
   var closeBtn = document.getElementById('reserveClose');
   var smsLink = document.getElementById('smsLink');
   var copyBtn = document.getElementById('copyBtn');
@@ -989,6 +1020,10 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .65s var(--eas
     return /iPhone|iPad|iPod|Macintosh|Mac OS X/.test(ua) ? '&body=' : '?body=';
   }
 
+  function smsHref(){
+    return 'sms:' + SHOP_SMS + smsSeparator() + encodeURIComponent(reservationText());
+  }
+
   function openDialog(){
     if (!dialog) return;
     if (typeof dialog.showModal === 'function'){
@@ -1000,7 +1035,7 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .65s var(--eas
   function closeDialog(){
     if (!dialog) return;
     if (typeof dialog.close === 'function') dialog.close();
-    else dialog.removeAttribute('open');
+    else { dialog.removeAttribute('open'); onDialogClosed(); }
   }
 
   function setText(id, txt){
@@ -1008,33 +1043,133 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .65s var(--eas
     if (el) el.textContent = txt;
   }
 
-  function fillDialog(){
-    var q = currentQty();
-    var total = UNIT * q;
-    var memo = (fields.memo.value || '').trim();
-    setText('rcName', fields.name.value.trim());
+  function snapshot(){
+    return {
+      name: (fields.name.value || '').trim(),
+      phone: (fields.phone.value || '').trim(),
+      qty: currentQty(),
+      zip: digits(fields.zip.value),
+      addr1: (fields.addr1.value || '').trim(),
+      addr2: (fields.addr2.value || '').trim(),
+      memo: (fields.memo.value || '').trim(),
+      source: 'shop-web'
+    };
+  }
+
+  function clearCopyStatus(){
+    if (copyStatus){ copyStatus.textContent = ''; copyStatus.classList.remove('is-err'); }
+    if (formCopyStatus){ formCopyStatus.textContent = ''; formCopyStatus.classList.remove('is-err'); }
+    if (copyBtn) copyBtn.textContent = '예약 내용 복사하기';
+    if (formCopyBtn) formCopyBtn.textContent = '예약 내용 복사하기';
+  }
+
+  function fillDialog(p, data, orderId){
+    var q = (data && data.qty) ? data.qty : p.qty;
+    var total = (data && typeof data.total === 'number') ? data.total : UNIT * q;
+    var addr = ['(' + p.zip + ')', p.addr1, p.addr2].filter(Boolean).join(' ');
+    setText('rcId', orderId || '—');
+    setText('rcName', p.name);
     setText('rcQty', q + '권');
     setText('rcTotal', won(total) + ' (무료배송)');
-    setText('rcPhone', fields.phone.value.trim());
-    setText('rcAddr', addressText());
-    setText('rcMemo', memo);
+    setText('rcPhone', p.phone);
+    setText('rcAddr', addr);
+    setText('rcMemo', p.memo);
     var memoRow = document.getElementById('rcMemoRow');
-    if (memoRow) memoRow.hidden = !memo;
-    if (smsLink) smsLink.setAttribute('href', 'sms:' + SHOP_SMS + smsSeparator() + encodeURIComponent(reservationText()));
-    if (copyStatus){ copyStatus.textContent = ''; copyStatus.classList.remove('is-err'); }
-    if (copyBtn) copyBtn.textContent = '예약 내용 복사하기';
+    if (memoRow) memoRow.hidden = !p.memo;
+    var href = smsHref();
+    if (smsLink) smsLink.setAttribute('href', href);
+    if (formSmsLink) formSmsLink.setAttribute('href', href);
+    clearCopyStatus();
+  }
+
+  var pendingReset = false;
+  var submitting = false;
+  var dialogMode = 'success';
+
+  function onDialogClosed(){
+    if (!pendingReset) return;
+    pendingReset = false;
+    if (orderForm) orderForm.reset();
+    updateTotals();
+    Object.keys(errEls).forEach(function(k){ setError(k, ''); });
+    if (reserveError) reserveError.hidden = true;
+    if (formFallback) formFallback.hidden = true;
+    clearCopyStatus();
+  }
+
+  function showSuccess(p, data){
+    pendingReset = true;
+    dialogMode = 'success';
+    if (reserveError) reserveError.hidden = true;
+    if (formFallback) formFallback.hidden = true;
+    if (dialogEyebrow) dialogEyebrow.textContent = 'Pre-Order · 접수 완료';
+    if (reserveTitle) reserveTitle.textContent = '사전예약 접수가 완료되었습니다';
+    if (reserveText) reserveText.textContent = '사전예약이 정상 접수되었습니다. 아래 접수 내용을 확인해 주세요.';
+    if (reserveNote) reserveNote.hidden = false;
+    if (fallbackNote) fallbackNote.hidden = true;
+    if (rcIdRow) rcIdRow.hidden = false;
+    if (reserveDone) reserveDone.hidden = false;
+    if (smsLink) smsLink.hidden = true;
+    if (copyBtn) copyBtn.hidden = false;
+    fillDialog(p, data, data && data.id);
+    openDialog();
+  }
+
+  function showFailure(p){
+    pendingReset = false;
+    dialogMode = 'fallback';
+    if (reserveError) reserveError.hidden = false;
+    if (formFallback) formFallback.hidden = false;
+    if (dialogEyebrow) dialogEyebrow.textContent = 'Pre-Order · 사전예약 신청';
+    if (reserveTitle) reserveTitle.textContent = '사전예약 접수를 완료하지 못했습니다';
+    if (reserveText) reserveText.textContent = '접수 처리 중 일시 오류가 발생했습니다. 잠시 후 다시 시도하시거나 아래 버튼으로 문자로 보내 주세요.';
+    if (reserveNote) reserveNote.hidden = true;
+    if (fallbackNote) fallbackNote.hidden = false;
+    if (rcIdRow) rcIdRow.hidden = true;
+    if (reserveDone) reserveDone.hidden = true;
+    if (smsLink) smsLink.hidden = false;
+    if (copyBtn) copyBtn.hidden = false;
+    fillDialog(p, null, '');
+    openDialog();
   }
 
   if (reserveBtn) reserveBtn.addEventListener('click', function(){
+    if (submitting) return;
     if (!validate()) return;
-    fillDialog();
-    openDialog();
+    var payload = snapshot();
+    submitting = true;
+    if (reserveError) reserveError.hidden = true;
+    if (formFallback) formFallback.hidden = true;
+    reserveBtn.disabled = true;
+    reserveBtn.setAttribute('aria-busy', 'true');
+    reserveBtn.textContent = '접수 중...';
+    fetch(PREORDER_API, {
+      method: 'POST',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify(payload)
+    }).then(function(res){
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      return res.json();
+    }).then(function(data){
+      if (!data || !data.ok) throw new Error('접수 실패');
+      showSuccess(payload, data);
+    }).catch(function(){
+      showFailure(payload);
+    }).finally(function(){
+      submitting = false;
+      reserveBtn.disabled = false;
+      reserveBtn.removeAttribute('aria-busy');
+      reserveBtn.innerHTML = reserveBtnHTML;
+    });
   });
+
   if (closeBtn) closeBtn.addEventListener('click', closeDialog);
+  if (reserveDone) reserveDone.addEventListener('click', closeDialog);
   if (dialog){
     dialog.addEventListener('click', function(e){
       if (e.target === dialog) closeDialog();
     });
+    dialog.addEventListener('close', onDialogClosed);
   }
 
   function legacyCopy(text){
@@ -1053,27 +1188,38 @@ html.js .reveal.is-in{opacity:1;transform:none;transition:opacity .65s var(--eas
   }
 
   var copyTimer = null;
-  function onCopied(){
-    if (copyStatus){ copyStatus.classList.remove('is-err'); copyStatus.textContent = '클립보드 복사 완료 — 010-7906-0646으로 보내 주세요.'; }
-    if (copyBtn){
-      copyBtn.textContent = '클립보드 복사 완료';
-      clearTimeout(copyTimer);
-      copyTimer = setTimeout(function(){ copyBtn.textContent = '예약 내용 복사하기'; }, 2400);
+  function copyReservation(text, btn, status, isFallback){
+    function done(){
+      if (status){
+        status.classList.remove('is-err');
+        status.textContent = isFallback ? '클립보드 복사 완료 — 010-7906-0646으로 보내 주세요.' : '예약 내용이 클립보드에 복사되었습니다.';
+      }
+      if (btn){
+        btn.textContent = '클립보드 복사 완료';
+        clearTimeout(copyTimer);
+        copyTimer = setTimeout(function(){ btn.textContent = '예약 내용 복사하기'; }, 2400);
+      }
     }
-  }
-  function onCopyFail(){
-    if (copyStatus){ copyStatus.classList.add('is-err'); copyStatus.textContent = '복사가 안 되면 문자로 사전예약 보내기를 이용해 주세요.'; }
+    function fail(){
+      if (status){
+        status.classList.add('is-err');
+        status.textContent = isFallback ? '복사가 안 되면 문자로 사전예약 보내기를 이용해 주세요.' : '복사가 되지 않았습니다. 다시 시도해 주세요.';
+      }
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done, function(){
+        if (legacyCopy(text)) done(); else fail();
+      });
+    } else {
+      if (legacyCopy(text)) done(); else fail();
+    }
   }
 
   if (copyBtn) copyBtn.addEventListener('click', function(){
-    var text = reservationText();
-    if (navigator.clipboard && navigator.clipboard.writeText){
-      navigator.clipboard.writeText(text).then(onCopied, function(){
-        if (legacyCopy(text)) onCopied(); else onCopyFail();
-      });
-    } else {
-      if (legacyCopy(text)) onCopied(); else onCopyFail();
-    }
+    copyReservation(reservationText(), copyBtn, copyStatus, dialogMode !== 'success');
+  });
+  if (formCopyBtn) formCopyBtn.addEventListener('click', function(){
+    copyReservation(reservationText(), formCopyBtn, formCopyStatus, true);
   });
 
   /* ---------------------------------------------------- reveal on scroll */
